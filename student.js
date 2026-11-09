@@ -473,7 +473,9 @@
             'title="' + esc(t.name) + '" frameborder="0" allowfullscreen ' +
             'allow="accelerometer; encrypted-media; picture-in-picture" ' +
             'data-vid-topic="' + t.id + '"></iframe></div>'
-          : '<p class="tiny">This video could not be read.</p>') +
+          : isMp4(t.video)
+            ? '<div class="ytbox">' + mp4Tag(t.video, t.name, t.id) + '</div>'
+            : '<p class="tiny">This video could not be read.</p>') +
         '</div>';
     });
     html += '</div>';
@@ -483,6 +485,18 @@
     /* An embedded player gives no play event across origins, so count the
        first time a student puts their finger on it. Better an undercount
        than nothing at all. */
+    /* A video file from this site does report play, so count that instead. */
+    $('#view-vids').querySelectorAll('video[data-vid-topic]').forEach(function (v) {
+      var once = false;
+      v.addEventListener('play', function () {
+        if (once) return;
+        once = true;
+        var r = mediaRec(v.dataset.vidTopic);
+        r.videoOpens = (r.videoOpens || 0) + 1;
+        r.last = new Date().toISOString();
+        syncSoon();
+      });
+    });
     $('#view-vids').querySelectorAll('iframe[data-vid-topic]').forEach(function (f) {
       var once = false;
       f.addEventListener('mouseenter', mark);
@@ -1400,6 +1414,14 @@
     var m = String(url || '').match(/(?:youtu\.be\/|v=|\/embed\/|\/shorts\/)([A-Za-z0-9_-]{6,})/);
     return m ? m[1] : '';
   }
+  /* A video can also be an MP4 kept in this repo (video/u6-6a.mp4): it plays
+     in the browser's own player, so it works before it is on YouTube. */
+  function isMp4(url) { return /\.mp4(\?|#|$)/i.test(String(url || '')); }
+  function mp4Tag(url, title, topicId) {
+    return '<video controls playsinline preload="metadata" src="' + esc(url) + '" ' +
+      'poster="' + esc(String(url).replace(/\.mp4(?=[?#]|$)/i, '.jpg')) + '" ' +
+      'title="' + esc(title) + '"' + (topicId ? ' data-vid-topic="' + topicId + '"' : '') + '></video>';
+  }
   /* Opening a video is tracked the same way as playing an episode, whichever
      button started it, so the teacher console counts them all. */
   function playVideo(t) {
@@ -1417,8 +1439,9 @@
       '<h3 style="font-size:1.2rem">' + esc(t.name) + '</h3>' +
       (id ? '<div class="ytbox"><iframe src="https://www.youtube-nocookie.com/embed/' + esc(id) + '?rel=0" ' +
         'title="' + esc(t.name) + '" frameborder="0" allowfullscreen ' +
-        'allow="accelerometer; encrypted-media; picture-in-picture"></iframe></div>' : '') +
-      '<a class="btn wide" href="' + esc(t.video) + '" target="_blank" rel="noopener">Open on YouTube</a>' +
+        'allow="accelerometer; encrypted-media; picture-in-picture"></iframe></div>'
+        : isMp4(t.video) ? '<div class="ytbox">' + mp4Tag(t.video, t.name, '') + '</div>' : '') +
+      (isMp4(t.video) ? '' : '<a class="btn wide" href="' + esc(t.video) + '" target="_blank" rel="noopener">Open on YouTube</a>') +
       '<button class="btn ghost wide" data-close>Close</button>');
   }
 

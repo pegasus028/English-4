@@ -44,7 +44,7 @@ function check(ok, msg) { if (!ok) fails.push(msg); }
     }
     await p.click('[data-sub="' + id + '"]'); await wait(120);
   }
-  var subs = await ev(function () { var o = []; window.TOPICS.forEach(function (t) { t.levels.forEach(function (l) { l.subs.forEach(function (s) { o.push(s.id); }); }); }); return o; });
+  var subs = await ev(function () { var o = []; window.TOPICS.forEach(function (t) { if (t.extra) return; t.levels.forEach(function (l) { l.subs.forEach(function (s) { o.push(s.id); }); }); }); return o; });
   notes.push(subs.length + ' lessons');
   var missingClips = 0, totalParts = 0;
   for (var lvl of ['B1', 'B2', 'C1']) {
@@ -122,7 +122,7 @@ function check(ok, msg) { if (!ok) fails.push(msg); }
   for (var scheme of ['light', 'dark']) {
     await p.emulateMedia({ colorScheme: scheme });
     await p.setViewportSize({ width: 390, height: 844 });
-    await openLesson('u6g2s1'); await wait(100);
+    await openLesson('u6c2s1'); await wait(100);
     await p.click('#p-say'); await wait(500); await p.click('#p-say'); await wait(150);
     var ov = await ev(function () { return document.documentElement.scrollWidth - window.innerWidth; });
     check(ov <= 0, scheme + ' 390px: horizontal overflow ' + ov + 'px');

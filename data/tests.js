@@ -1058,27 +1058,27 @@ MOCKS.push({
    "instructions": "One question per module. Answer every one; a guess you get wrong still tells the app where to send you.",
    "items": [
     {
-     "id": "U6v2-NEW-N30",
+     "id": "U6v2-NEW-N27",
      "tag": "cp-who",
      "level": "B1",
-     "why": "'Herself' shows Fah does the work, and 'always' needs the present simple: cuts her sister's hair. 'Has her sister's hair cut' would mean someone else cuts it.",
-     "hint": "Fah is a hairdresser. Who holds the scissors?",
+     "why": "The maps are things that received the action, so use the Unit 5 passive: were framed (by experts). 'Had them framed' needs a person as the subject.",
+     "hint": "Can maps arrange a job? Or did something happen to them?",
      "fb": [
-      "Correct: 'herself' and 'always' show Fah does the cutting: present simple active.",
-      "'Is cut' is passive and cannot take an object here.",
-      "This means someone else cuts it, but 'herself' says Fah does.",
-      "Past perfect does not fit 'always' (a habit now)."
+      "The maps cannot frame anything; the clause needs be + V3.",
+      "This says the maps framed something.",
+      "Correct: the maps received the action: be + V3, with by + the doer.",
+      "Maps cannot arrange a service; only a person can have something done."
      ],
      "lesson": 2,
      "type": "cloze",
-     "stem": "Fah is a trained hairdresser, so she always ____ herself.",
+     "stem": "The museum's oldest maps ____ by experts from a university last year, and now they hang in the main hall.",
      "options": [
-      "cuts her sister's hair",
-      "is cut her sister's hair",
-      "has her sister's hair cut",
-      "had cut her sister's hair"
+      "framed",
+      "had framed",
+      "were framed",
+      "had them framed"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "id": "U6v2-NV-02",
@@ -1156,25 +1156,25 @@ MOCKS.push({
      "kind": "family"
     },
     {
-     "id": "U6v2-BKA-32",
+     "id": "U6v2-CH-018",
      "tag": "cp-experience",
-     "level": "B2",
-     "why": "Bad experience: had + object + V3.",
-     "hint": "Look at the words around the gap. Who does the action, and what pattern follows the verb?",
+     "level": "C1",
+     "why": "The monkeys damaged the campers' tents, a bad experience: had + object + V3 (had their tents torn open). 'Had torn open their tents' is the past perfect: the campers did it.",
+     "hint": "What happened to the tents, and who or what did it?",
      "fb": [
-      "Close, but not quite. Bad experience: had + object + V3.",
-      "Correct: Bad experience: had + object + V3.",
-      "Not this one. Bad experience: had + object + V3.",
-      "Not this one. Bad experience: had + object + V3."
+      "This makes the campers the doers: they tore their own tents. The monkeys did it.",
+      "Correct: a bad experience caused by the monkeys: have + object + V3.",
+      "Past perfect: the campers tore the tents open themselves.",
+      "'Were torn open' is passive, so it cannot have 'their tents' after it."
      ],
-     "lesson": 10,
+     "lesson": 13,
      "type": "cloze",
-     "stem": "Pim ____ her phone stolen on the night bus.",
+     "stem": "Several campers at the national park ____ early this morning. A troop of hungry monkeys was looking for snacks.",
      "options": [
-      "was",
-      "had",
-      "did",
-      "been"
+      "tore their tents open",
+      "had their tents torn open",
+      "had torn open their tents",
+      "were torn open their tents"
      ],
      "answer": 1
     },
@@ -1207,23 +1207,23 @@ MOCKS.push({
      "id": "U6v2-CH-014",
      "tag": "cp-tense",
      "level": "B2",
-     "why": "The work is happening now and an outside company does it: present continuous causative, are having it cleaned.",
+     "why": "The work is happening now and an outside company does it: present continuous causative, are having it widened.",
      "hint": "Is the job finished? Who is doing it?",
      "fb": [
-      "This says the staff are cleaning it, but a company is.",
-      "This says the staff finished the job themselves, but the pool is still closed and a company is doing it.",
+      "This says the staff are widening it, but a company is.",
+      "This says the staff finished the job themselves, but the car park is still closed and a company is doing it.",
       "Keep the object in the middle: having + it + V3, not having + V3 + it.",
       "Correct: an arrangement in progress: are having + it + V3."
      ],
      "err": "order",
      "lesson": 10,
      "type": "cloze",
-     "stem": "Sorry, the pool is closed this week. We ____ by a company from Pattaya.",
+     "stem": "Sorry, the car park is closed this week. We ____ by a company from Rayong.",
      "options": [
-      "are cleaning it",
-      "have cleaned it",
-      "are having cleaned it",
-      "are having it cleaned"
+      "are widening it",
+      "have widened it",
+      "are having widened it",
+      "are having it widened"
      ],
      "answer": 3
     },
@@ -1448,25 +1448,26 @@ MOCKS.push({
      "kind": "family"
     },
     {
-     "id": "U6v2-NEW-N29",
+     "id": "U6v2-NEW-N14",
      "tag": "cp-ads",
      "level": "B2",
-     "why": "Something bad happened to the passengers' suitcases: had our suitcases damaged. The sarcastic 'Brilliant airline!' shows the airline is to blame.",
-     "hint": "The passenger is being sarcastic. Who really damaged the suitcases?",
+     "why": "Something bad happened to Nam, caused by the wind: had her sun hat blown into the river. 'Had blown her sun hat' means Nam did it.",
+     "hint": "Did Nam do it, or did it happen to her?",
      "fb": [
-      "This says the passengers damaged their own suitcases.",
-      "Correct: a bad experience: have + object + V3 (the airline did it).",
-      "Past perfect: the passengers did the damage.",
-      "'Were damaged' cannot take 'our suitcases' as an object."
+      "This says Nam did it.",
+      "Correct: a bad experience: have + object + V3.",
+      "Past perfect: Nam did it herself, and the time is wrong.",
+      "The original is a past event, not a prediction."
      ],
      "lesson": 2,
-     "type": "cloze",
-     "stem": "\"Brilliant airline! We only ____ twice in one week,\" wrote one sarcastic passenger.",
+     "type": "equiv",
+     "given": "On the boat tour, the wind blew Nam's sun hat into the river.",
+     "stem": "Which sentence is closest in meaning?",
      "options": [
-      "damaged our suitcases",
-      "had our suitcases damaged",
-      "had damaged our suitcases",
-      "were damaged our suitcases"
+      "On the boat tour, Nam blew her sun hat into the river.",
+      "On the boat tour, Nam had her sun hat blown into the river.",
+      "Nam had blown her sun hat into the river before the boat tour.",
+      "On the next boat tour, Nam's sun hat will be blown into the river."
      ],
      "answer": 1
     },
@@ -1744,23 +1745,23 @@ MOCKS.push({
      "id": "U6v2-CH-022",
      "tag": "cp-vs-perfect",
      "level": "B2",
-     "why": "A florist did the work, so had + object + V3. 'Had decorated every table' would mean we did it.",
-     "hint": "Who did the decorating, according to the first part of the sentence?",
+     "why": "A lighting team did the work, so had + object + V3: had the whole stage lit. 'Had lit the whole stage' would mean we did it.",
+     "hint": "Who did the lighting, according to the first part of the sentence?",
      "fb": [
-      "Correct: have + object + V3; the florist did it.",
-      "This makes 'had decorated' a past perfect: we did it ourselves.",
-      "For a finished job, use V3: decorated.",
+      "Correct: have + object + V3; the lighting team did it.",
+      "This makes 'had lit' a past perfect: we did it ourselves.",
+      "No 'be' after have + object: the V3 alone carries the passive meaning.",
       "No 'to' in this causative."
      ],
      "err": "E13",
      "lesson": 12,
      "type": "cloze",
-     "stem": "The school hired a florist for the welcome dinner, so we had ____ before the Korean guests arrived.",
+     "stem": "The drama club hired a lighting team for its show, so we had ____ before the audience came in.",
      "options": [
-      "every table decorated with orchids",
-      "decorated every table with orchids",
-      "every table decorating with orchids",
-      "every table to decorate with orchids"
+      "the whole stage lit with coloured lamps",
+      "lit the whole stage with coloured lamps",
+      "the whole stage be lit with coloured lamps",
+      "the whole stage to light with coloured lamps"
      ],
      "answer": 0
     }
@@ -1777,49 +1778,49 @@ MOCKS.push({
      "id": "U6v2-BKA-15",
      "tag": "cp-tense",
      "level": "B2",
-     "why": "Last Friday is past: had.",
-     "hint": "Which part breaks a grammar rule? Check the form after have/get + object, and where the tense goes.",
+     "why": "'Last Friday' is past, so the tense goes on have: Bam had her school project photocopied.",
+     "hint": "Look at the time words at the start. Which tense do they need?",
      "fb": [
-      "Correct: Last Friday is past: had.",
-      "Not this one. Last Friday is past: had.",
-      "Not this one. Last Friday is past: had.",
-      "Close, but not quite. Last Friday is past: had."
+      "Not this one. 'Bam' is the person who arranged the job.",
+      "Correct: 'Last Friday' is finished past time, so the tense on have is past: had.",
+      "Not this one. 'Her school project' is the object, in the right place.",
+      "Not this one. 'Photocopied' is the correct V3 after the object."
      ],
      "lesson": 10,
      "type": "spot",
-     "stem": "Error: Last Friday Pim has her teeth cleaned at the dentist.",
+     "stem": "Error: Last Friday, Bam has her school project photocopied at the stationery shop.",
      "words": [
+      "Bam",
       "has",
-      "Pim",
-      "her teeth",
-      "cleaned"
+      "her school project",
+      "photocopied"
      ],
-     "answer": 0,
-     "fix": "Correct: Last Friday is past: had."
+     "answer": 1,
+     "fix": "had"
     },
     {
      "id": "U6v2-BKA-21",
      "tag": "cp-dosupport",
      "level": "B2",
      "why": "Questions need did: Did you have…?",
-     "hint": "Which part breaks a grammar rule? Check the form after have/get + object, and where the tense goes.",
+     "hint": "How does the main verb 'have' make a question in the past?",
      "fb": [
-      "Not this one. Questions need did: Did you have…?",
-      "Correct: Questions need did: Did you have…?",
-      "Not this one. Questions need did: Did you have…?",
-      "Close, but not quite. Questions need did: Did you have…?"
+      "Correct: causative have makes questions with did: Did you have your camera cleaned?",
+      "Not this one. 'Your camera' is the object, in the right place.",
+      "Not this one. 'Cleaned' is the correct V3 after the object.",
+      "Not this one. 'Before the festival' is a correct time phrase."
      ],
      "lesson": 10,
      "type": "spot",
-     "stem": "Error: Had you your bike repaired before the race?",
+     "stem": "Error: Had you your camera cleaned before the festival?",
      "words": [
-      "your bike",
       "Had you",
-      "the race",
-      "repaired"
+      "your camera",
+      "cleaned",
+      "the festival"
      ],
-     "answer": 1,
-     "fix": "Correct: Questions need did: Did you have…?"
+     "answer": 0,
+     "fix": "Did you have"
     },
     {
      "id": "U6v2-EI-015",
@@ -1850,25 +1851,25 @@ MOCKS.push({
      "id": "U6v2-BKA-28",
      "tag": "cp-form",
      "level": "B1",
-     "why": "have + object + V3: repaired.",
-     "hint": "Which part breaks a grammar rule? Check the form after have/get + object, and where the tense goes.",
+     "why": "The shop did the job, so have + object + V3: Jane had her old drawings scanned.",
+     "hint": "Who did the scanning: Jane or the shop? Which pattern does that need?",
      "fb": [
-      "Not this one. After have + object, use V3: repaired.",
-      "Not this one. have + object + V3: repaired.",
-      "Correct: have + object + V3: repaired.",
-      "Not this one. have + object + V3: repaired."
+      "Not this one. 'Jane' is the person who arranged the job.",
+      "Not this one. 'Her old drawings' is the object, in the right place after had.",
+      "Correct: after have + object, use the V3: scanned.",
+      "Not this one. 'Near school' just says where the shop is."
      ],
      "lesson": 10,
      "type": "spot",
-     "stem": "Error: Ann had her laptop repair at a shop near school.",
+     "stem": "Error: Jane had her old drawings scan at a shop near school.",
      "words": [
-      "Ann",
-      "near school",
-      "repair",
-      "her laptop"
+      "Jane",
+      "her old drawings",
+      "scan",
+      "near school"
      ],
      "answer": 2,
-     "fix": "Correct: have + object + V3: repaired."
+     "fix": "scanned"
     },
     {
      "id": "U6v2-NEW-N15",
@@ -1952,74 +1953,74 @@ MOCKS.push({
      "answer": 0
     },
     {
-     "id": "U6v2-NEW-N37",
+     "id": "U6v2-NEW-N21",
      "tag": "cp-vs-perfect",
      "level": "B2",
-     "why": "'Had cooked the whole dinner herself' is the past perfect: Khun Noi did the work before the guests came. 'Had the whole dinner cooked' would mean someone else cooked it.",
-     "hint": "'Had cooked … herself': who held the pan?",
+     "why": "Have + object + V3 means someone else did the job: a person at the shop sharpened Nicha's knives. 'Had sharpened her own knives' is the past perfect: Nicha did it.",
+     "hint": "In the original, who did the sharpening: Nicha, or someone else?",
      "fb": [
-      "This is causative (someone else cooks) and present.",
-      "Correct: had cooked (past perfect) = she did it, earlier.",
-      "This swaps the roles.",
-      "Causative: someone else cooked it for her."
+      "Had sharpened (past perfect) means Nicha did it herself.",
+      "The original is past (had), not a future plan.",
+      "This swaps the roles: Nicha did the sharpening.",
+      "Correct: had her kitchen knives sharpened = someone else sharpened them."
      ],
      "lesson": 2,
      "type": "equiv",
-     "given": "Before the guests arrived, Khun Noi had cooked the whole dinner herself.",
+     "given": "Before the school food fair, Nicha had her kitchen knives sharpened at a shop in the old market.",
      "stem": "Which sentence is closest in meaning?",
      "options": [
-      "Khun Noi is having the whole dinner cooked for the guests.",
-      "Khun Noi did all the cooking herself before the guests arrived.",
-      "The guests had cooked the whole dinner before Khun Noi arrived.",
-      "Khun Noi had the whole dinner cooked before the guests arrived."
+      "Before the school food fair, Nicha had sharpened her own knives at home.",
+      "Before the school food fair, Nicha will have her knives sharpened at a shop.",
+      "Before the school food fair, Nicha sharpened the shop owner's knives for him.",
+      "Before the school food fair, someone at a shop in the old market sharpened Nicha's knives."
      ],
-     "answer": 1
+     "answer": 3
+    },
+    {
+     "id": "U6v2-NEW-N40",
+     "tag": "cp-tense",
+     "level": "B2",
+     "why": "A team of builders did the job for the stadium, and the tense is present perfect: has already had its running track resurfaced. The tense goes on have; the V3 stays.",
+     "hint": "Keep the tense (has already). Who did the work on the track?",
+     "fb": [
+      "Correct: present perfect on have + object + V3.",
+      "This says the stadium's own staff did it.",
+      "The original is finished (has already), not a plan.",
+      "Past perfect: the stadium did it, before the builders."
+     ],
+     "lesson": 2,
+     "type": "equiv",
+     "given": "A team of builders has already resurfaced the running track at the city stadium.",
+     "stem": "Which sentence is closest in meaning?",
+     "options": [
+      "The city stadium has already had its running track resurfaced.",
+      "The city stadium has already resurfaced its running track itself.",
+      "The stadium's builders will have the running track resurfaced soon.",
+      "The city stadium had resurfaced its running track before the builders came."
+     ],
+     "answer": 0
     },
     {
      "id": "U6v2-CM-001",
      "tag": "cp-who",
      "level": "B1",
-     "why": "Someone did a job for Mai: Mai had her dress made (by a tailor).",
-     "hint": "Who did the sewing, and who was it for?",
+     "why": "Someone did a job for Mai: Mai had her birthday flowers arranged by a local florist.",
+     "hint": "Who did the arranging, and who was it for?",
      "fb": [
-      "This makes Mai the dressmaker.",
-      "Correct: the tailor did the work for Mai: have + object + V3.",
-      "This says Mai made a dress for the tailor.",
-      "This says Mai was sewing it herself with help."
+      "This makes Mai the one who arranged the flowers, for the florist.",
+      "Correct: the florist did the work for Mai: have + object + V3.",
+      "This is the past perfect: Mai arranged the flowers herself, for the florist.",
+      "This says Mai was arranging the flowers herself, with help."
      ],
      "lesson": 10,
      "type": "equiv",
-     "given": "A local tailor made Mai's school uniform for her.",
+     "given": "A local florist arranged Mai's birthday flowers for her.",
      "stem": "Which sentence is closest in meaning?",
      "options": [
-      "Mai made a school uniform for her tailor.",
-      "Mai had her school uniform made by a local tailor.",
-      "Mai had made her school uniform for a local tailor.",
-      "Mai was making her school uniform with a local tailor."
-     ],
-     "answer": 1
-    },
-    {
-     "id": "U6v2-NEW-N14",
-     "tag": "cp-ads",
-     "level": "B2",
-     "why": "Something bad happened to Nam, caused by the wind: had her sun hat blown into the river. 'Had blown her sun hat' means Nam did it.",
-     "hint": "Did Nam do it, or did it happen to her?",
-     "fb": [
-      "This says Nam did it.",
-      "Correct: a bad experience: have + object + V3.",
-      "Past perfect: Nam did it herself, and the time is wrong.",
-      "The original is a past event, not a prediction."
-     ],
-     "lesson": 2,
-     "type": "equiv",
-     "given": "On the boat tour, the wind blew Nam's sun hat into the river.",
-     "stem": "Which sentence is closest in meaning?",
-     "options": [
-      "On the boat tour, Nam blew her sun hat into the river.",
-      "On the boat tour, Nam had her sun hat blown into the river.",
-      "Nam had blown her sun hat into the river before the boat tour.",
-      "On the next boat tour, Nam's sun hat will be blown into the river."
+      "Mai arranged birthday flowers for her florist.",
+      "Mai had her birthday flowers arranged by a local florist.",
+      "Mai had arranged her birthday flowers for a local florist.",
+      "Mai was arranging her birthday flowers with a local florist."
      ],
      "answer": 1
     }

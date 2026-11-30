@@ -19,6 +19,99 @@ var U6C = {
     "name": "Level check · Who really did it?",
     "items": [
      {
+      "id": "U6v2-NEW-N18",
+      "tag": "cp-who",
+      "level": "B1",
+      "why": "'By a nurse at a clinic' shows someone else did the work, so get (= informal have) + object + V3: got my ears pierced. 'Had pierced my ears' means Pear did it.",
+      "hint": "Look at 'by a nurse'. Did Pear do the piercing?",
+      "fb": [
+       "This says Pear pierced her own ears, but 'by a nurse' shows someone else did.",
+       "Correct: get + object + V3 (informal have); a nurse did the piercing.",
+       "Past perfect: Pear did the piercing herself.",
+       "'Was pierced' cannot take 'my ears' as an object here."
+      ],
+      "lesson": 2,
+      "type": "cloze",
+      "stem": "Ice: I love your new earrings!\nPear: Thanks! I ____ by a nurse at a clinic in Bang Na last week, so these are my first pair.",
+      "options": [
+       "pierced my ears",
+       "got my ears pierced",
+       "had pierced my ears",
+       "was pierced my ears"
+      ],
+      "answer": 1
+     },
+     {
+      "id": "U6v2-TC-A1",
+      "tag": "cp-form",
+      "level": "B1",
+      "why": "The hotel does the job: have a picnic lunch + V3. 'Packed' after 'and' confirms the V3 form.",
+      "hint": "Who makes the lunch: the guest or the hotel? Does the lunch do the job, or receive it?",
+      "fb": [
+       "After have + object (a service), use V3.",
+       "Correct: have + object + V3: the hotel prepares the lunch.",
+       "For a service, use V3: prepared (and packed).",
+       "No 'to' after have + object."
+      ],
+      "err": "E13",
+      "lesson": 12,
+      "type": "cloze",
+      "stem": "THE LANTERN HOUSE, CHIANG MAI: Every guest gets a free map of the old city, and you can have a picnic lunch ____ and packed for your day trip.",
+      "options": [
+       "prepare",
+       "prepared",
+       "preparing",
+       "to prepare"
+      ],
+      "answer": 1
+     },
+     {
+      "id": "U6v2-NEW-N30",
+      "tag": "cp-who",
+      "level": "B1",
+      "why": "'Herself' shows Fah does the work, and 'always' needs the present simple: cuts her sister's hair. 'Has her sister's hair cut' would mean someone else cuts it.",
+      "hint": "Fah is a hairdresser. Who holds the scissors?",
+      "fb": [
+       "Correct: 'herself' and 'always' show Fah does the cutting: present simple active.",
+       "'Is cut' is passive and cannot take an object here.",
+       "This means someone else cuts it, but 'herself' says Fah does.",
+       "Past perfect does not fit 'always' (a habit now)."
+      ],
+      "lesson": 2,
+      "type": "cloze",
+      "stem": "Fah is a trained hairdresser, so she always ____ herself.",
+      "options": [
+       "cuts her sister's hair",
+       "is cut her sister's hair",
+       "has her sister's hair cut",
+       "had cut her sister's hair"
+      ],
+      "answer": 0
+     },
+     {
+      "id": "U6v2-BKA-11",
+      "tag": "cp-form",
+      "level": "B1",
+      "why": "get + object + V3 = have it done.",
+      "hint": "Someone at the shop will fix the zip. Which verb can go before 'this zip fixed'?",
+      "fb": [
+       "'Be this zip fixed' is not English; you need a verb that takes an object.",
+       "'Do this zip fixed' is not English; the causative verb is get or have.",
+       "Correct: get + object + V3 (informal have): someone fixes the zip for us.",
+       "'Take this zip fixed' is not a causative pattern; use get."
+      ],
+      "lesson": 10,
+      "type": "cloze",
+      "stem": "Can we ____ this zip fixed today?",
+      "options": [
+       "be",
+       "do",
+       "get",
+       "take"
+      ],
+      "answer": 2
+     },
+     {
       "id": "U6v2-NEW-N31",
       "tag": "cp-who",
       "level": "B1",
@@ -42,28 +135,28 @@ var U6C = {
       "answer": 3
      },
      {
-      "id": "U6v2-TC-A1",
+      "id": "U6v2-BKA-30",
       "tag": "cp-form",
       "level": "B1",
-      "why": "The hotel does the job: have your laundry + V3. 'Returned' after 'and' confirms the V3 form.",
-      "hint": "Who washes the laundry? Look at the verb after 'and'.",
+      "why": "A plumber did the job, so get + object + V3: we got the kitchen sink unblocked.",
+      "hint": "Who unblocked the sink: us or a plumber? Which pattern does that need?",
       "fb": [
-       "After have + object (a service), use V3.",
-       "Correct: have + object + V3: the hotel does the washing.",
-       "For a service, use V3: washed (and returned).",
-       "No 'to' after have + object."
+       "Not this one. 'We' are the people who arranged the job.",
+       "Not this one. 'The kitchen sink' is the object, in the right place after got.",
+       "Correct: after get + object, use the V3: unblocked.",
+       "Not this one. 'This morning' fits the past tense of got."
       ],
-      "err": "E13",
-      "lesson": 12,
-      "type": "cloze",
-      "stem": "THE LANTERN HOUSE, CHIANG MAI: Every guest is welcomed with a cup of lemongrass tea, and you can have your laundry ____ and returned on the same day.",
-      "options": [
-       "wash",
-       "washed",
-       "washing",
-       "to wash"
+      "lesson": 10,
+      "type": "spot",
+      "stem": "Error: We got the kitchen sink unblock this morning.",
+      "words": [
+       "We",
+       "the kitchen sink",
+       "unblock",
+       "this morning"
       ],
-      "answer": 1
+      "answer": 2,
+      "fix": "unblocked"
      },
      {
       "id": "U6v2-NEW-N33",
@@ -87,77 +180,6 @@ var U6C = {
        "have had them furnished"
       ],
       "answer": 2
-     },
-     {
-      "id": "U6v2-BKA-11",
-      "tag": "cp-form",
-      "level": "B1",
-      "why": "get + object + V3 = have it done.",
-      "hint": "Look at the words around the gap. Who does the action, and what pattern follows the verb?",
-      "fb": [
-       "Correct: get + object + V3 = have it done.",
-       "Close, but not quite. get + object + V3 = have it done.",
-       "Not this one. get + object + V3 = have it done.",
-       "Not this one. get + object + V3 = have it done."
-      ],
-      "lesson": 10,
-      "type": "cloze",
-      "stem": "Can we ____ this zip fixed today?",
-      "options": [
-       "get",
-       "take",
-       "be",
-       "do"
-      ],
-      "answer": 0
-     },
-     {
-      "id": "U6v2-NEW-N35",
-      "tag": "cp-who",
-      "level": "B1",
-      "why": "The lanterns received the action, with 'by the staff' as the doer, so the passive is needed: had been lit. 'Had lit' says the lanterns did the lighting.",
-      "hint": "The lanterns are things. Did they light something, or were they lit?",
-      "fb": [
-       "This part is correct. Look again at the other underlined parts.",
-       "This part is correct. Look again at the other underlined parts.",
-       "Correct: this part is wrong. It should be 'had been lit' (or 'were lit').",
-       "This part is correct. Look again at the other underlined parts."
-      ],
-      "lesson": 2,
-      "type": "spot",
-      "stem": "(1) On the night of the lantern festival, all the (2) lanterns in the garden (3) had lit by the staff, so (4) the guests took lots of photos.",
-      "words": [
-       "On the night of the lantern festival",
-       "lanterns",
-       "had lit",
-       "the guests took"
-      ],
-      "answer": 2,
-      "fix": "had been lit"
-     },
-     {
-      "id": "U6v2-BKA-30",
-      "tag": "cp-form",
-      "level": "B1",
-      "why": "get + object + V3: fixed.",
-      "hint": "Which part breaks a grammar rule? Check the form after have/get + object, and where the tense goes.",
-      "fb": [
-       "Correct: get + object + V3: fixed.",
-       "Not this one. get + object + V3: fixed.",
-       "Not this one. get + object + V3: fixed.",
-       "Close, but not quite. get + object + V3: fixed."
-      ],
-      "lesson": 10,
-      "type": "spot",
-      "stem": "Error: We got the TV fix within an hour.",
-      "words": [
-       "fix",
-       "within an hour",
-       "We",
-       "the TV"
-      ],
-      "answer": 0,
-      "fix": "Correct: get + object + V3: fixed."
      }
     ]
    },
@@ -195,22 +217,22 @@ var U6C = {
        "id": "U6v2-CH-012",
        "tag": "cp-who",
        "level": "B1",
-       "why": "A thing that receives the action takes a plain passive: was rebuilt. Only a person can 'have something rebuilt'.",
-       "hint": "The subject is a roof. Does it build, or is it built?",
+       "why": "A thing that receives the action takes a plain passive: was donated. Only a person or a group can have something done.",
+       "hint": "The subject is a piano. Does it give, or is it given?",
        "fb": [
-        "This makes the roof the builder.",
-        "Correct: the roof receives the action: plain passive.",
-        "This makes the roof the builder.",
-        "A roof cannot arrange a job."
+        "This makes the piano the giver; the clause needs be + V3.",
+        "Correct: the piano receives the action: plain passive.",
+        "This makes the piano the giver.",
+        "A piano cannot arrange a job."
        ],
        "lesson": 10,
        "type": "cloze",
-       "stem": "The temple's old wooden roof ____ in 2019 after a storm damaged it.",
+       "stem": "The school's old piano ____ to a village school in Loei in 2021 after the music room got a new one.",
        "options": [
-        "rebuilt",
-        "was rebuilt",
-        "had rebuilt",
-        "had it rebuilt"
+        "donated",
+        "was donated",
+        "had donated",
+        "had it donated"
        ],
        "answer": 1
       },
@@ -241,24 +263,24 @@ var U6C = {
        "id": "U6v2-BKA-04",
        "tag": "cp-who",
        "level": "B1",
-       "why": "A lobby receives the action: plain passive.",
-       "hint": "Look at the words around the gap. Who does the action, and what pattern follows the verb?",
+       "why": "A floor receives the action: plain passive.",
+       "hint": "Can a floor varnish anything? What does 'last month' tell you?",
        "fb": [
-        "Correct: A lobby receives the action: plain passive.",
-        "Close, but not quite. A lobby receives the action: plain passive.",
-        "Not this one. A lobby receives the action: plain passive.",
-        "Not this one. A lobby receives the action: plain passive."
+        "A floor cannot varnish anything; the sentence needs be + V3: was varnished.",
+        "Correct: the floor received the action last month: was + V3.",
+        "Be + -ing is active and present, but the floor did not varnish anything, and the job was last month.",
+        "This says the floor varnished something; a floor receives the action."
        ],
        "lesson": 10,
        "type": "cloze",
-       "stem": "The hotel lobby ____ last month.",
+       "stem": "The gym floor ____ last month.",
        "options": [
-        "was repainted",
-        "repainted",
-        "is repainting",
-        "had repainted"
+        "varnished",
+        "was varnished",
+        "is varnishing",
+        "had varnished"
        ],
-       "answer": 0
+       "answer": 1
       },
       {
        "id": "U6v2-NEW-N01",
@@ -282,6 +304,30 @@ var U6C = {
         "had made her costumes"
        ],
        "answer": 0
+      },
+      {
+       "id": "U6v2-NEW-N35",
+       "tag": "cp-who",
+       "level": "B1",
+       "why": "The lanterns received the action, with 'by the staff' as the doer, so the passive is needed: were lit (or had been lit). 'Had lit' says the lanterns did the lighting.",
+       "hint": "Who did the lighting? Check that every part of the sentence agrees with that.",
+       "fb": [
+        "This part is correct. Look again at the other underlined parts.",
+        "This part is correct. Look again at the other underlined parts.",
+        "Correct: this part is wrong. It should be 'were lit' (or 'had been lit').",
+        "This part is correct. Look again at the other underlined parts."
+       ],
+       "lesson": 2,
+       "type": "spot",
+       "stem": "(1) On the night of the lantern festival, all the (2) lanterns in the garden (3) had lit by the staff, so (4) the guests took lots of photos.",
+       "words": [
+        "On the night of the lantern festival",
+        "lanterns",
+        "had lit",
+        "the guests took"
+       ],
+       "answer": 2,
+       "fix": "were lit"
       }
      ],
      "theory": {
@@ -343,23 +389,23 @@ var U6C = {
        "id": "U6v2-CH-003",
        "tag": "cp-form",
        "level": "B1",
-       "why": "The guest asks for a service: Could I have + object + V3? The object comes between have and the V3.",
-       "hint": "Who will carry the suitcase: the guest or a porter?",
+       "why": "The diner asks for a service: Could I have + object + V3? The object comes between have and the V3.",
+       "hint": "Who will grill the fish: the diner or the cook?",
        "fb": [
-        "After have + object, use V3: taken.",
+        "After have + object, use V3: grilled.",
         "Correct: a request for a service: have + object + V3.",
-        "The object goes before the V3: have my suitcase taken.",
-        "No 'to' in this causative: have my suitcase taken."
+        "The object goes before the V3: have my fish grilled.",
+        "No 'to' in this causative: have my fish grilled."
        ],
        "err": "E13",
        "lesson": 10,
        "type": "cloze",
-       "stem": "Guest: Excuse me, could I ____ up to my room, please? It's very heavy.",
+       "stem": "Diner: Excuse me, could I ____ instead of fried, please? I'm trying to eat healthily.",
        "options": [
-        "have my suitcase take",
-        "have my suitcase taken",
-        "have taken my suitcase",
-        "have my suitcase to take"
+        "have my fish grill",
+        "have my fish grilled",
+        "have grilled my fish",
+        "have my fish to grill"
        ],
        "answer": 1
       },
@@ -391,23 +437,23 @@ var U6C = {
        "id": "U6v2-CH-024",
        "tag": "cp-form",
        "level": "B1",
-       "why": "Have + object + V3 for a service someone else does: have her hair styled.",
-       "hint": "Her aunt does the job. What form follows 'have her hair'?",
+       "why": "Have + object + V3 for a service someone else does: have her apron embroidered.",
+       "hint": "Who will do the embroidery: Dao or her aunt?",
        "fb": [
-        "After have + object (service), use V3: styled.",
+        "After have + object (service), use V3: embroidered.",
         "Correct: have + object + V3.",
-        "For a service, use V3: styled.",
+        "For a service, use V3: embroidered.",
         "No 'to' after have + object."
        ],
        "err": "E13",
        "lesson": 10,
        "type": "cloze",
-       "stem": "Before the photo shoot, the bride wanted to have her hair ____ by her aunt, a stylist.",
+       "stem": "Before the cooking contest, Dao wanted to have her apron ____ by her aunt, a dressmaker.",
        "options": [
-        "style",
-        "styled",
-        "styling",
-        "to style"
+        "embroider",
+        "embroidered",
+        "embroidering",
+        "to embroider"
        ],
        "answer": 1
       },
@@ -426,7 +472,7 @@ var U6C = {
        "err": "E13",
        "lesson": 11,
        "type": "cloze",
-       "stem": "Don't worry, sir. I'll have a taxi ____ for you for six o'clock.",
+       "stem": "Don't worry, madam. I'll have a taxi ____ for you for six o'clock.",
        "options": [
         "book",
         "booked",
@@ -439,24 +485,48 @@ var U6C = {
        "id": "U6v2-NEW-N26",
        "tag": "cp-form",
        "level": "B1",
-       "why": "The café does the printing, so get + object + V3: get your name printed. The object (your name) comes before the V3.",
-       "hint": "Who prints the name? Then: get + what + which form?",
+       "why": "The copy shop does the laminating, so get + object + V3: get your poster laminated. The object (your poster) comes before the V3.",
+       "hint": "Who does the laminating? Then: get + what + which form?",
        "fb": [
-        "After get + object, use V3: printed.",
-        "The object goes before the V3: get your name printed.",
-        "Correct: get + object + V3; the café prints it for you.",
+        "After get + object, use V3: laminated.",
+        "The object goes before the V3: get your poster laminated.",
+        "Correct: get + object + V3; the copy shop laminates it for you.",
         "No 'to' after get + object when the object receives the action."
        ],
        "lesson": 2,
        "type": "cloze",
-       "stem": "OPENING OFFER: This week only, you can ____ on a complimentary tote bag when you buy two coffees.",
+       "stem": "BACK-TO-SCHOOL OFFER: This week only, you can ____ for free when you spend 200 baht at our copy shop.",
        "options": [
-        "get your name print",
-        "get printed your name",
-        "get your name printed",
-        "get your name to print"
+        "get your poster laminate",
+        "get laminated your poster",
+        "get your poster laminated",
+        "get your poster to laminate"
        ],
        "answer": 2
+      },
+      {
+       "id": "U6v2-NEW-N19",
+       "tag": "cp-form",
+       "level": "B1",
+       "why": "The therapists do the job, so have + object + V3: have their feet and shoulders massaged by trained therapists.",
+       "hint": "Who does the massage? Check the verb after the object.",
+       "fb": [
+        "This part is correct. Look again at the other underlined parts.",
+        "This part is correct. Look again at the other underlined parts.",
+        "Correct: this part is wrong. It should be 'massaged'.",
+        "This part is correct. Look again at the other underlined parts."
+       ],
+       "lesson": 2,
+       "type": "spot",
+       "stem": "(1) At Lotus Spa, guests can have their (2) feet and shoulders (3) massage by (4) trained therapists, with complimentary ginger tea.",
+       "words": [
+        "At Lotus Spa",
+        "feet",
+        "massage",
+        "trained therapists"
+       ],
+       "answer": 2,
+       "fix": "massaged"
       }
      ],
      "theory": {
@@ -487,7 +557,7 @@ var U6C = {
     },
     {
      "id": "u6c1s3",
-     "name": "Something bad happened to her thing: had her bag stolen",
+     "name": "Something bad happened to her thing: had her kite torn",
      "cefr": "B1+",
      "items": [
       {
@@ -517,22 +587,22 @@ var U6C = {
        "id": "U6v2-NEW-N39",
        "tag": "cp-experience",
        "level": "B1",
-       "why": "Something bad happened to the guests' car: have + object + V3 (bad-experience sense): had our car scratched. 'Had scratched our car' means they did it.",
-       "hint": "Did the guests damage the car, or did something bad happen to them?",
+       "why": "Something bad happened to the guests: have + object + V3 (bad-experience sense): had our sleep interrupted. 'Had interrupted our sleep' means they did it.",
+       "hint": "Did the guests spoil their own sleep, or did something bad happen to them?",
        "fb": [
-        "This says you scratched your own car, but you were asleep.",
-        "Correct: a bad experience: have + object + V3 (someone else did it).",
-        "Past perfect: you did the scratching.",
-        "'Were scratched' cannot take 'our car' as an object."
+        "This says you interrupted your own sleep, but the karaoke party did.",
+        "Correct: a bad experience: have + object + V3 (the karaoke party did it).",
+        "Past perfect: you did the interrupting.",
+        "'Were interrupted' cannot take 'our sleep' as an object."
        ],
        "lesson": 2,
        "type": "cloze",
-       "stem": "Review: Park inside the hotel gates. Last night we ____ in the street outside while we were asleep.",
+       "stem": "Review: Ask for a room at the back. On Saturday night we ____ at 3 a.m. when the bar next door started a karaoke party.",
        "options": [
-        "scratched our car",
-        "had our car scratched",
-        "had scratched our car",
-        "were scratched our car"
+        "interrupted our sleep",
+        "had our sleep interrupted",
+        "had interrupted our sleep",
+        "were interrupted our sleep"
        ],
        "answer": 1
       },
@@ -558,6 +628,29 @@ var U6C = {
         "had snatched her sunglasses"
        ],
        "answer": 2
+      },
+      {
+       "id": "U6v2-BKA-32",
+       "tag": "cp-experience",
+       "level": "B2",
+       "why": "Bad experience: had + object + V3.",
+       "hint": "Pim didn't delete anything. Which verb shows that something bad happened to her essay?",
+       "fb": [
+        "'Pim was her essay deleted' is not English: Pim is the person, not the thing deleted.",
+        "Correct: a bad experience: had + object + V3.",
+        "'Did' needs a base verb after it, not 'her essay deleted'.",
+        "'Been' needs has/have/had before it, so it cannot be the main verb here."
+       ],
+       "lesson": 10,
+       "type": "cloze",
+       "stem": "Pim ____ her essay deleted when the laptop crashed.",
+       "options": [
+        "was",
+        "had",
+        "did",
+        "been"
+       ],
+       "answer": 1
       }
      ],
      "theory": {
@@ -602,45 +695,45 @@ var U6C = {
       "id": "U6v2-CH-026",
       "tag": "cp-tense",
       "level": "C1",
-      "why": "The museum arranged the job, which is now finished: present perfect causative, has had its signs translated.",
-      "hint": "Is the job finished? Where does the object go?",
+      "why": "The school arranged one job, which is now finished and has a result now: present perfect causative, has had its drinking water analysed.",
+      "hint": "Is this a regular habit or one job that is now finished? Who did the analysing?",
       "fb": [
-       "The job is finished after the complaints: use the present perfect.",
-       "Correct: the museum arranged it: has had + object + V3.",
+       "The present simple describes a regular habit, but this job was done once, after the stomach aches.",
+       "Correct: the school arranged it: has had + object + V3.",
        "The object goes before the V3.",
-       "A passive cannot have 'its signs' after it."
+       "A passive cannot have 'its drinking water' after it."
       ],
       "lesson": 12,
       "type": "cloze",
-      "stem": "After visitors complained, the museum ____ into English, Chinese and Japanese.",
+      "stem": "After several students got stomach aches, the school ____ at a lab; the results show that it is safe.",
       "options": [
-       "has its signs translated",
-       "has had its signs translated",
-       "has had translated its signs",
-       "has been translated its signs"
+       "has its drinking water analysed",
+       "has had its drinking water analysed",
+       "has had analysed its drinking water",
+       "has been analysed its drinking water"
       ],
       "answer": 1
      },
      {
-      "id": "U6v2-NEW-N07",
+      "id": "U6v2-NEW-N06",
       "tag": "cp-modal",
-      "level": "C1",
-      "why": "After a preposition, the shell is -ing on have: having her hair styled. 'By a stylist' shows someone else did it, so 'having styled her hair' (Pim did it) is wrong.",
-      "hint": "What form follows 'after'? Then check who did the styling.",
+      "level": "B2",
+      "why": "The showroom staff adjust the brakes, so the shell 'to' goes on have and the V3 stays: to have their brakes adjusted. 'Having' cannot follow 'eligible' here, and there is no second 'to' after the object.",
+      "hint": "Who will work on the brakes: the customer or the showroom staff? Then check what 'eligible' needs.",
       "fb": [
-       "After a preposition (after), use -ing: having.",
-       "After a preposition (after), use -ing: having.",
-       "Correct: after + having + object + V3; the stylist did it.",
-       "This means Pim styled it herself, but 'by a stylist' says someone else did."
+       "After have + object, use V3: adjusted.",
+       "'Eligible' is followed by to + verb here, not -ing.",
+       "Correct: to + have + object + V3; the showroom adjusts the brakes.",
+       "No 'to' after have + object: the brakes receive the action, so use V3."
       ],
       "lesson": 2,
       "type": "cloze",
-      "stem": "After ____ by a stylist at the Old Town Spa, Pim felt ready for the gala dinner.",
+      "stem": "FINE PRINT: Customers who buy a new car from our showroom are eligible ____ free of charge for one year.",
       "options": [
-       "had her hair styled",
-       "have her hair styled",
-       "having her hair styled",
-       "having styled her hair"
+       "to have their brakes adjust",
+       "having their brakes adjusted",
+       "to have their brakes adjusted",
+       "to have their brakes to adjust"
       ],
       "answer": 2
      },
@@ -669,25 +762,49 @@ var U6C = {
       "fix": "did you have all your clothes"
      },
      {
-      "id": "U6v2-NEW-N23",
+      "id": "U6v2-NEW-N07",
       "tag": "cp-modal",
-      "level": "B2",
-      "why": "The shell 'needs to' goes on have, the object comes next and the V3 stays: needs to have her van repaired.",
-      "hint": "What comes after 'needs'? Then where does the object go?",
+      "level": "C1",
+      "why": "After a preposition, the shell is -ing on have: having her eyebrows shaped. Someone at the salon did the job, so the V3 (shaped) follows the object.",
+      "hint": "What form follows 'after'? Then ask who did the shaping.",
       "fb": [
-       "After 'needs', use to + have.",
-       "After have + object, use V3: repaired.",
-       "Correct: needs to + have + object + V3; a mechanic will do it.",
-       "The object goes before the V3; this reads as if she did the repair."
+       "After a preposition (after), use -ing, not a past form: having.",
+       "After a preposition (after), use -ing: having.",
+       "Correct: after + having + object + V3; someone at the salon did it.",
+       "For a job someone else does, use V3 after the object: shaped."
       ],
       "lesson": 2,
       "type": "cloze",
-      "stem": "Review: The guide's hospitality was wonderful, but she really needs ____ before the next tour: the side door wouldn't close.",
+      "stem": "After ____ at a salon in Siam Square, Tarn couldn't stop looking in the mirror.",
       "options": [
-       "have her van repaired",
-       "having her van repair",
-       "to have her van repaired",
-       "to have repaired her van"
+       "had her eyebrows shaped",
+       "have her eyebrows shaped",
+       "having her eyebrows shaped",
+       "having her eyebrows shaping"
+      ],
+      "answer": 2
+     },
+     {
+      "id": "U6v2-NEW-N24",
+      "tag": "cp-modal",
+      "level": "B1",
+      "why": "Khun Somsri arranges it, the vet does it, this Saturday: will have her three dogs vaccinated. The tense goes on have.",
+      "hint": "Who arranges the job, who does it, and when?",
+      "fb": [
+       "The original is about this Saturday, not last Saturday.",
+       "This makes the vet the person who arranges the job.",
+       "Correct: will + have + object + V3; the vet does it.",
+       "This says Khun Somsri does the work herself."
+      ],
+      "lesson": 2,
+      "type": "equiv",
+      "given": "A vet is coming to Khun Somsri's farm this Saturday to vaccinate her three dogs.",
+      "stem": "Which sentence is closest in meaning?",
+      "options": [
+       "Last Saturday, Khun Somsri had her three dogs vaccinated.",
+       "This Saturday, the vet will have Khun Somsri's dogs vaccinated.",
+       "This Saturday, Khun Somsri will have her three dogs vaccinated.",
+       "This Saturday, Khun Somsri will vaccinate her three dogs herself."
       ],
       "answer": 2
      }
@@ -704,23 +821,23 @@ var U6C = {
        "tag": "cp-tense",
        "level": "B1",
        "why": "be having + object + V3 for a service.",
-       "hint": "Look at the words around the gap. Who does the action, and what pattern follows the verb?",
+       "hint": "Workers are doing the job this week. Which verb can go before 'the garden fence mended'?",
        "fb": [
-        "Not this one. be having + object + V3 for a service.",
-        "Close, but not quite. be having + object + V3 for a service.",
-        "Correct: be having + object + V3 for a service.",
-        "Not this one. be having + object + V3 for a service."
+        "'Doing the garden fence mended' is not English; the causative verb is have.",
+        "'Being' cannot take 'the garden fence' as an object; use having.",
+        "You ask a person, not a fence: 'asking the garden fence mended' is not English.",
+        "Correct: are having + object + V3: workers are mending the fence this week."
        ],
        "lesson": 10,
        "type": "cloze",
-       "stem": "We're ____ the kitchen repainted this week.",
+       "stem": "We're ____ the garden fence mended this week.",
        "options": [
-        "asking",
         "doing",
-        "having",
-        "being"
+        "being",
+        "asking",
+        "having"
        ],
-       "answer": 2
+       "answer": 3
       },
       {
        "id": "U6v2-BKM-11",
@@ -749,7 +866,7 @@ var U6C = {
        "id": "U6v2-NEW-N10",
        "tag": "cp-tense",
        "level": "B1",
-       "why": "'Right now' and 'isn't ready yet' need the present continuous, and it goes on have: are having the air conditioner repaired. The V3 stays the same.",
+       "why": "'Right now' and 'isn't open yet' need the present continuous, and it goes on have: are having a new projector set up. The V3 stays the same.",
        "hint": "Look at the time words. Which tense goes on 'have'?",
        "fb": [
         "'Right now' needs the present continuous, not the past.",
@@ -759,7 +876,7 @@ var U6C = {
        ],
        "lesson": 2,
        "type": "cloze",
-       "stem": "Front desk: I'm sorry, room 305 isn't ready yet. We ____ the air conditioner in it repaired right now.",
+       "stem": "Librarian: I'm sorry, the study room isn't open yet. We ____ a new projector set up in it right now.",
        "options": [
         "had",
         "have had",
@@ -767,6 +884,54 @@ var U6C = {
         "were having"
        ],
        "answer": 2
+      },
+      {
+       "id": "U6v2-NEW-N25",
+       "tag": "cp-tense",
+       "level": "B1",
+       "why": "'Last month' needs the past simple on get, then the object, then the V3: got mine tightened. Someone at the bike shop did the job.",
+       "hint": "Who tightened the chain: Prim or someone at the shop? And when did it happen?",
+       "fb": [
+        "Correct: past simple on get + object + V3.",
+        "'Last month' needs the past: got.",
+        "The object goes before the V3: got mine tightened.",
+        "Wrong tense for 'last month', and the object goes before the V3."
+       ],
+       "lesson": 2,
+       "type": "cloze",
+       "stem": "Aom: The chain on my bike keeps slipping!\nPrim: Mine did that too. I ____ at the bike shop in Soi 5 last month, and it only took ten minutes.",
+       "options": [
+        "got mine tightened",
+        "get mine tightened",
+        "got tightened mine",
+        "have got tightened mine"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "U6v2-EI-011",
+       "tag": "cp-tense",
+       "level": "B1",
+       "why": "'Yesterday afternoon' is finished past time, so the past simple: Ying had her new sunhat chewed to pieces (a bad experience).",
+       "hint": "Look at the time phrase at the start.",
+       "fb": [
+        "Correct: this part is wrong. It should be 'had'.",
+        "This part is correct. Look again at the other underlined parts.",
+        "This part is correct. Look again at the other underlined parts.",
+        "This part is correct. Look again at the other underlined parts."
+       ],
+       "err": "tense",
+       "lesson": 13,
+       "type": "spot",
+       "stem": "Yesterday afternoon, Ying (1) has her new sunhat (2) chewed to pieces by her (3) neighbour's puppy, so she (4) wore a cap to the party.",
+       "words": [
+        "has",
+        "chewed",
+        "neighbour's puppy",
+        "wore"
+       ],
+       "answer": 0,
+       "fix": "had"
       },
       {
        "id": "U6v2-CH-015",
@@ -850,23 +1015,23 @@ var U6C = {
        "id": "U6v2-CH-016",
        "tag": "cp-modal",
        "level": "B1",
-       "why": "Need + to-infinitive, then the causative: need to have new ones taken.",
-       "hint": "What follows 'need' before another verb?",
+       "why": "Need + to-infinitive, then the causative: need to have it refilled. The shop refills the cartridge for you.",
+       "hint": "What follows 'need' before another verb? Who will refill the cartridge?",
        "fb": [
         "After need, use to: need to have…",
-        "After have + object, use V3: taken.",
-        "'Need having' is not used; say need to have.",
+        "After have + object, use V3: refilled.",
+        "'Need having' is not used here; say need to have.",
         "Correct: need + to-infinitive + have + object + V3."
        ],
        "err": "E13",
        "lesson": 10,
        "type": "cloze",
-       "stem": "Your visa photos are too old. You need ____ at a photo studio before you apply.",
+       "stem": "The ink cartridge in your printer is empty. You need ____ at the shop in the mall before you print your project.",
        "options": [
-        "have new ones taken",
-        "to have new ones take",
-        "having new ones taken",
-        "to have new ones taken"
+        "have it refilled",
+        "to have it refill",
+        "having it refilled",
+        "to have it refilled"
        ],
        "answer": 3
       },
@@ -899,24 +1064,24 @@ var U6C = {
        "id": "U6v2-BKA-08",
        "tag": "cp-modal",
        "level": "B1",
-       "why": "going to have + object + V3.",
-       "hint": "Look at the words around the gap. Who does the action, and what pattern follows the verb?",
+       "why": "The passport office does the job: going to have + object + V3 (have my passport renewed).",
+       "hint": "Who renews the passport: you or the passport office?",
        "fb": [
-        "Not this one. going to have + object + V3.",
-        "Not this one. going to have + object + V3.",
-        "Correct: going to have + object + V3.",
-        "Close, but not quite. going to have + object + V3."
+        "After have + object, use V3 for a job someone else does: renewed, not renew.",
+        "Correct: going to have + object + V3; the passport office renews it.",
+        "-ing would mean the passport is doing something; use V3: renewed.",
+        "No 'to' after have + object: have my passport renewed."
        ],
        "lesson": 10,
        "type": "cloze",
-       "stem": "I'm going to have my teeth ____ before the trip.",
+       "stem": "I'm going to have my passport ____ before the summer holiday.",
        "options": [
-        "checking",
-        "to check",
-        "checked",
-        "check"
+        "renew",
+        "renewed",
+        "renewing",
+        "to renew"
        ],
-       "answer": 2
+       "answer": 1
       },
       {
        "id": "U6v2-NEW-N09",
@@ -940,6 +1105,29 @@ var U6C = {
         "to fill"
        ],
        "answer": 1
+      },
+      {
+       "id": "U6v2-NEW-N23",
+       "tag": "cp-modal",
+       "level": "B2",
+       "why": "The shell 'needs to' goes on have, the object comes next and the V3 stays: needs to have her van repaired.",
+       "hint": "What comes after 'needs'? Then where does the object go?",
+       "fb": [
+        "After 'needs', use to + have.",
+        "After have + object, use V3: repaired.",
+        "Correct: needs to + have + object + V3; a mechanic will do it.",
+        "No 'to' after have + object: the van receives the action, so use V3."
+       ],
+       "lesson": 2,
+       "type": "cloze",
+       "stem": "Review: The guide's hospitality was wonderful, but she really needs ____ before the next tour: the side door wouldn't close.",
+       "options": [
+        "have her van repaired",
+        "having her van repair",
+        "to have her van repaired",
+        "to have her van to repair"
+       ],
+       "answer": 2
       }
      ],
      "theory": {
@@ -1024,39 +1212,39 @@ var U6C = {
        "tag": "cp-dosupport",
        "level": "B2",
        "why": "Causative have uses do/did in questions.",
-       "hint": "Look at the words around the gap. Who does the action, and what pattern follows the verb?",
+       "hint": "The main verb 'have' is already in the question. Which helper word makes a question with it?",
        "fb": [
-        "Not this one. Causative have uses do/did in questions.",
-        "Correct: Causative have uses do/did in questions.",
-        "Close, but not quite. Causative have uses do/did in questions.",
-        "Not this one. Causative have uses do/did in questions."
+        "Correct: causative have makes questions with do/did: Did you have…?",
+        "'Had you have' puts two forms of have together; questions use did.",
+        "'Have you have' is not possible; use did + have.",
+        "'Were' goes with a passive or -ing, not with 'have the photos printed'."
        ],
        "lesson": 10,
        "type": "cloze",
        "stem": "____ you have the photos printed at the mall?",
        "options": [
-        "Have",
         "Did",
         "Had",
+        "Have",
         "Were"
        ],
-       "answer": 1
+       "answer": 0
       },
       {
        "id": "U6v2-NEW-N12",
        "tag": "cp-dosupport",
        "level": "B2",
-       "why": "Questions with causative have use do/did: Did you have that shirt cleaned…? The second question ('did you use') confirms the past simple.",
-       "hint": "Look at the second question: 'or did you use…'. Make the first one the same way.",
+       "why": "Questions with causative have use do/did: Did you have that tour booked…? The second question ('did you use') confirms the past simple.",
+       "hint": "When did the booking happen? And who booked the tour: the guest or the front desk?",
        "fb": [
         "Questions with causative have use do/did: Did you have…?",
-        "'Have you that shirt cleaned' is not possible; use do/did.",
+        "'Have you that tour booked' is not possible; use do/did.",
         "After did, use the base form: have.",
         "Correct: past question with did + have + object + V3."
        ],
        "lesson": 2,
        "type": "cloze",
-       "stem": "Manager's reply: Thank you for your review. ____ that shirt cleaned by our laundry team, or did you use the shop next door?",
+       "stem": "Manager's reply: Thank you for your review. ____ that tour booked by our front desk, or did you use the agency next door?",
        "options": [
         "Had you",
         "Have you",
@@ -1105,63 +1293,87 @@ var U6C = {
     "name": "Level check · Traps in ads and reviews",
     "items": [
      {
+      "id": "U6v2-NEW-N37",
+      "tag": "cp-vs-perfect",
+      "level": "B2",
+      "why": "'Had cooked the whole dinner herself' is the past perfect: Khun Noi did the work before the guests came. 'Had the whole dinner cooked' would mean someone else cooked it.",
+      "hint": "'Had cooked … herself': who held the pan?",
+      "fb": [
+       "This is causative (someone else cooks) and present.",
+       "Correct: had cooked (past perfect) = she did it, earlier.",
+       "This swaps the roles.",
+       "Causative: someone else cooked it for her."
+      ],
+      "lesson": 2,
+      "type": "equiv",
+      "given": "Before the guests arrived, Khun Noi had cooked the whole dinner herself.",
+      "stem": "Which sentence is closest in meaning?",
+      "options": [
+       "Khun Noi is having the whole dinner cooked for the guests.",
+       "Khun Noi did all the cooking herself before the guests arrived.",
+       "The guests had cooked the whole dinner before Khun Noi arrived.",
+       "Khun Noi had the whole dinner cooked before the guests arrived."
+      ],
+      "answer": 1
+     },
+     {
       "id": "U6v2-BKA-33",
       "tag": "cp-form",
       "level": "B1",
       "why": "have + object + V3: had her hair dyed.",
-      "hint": "Look at the words around the gap. Who does the action, and what pattern follows the verb?",
+      "hint": "Who dyed Mai's hair: Mai or a hairdresser?",
       "fb": [
-       "Not this one. have + object + V3: had her hair dyed.",
-       "Close, but not quite. have + object + V3: had her hair dyed.",
-       "Not this one. have + object + V3: had her hair dyed.",
-       "Correct: have + object + V3: had her hair dyed."
+       "After have + object, use V3 for a job someone else does: dyed.",
+       "Correct: have + object + V3; a hairdresser dyed it.",
+       "-ing would mean the hair is doing the dyeing; use V3: dyed.",
+       "No 'to' after have + object: had her hair dyed."
       ],
       "lesson": 10,
       "type": "cloze",
       "stem": "Mai had her hair ____ purple for Songkran.",
       "options": [
-       "dyeing",
        "dye",
-       "to dye",
-       "dyed"
+       "dyed",
+       "dyeing",
+       "to dye"
       ],
-      "answer": 3
+      "answer": 1
      },
      {
       "id": "U6v2-BKB-02",
       "tag": "cp-form",
       "level": "B1",
       "why": "have + object + V3: translated.",
-      "hint": "Which part breaks a grammar rule? Check the form after have/get + object, and where the tense goes.",
+      "hint": "Who translated the menu: us or a translator? Which pattern does that need?",
       "fb": [
-       "Close, but not quite. have + object + V3: translated.",
-       "Correct: have + object + V3: translated.",
-       "Not this one. have + object + V3: translated.",
-       "Not this one. have + object + V3: translated."
+       "Not this one. 'We' are the people who arranged the job.",
+       "Not this one. 'The menu' is the object, in the right place after had.",
+       "Correct: after have + object, use the V3: translated.",
+       "Not this one. 'Into English' correctly says which language."
       ],
       "lesson": 10,
       "type": "spot",
       "stem": "Error: We had the menu translate into English.",
       "words": [
        "We",
+       "the menu",
        "translate",
-       "into English",
-       "the menu"
+       "into English"
       ],
-      "answer": 1,
-      "fix": "Correct: have + object + V3: translated."
+      "answer": 2,
+      "fix": "translated"
      },
      {
       "id": "U6v2-BKB-16",
       "tag": "cp-form",
       "level": "B1",
       "why": "have + object + V3: had our room vacuumed.",
-      "hint": "Look at the words around the gap. Who does the action, and what pattern follows the verb?",
+      "hint": "You were out, so who cleaned the room? What form shows a finished job done for you?",
       "fb": [
-       "Close, but not quite. have + object + V3.",
-       "Correct: have + object + V3.",
-       "Not this one. have + object + V3.",
-       "Not this one. have + object + V3."
+       "After have + object, use V3: vacuumed.",
+       "Correct: have + object + V3; the hotel staff vacuumed it while we were out.",
+       "No 'to' after have + object: had our room vacuumed.",
+       "-ing would mean the room is doing the vacuuming; use V3: vacuumed."
       ],
       "lesson": 10,
       "type": "cloze",
@@ -1176,24 +1388,24 @@ var U6C = {
      },
      {
       "id": "U6v2-BKM-34",
-      "tag": "cp-form",
+      "tag": "cp-ads",
       "level": "B1",
-      "why": "have + object + V3: had the windows washed.",
-      "hint": "Look at the words around the gap. Who does the action, and what pattern follows the verb?",
+      "why": "Someone moved the desks for us: have + object + V3: had all the desks moved.",
+      "hint": "Did we carry the desks ourselves? Is the job finished?",
       "fb": [
-       "Not this one. have + object + V3.",
-       "Correct: have + object + V3.",
-       "Close, but not quite. have + object + V3.",
-       "Not this one. have + object + V3."
+       "After have + object, use V3 for a job others do: moved, not move.",
+       "Correct: have + object + V3; someone moved the desks for us.",
+       "-ing makes it sound as if the desks were moving by themselves; use V3: moved.",
+       "No 'to' after have + object: had all the desks moved."
       ],
       "lesson": 14,
       "type": "cloze",
-      "stem": "We had the windows ____ before the guests arrived.",
+      "stem": "We had all the desks ____ into the hall before the exam.",
       "options": [
-       "to wash",
-       "washed",
-       "wash",
-       "washing"
+       "move",
+       "moved",
+       "moving",
+       "to move"
       ],
       "answer": 1
      }
@@ -1206,25 +1418,48 @@ var U6C = {
      "cefr": "B2",
      "items": [
       {
-       "id": "U6v2-CH-021",
+       "id": "U6v2-CH-001",
        "tag": "cp-vs-perfect",
        "level": "B1",
-       "why": "A seller took the photo for Hana: had her photo taken. The past perfect would mean she took it herself.",
-       "hint": "Look at the end of the sentence: who held the camera?",
+       "why": "He can't bake, so the bakery did it: have + object + V3. 'Had baked a fruit cake' is the past perfect, meaning he baked it himself.",
+       "hint": "Can he do the baking himself? Who did the work?",
        "fb": [
-        "Correct: someone else took it: have + object + V3.",
-        "Past perfect: Hana took the photo herself.",
-        "This says Hana was taking it.",
-        "This says Hana took a selfie, but the seller took the photo."
+        "Correct: someone else did the work, so have + object + V3.",
+        "This is the past perfect: he baked the cake himself, but he can't bake.",
+        "This says he was baking it himself.",
+        "This says he baked it himself, but he can't bake."
        ],
        "lesson": 10,
        "type": "cloze",
-       "stem": "At the floating market, Hana ____ by a boat seller in a straw hat.",
+       "stem": "Joy's uncle can't bake, so he ____ at a bakery in Ari for his daughter's birthday.",
        "options": [
-        "had her photo taken",
-        "had taken her photo",
-        "was taking her photo",
-        "took a photo of herself"
+        "had a fruit cake baked",
+        "had baked a fruit cake",
+        "was baking a fruit cake",
+        "baked a fruit cake himself"
+       ],
+       "answer": 0
+      },
+      {
+       "id": "U6v2-CH-021",
+       "tag": "cp-vs-perfect",
+       "level": "B1",
+       "why": "A woman on the beach massaged Gift's shoulders: had her shoulders massaged. The past perfect would mean Gift did it herself.",
+       "hint": "Look at the end of the sentence: whose hands did the work?",
+       "fb": [
+        "Correct: someone else did it: have + object + V3.",
+        "Past perfect: Gift massaged her own shoulders.",
+        "This says Gift did the massage herself, but a woman on the beach did it.",
+        "This says Gift was doing the massage herself."
+       ],
+       "lesson": 10,
+       "type": "cloze",
+       "stem": "On the beach at Hua Hin, Gift ____ by a woman sitting under a palm tree.",
+       "options": [
+        "had her shoulders massaged",
+        "had massaged her shoulders",
+        "massaged her own shoulders",
+        "was massaging her shoulders"
        ],
        "answer": 0
       },
@@ -1232,23 +1467,23 @@ var U6C = {
        "id": "U6v2-CH-023",
        "tag": "cp-vs-perfect",
        "level": "B1",
-       "why": "A dentist did it, so had + object + V3: I had my teeth cleaned.",
-       "hint": "Who cleans your teeth at a dental clinic?",
+       "why": "Someone at the shop did it, so had + object + V3: I had a spare key cut. 'Had cut a spare key' is the past perfect: you did it yourself.",
+       "hint": "Who cuts keys at a key shop: the customer or the staff?",
        "fb": [
-        "Correct: the dentist did it: have + object + V3.",
-        "Past perfect: you cleaned them yourself.",
-        "This says you were cleaning them yourself.",
-        "No 'to' after have + object: had my teeth cleaned."
+        "Correct: someone at the shop did it: have + object + V3.",
+        "Past perfect: you cut the key yourself.",
+        "This says you cut it yourself, but the staff at a key shop do it.",
+        "This says you were cutting it yourself."
        ],
        "err": "E13",
        "lesson": 10,
        "type": "cloze",
-       "stem": "I ____ at the dental clinic on Sukhumvit Road last week. It only took twenty minutes.",
+       "stem": "I ____ at the key shop in the mall last week. It only took five minutes.",
        "options": [
-        "had my teeth cleaned",
-        "had cleaned my teeth",
-        "was cleaning my teeth",
-        "had my teeth to clean"
+        "had a spare key cut",
+        "had cut a spare key",
+        "cut a spare key myself",
+        "was cutting a spare key"
        ],
        "answer": 0
       },
@@ -1279,22 +1514,22 @@ var U6C = {
        "id": "U6v2-NEW-N03",
        "tag": "cp-vs-perfect",
        "level": "B2",
-       "why": "'All by herself' means Khun Dao did it, earlier than 'arrived': past perfect had painted the lobby. 'Had the lobby painted' would mean she paid someone else.",
-       "hint": "Look at 'all by herself'. Who held the brush?",
+       "why": "Fon is still holding the vacuum cleaner, so she did it herself, earlier than 'got home': past perfect had vacuumed the whole flat. 'Had the whole flat vacuumed' would mean she paid someone else.",
+       "hint": "What is Fon holding? Who did the vacuuming?",
        "fb": [
-        "This means someone else painted it, but 'all by herself' says she did.",
-        "Correct: past perfect; she did the painting before the guests arrived.",
-        "Present perfect does not fit a past story ('arrived').",
-        "'Was painted' cannot take 'the lobby' as an object here."
+        "This means someone else vacuumed it, but Fon is still holding the vacuum cleaner.",
+        "Correct: past perfect; Fon did the vacuuming before her parents got home.",
+        "Present perfect does not fit a past story ('got home').",
+        "'Was vacuumed' cannot take 'the whole flat' as an object here."
        ],
        "lesson": 2,
        "type": "cloze",
-       "stem": "By the time the first guests arrived, Khun Dao ____ all by herself, so the lobby still smelled of fresh paint.",
+       "stem": "When her parents got home from work, they were amazed: Fon ____, and she was still holding the vacuum cleaner.",
        "options": [
-        "had the lobby painted",
-        "had painted the lobby",
-        "has painted the lobby",
-        "was painted the lobby"
+        "had the whole flat vacuumed",
+        "had vacuumed the whole flat",
+        "has vacuumed the whole flat",
+        "was vacuumed the whole flat"
        ],
        "answer": 1
       }
@@ -1380,22 +1615,22 @@ var U6C = {
        "id": "U6v2-NEW-N34",
        "tag": "cp-thing",
        "level": "B2",
-       "why": "The shoes are things that received the action, so use the Unit 5 passive: were polished. 'Had them polished' needs a person as the subject.",
-       "hint": "The shoes are the subject. Can shoes arrange a job?",
+       "why": "The fridge is a thing that received the action, so use the Unit 5 passive: was restocked. 'Had it restocked' needs a person as the subject.",
+       "hint": "The fridge is the subject. Can a fridge arrange a job?",
        "fb": [
-        "The shoes did not polish anything; the clause needs be + V3.",
-        "Correct: the shoes received the action: be + V3.",
-        "Be + -ing is active: the shoes were doing the polishing.",
-        "Shoes cannot arrange a service; only a person can have something done."
+        "The fridge did not restock anything; the clause needs be + V3.",
+        "Correct: the fridge received the action: be + V3.",
+        "Be + -ing is active: the fridge was doing the restocking.",
+        "A fridge cannot arrange a service; only a person can have something done."
        ],
        "lesson": 2,
        "type": "cloze",
-       "stem": "Review: The amenities lived up to the photos, and our shoes ____ outside the door every night!",
+       "stem": "Review: The view from our balcony was lovely, and the mini-fridge in our room ____ with free drinks every morning!",
        "options": [
-        "polished",
-        "were polished",
-        "were polishing",
-        "had them polished"
+        "restocked",
+        "was restocked",
+        "was restocking",
+        "had it restocked"
        ],
        "answer": 1
       },
@@ -1403,25 +1638,25 @@ var U6C = {
        "id": "U6v2-BKA-40",
        "tag": "cp-thing",
        "level": "B2",
-       "why": "A temple receives the action: was repainted.",
-       "hint": "Which part breaks a grammar rule? Check the form after have/get + object, and where the tense goes.",
+       "why": "Dictionaries receive the action, so the passive is needed: had been labelled (or were labelled). 'Had labelled' says the dictionaries did the labelling.",
+       "hint": "Did the dictionaries do the labelling, or did someone do it to them?",
        "fb": [
-        "Correct: A temple receives the action: was repainted.",
-        "Not this one. A temple receives the action: was repainted.",
-        "Not this one. A temple receives the action: was repainted.",
-        "Close, but not quite. A temple receives the action: was repainted."
+        "Not this one. 'The new dictionaries' is a correct subject; look at what happened to them.",
+        "Correct: dictionaries cannot label anything, so use the passive: had been labelled.",
+        "Not this one. 'Before' correctly shows that the labelling came first.",
+        "Not this one. 'The term started' is a correct past simple clause."
        ],
        "lesson": 10,
        "type": "spot",
-       "stem": "Error: The old temple had repainted before Songkran.",
+       "stem": "Error: The new dictionaries had labelled before the term started.",
        "words": [
-        "had repainted",
-        "Songkran",
-        "The old temple",
-        "before"
+        "The new dictionaries",
+        "had labelled",
+        "before",
+        "the term started"
        ],
-       "answer": 0,
-       "fix": "Correct: A temple receives the action: was repainted."
+       "answer": 1,
+       "fix": "had been labelled"
       }
      ],
      "theory": {
@@ -1464,7 +1699,7 @@ var U6C = {
        "fb": [
         "A passive cannot have 'their feet' after it.",
         "Correct: a service: have + object + V3.",
-        "'Can have massaged' is a guess about the past.",
+        "The V3 comes before the object, so this is a perfect form: the guests did it themselves.",
         "For a service, use V3: massaged."
        ],
        "lesson": 11,
@@ -1506,22 +1741,45 @@ var U6C = {
        "id": "U6v2-NEW-N38",
        "tag": "cp-ads",
        "level": "B1",
-       "why": "Someone at the stall did the work, so get (= informal have) + object + V3: got a silver bracelet engraved.",
-       "hint": "Who did the engraving? What form follows the object?",
+       "why": "Someone at the stall did the work, so get (= informal have) + object + V3: got the hole in my favourite jeans patched.",
+       "hint": "Who did the patching? What form follows the object?",
        "fb": [
-        "After get + object, use V3: engraved.",
-        "Correct: get + object + V3; the stall owner did the engraving.",
+        "After get + object, use V3: patched.",
+        "Correct: get + object + V3; the stall owner did the patching.",
         "No 'to' after get + object when the object receives the action.",
         "No 'be' after get + object: the V3 alone carries the passive meaning."
        ],
        "lesson": 2,
        "type": "cloze",
-       "stem": "Bow got a silver bracelet ____ with her name at a stall in the old town; it only took ten minutes.",
+       "stem": "Review: I got the hole in my favourite jeans ____ at this stall in Chatuchak Market, and it only took fifteen minutes!",
        "options": [
-        "engrave",
-        "engraved",
-        "to engrave",
-        "be engraved"
+        "patch",
+        "patched",
+        "to patch",
+        "be patched"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "U6v2-NEW-N29",
+       "tag": "cp-ads",
+       "level": "B2",
+       "why": "Something bad happened to the writer: had my arms bitten by mosquitoes (bad-experience sense).",
+       "hint": "Who or what really bit the writer's arms?",
+       "fb": [
+        "This says the writer bit her own arms.",
+        "Correct: a bad experience: have + object + V3 (mosquitoes did it).",
+        "Past perfect: the writer did the biting.",
+        "'I were' is wrong, and a passive cannot have 'my arms' after it."
+       ],
+       "lesson": 2,
+       "type": "cloze",
+       "stem": "Review: The river views were beautiful, but the mosquito net over my bed had big holes, and I ____ by mosquitoes all night.",
+       "options": [
+        "bit my arms",
+        "had my arms bitten",
+        "had bitten my arms",
+        "were bitten my arms"
        ],
        "answer": 1
       }
@@ -1605,13 +1863,13 @@ var U6V = {
       "id": "U6v2-BKB-20",
       "tag": "u6v-ad-meaning",
       "level": "B2",
-      "why": "Complimentary = free; opposite extra.",
+      "why": "Complimentary = free (included in the price). The opposite is extra: you pay more for it.",
       "hint": "Which word means the opposite of the word in brackets?",
       "fb": [
        "Not this one. Complimentary = free; opposite extra.",
        "Not this one. Complimentary = free; opposite extra.",
-       "Close, but not quite. Complimentary = free; opposite extra.",
-       "Correct: Complimentary = free; opposite extra."
+       "This means the same as the word in brackets; the question asks for the opposite.",
+       "Correct: complimentary breakfast is free; if breakfast is extra, you pay more for it."
       ],
       "lesson": 13,
       "type": "choose",
@@ -1655,17 +1913,17 @@ var U6V = {
       "id": "U6v2-NV-13",
       "tag": "u6v-ad-context",
       "level": "C1",
-      "why": "A broken gym and a closed pool are poor amenities. Hospitality would be about the people.",
+      "why": "A closed kids' club and a business centre with no printer are poor amenities. Hospitality would be about the people.",
       "hint": "Read the sentence after the gap. What exactly was bad?",
       "fb": [
-       "The complaints are about the gym and the pool, not food.",
+       "The complaints are about the kids' club and the business centre, not food.",
        "The reviewer says the location is great; the problems are inside the hotel.",
-       "Correct: the gym and the pool are amenities, and both were poor.",
+       "Correct: the kids' club and the business centre are amenities, and both were poor.",
        "Hospitality is about how the staff welcome you; the evidence is about facilities."
       ],
       "lesson": 10,
       "type": "choose",
-      "stem": "Guest review, 2 stars: \"The location is great, but for 3,500 baht a night I expected better ____. The gym had one broken bike, and the pool was closed all week.\"",
+      "stem": "Guest review, 2 stars: \"The location is great, but for 3,500 baht a night I expected better ____. The kids' club was shut all week, and the business centre had no printer.\"",
       "options": [
        "meals",
        "scenery",
@@ -1943,17 +2201,17 @@ var U6V = {
        "id": "U6v2-NV-05",
        "tag": "u6v-ad-family",
        "level": "B2",
-       "why": "Eligible for + noun: eligible for a late check-out, eligible for a refund.",
-       "hint": "A noun (a late check-out) follows the gap. Which preposition goes with eligible?",
+       "why": "Eligible for + noun: eligible for a discount, eligible for a refund.",
+       "hint": "A noun (a discount) follows the gap. Which preposition goes with eligible?",
        "fb": [
-        "Correct: eligible for + noun (a late check-out).",
+        "Correct: eligible for + noun (a discount).",
         "Into is for movement; it does not go with eligible.",
         "We do not say 'eligible with'.",
         "We do not say 'eligible about'."
        ],
        "lesson": 10,
        "type": "choose",
-       "stem": "Members of the hotel's loyalty club are eligible ____ a late check-out on Sundays.",
+       "stem": "Students who show a library card are eligible ____ a discount at the campus bookshop.",
        "options": [
         "for",
         "into",
@@ -2320,7 +2578,7 @@ var U6V = {
       ],
       "lesson": 10,
       "type": "choose",
-      "stem": "When the last ferry was cancelled, local families ____ hospitality to the stranded tourists and gave them rooms for the night.",
+      "stem": "During the exchange week, host families in Nan ____ great hospitality to the Japanese students and took them to every festival in town.",
       "options": [
        "did",
        "made",
@@ -2574,7 +2832,7 @@ var U6V = {
        "tag": "u6v-host-family",
        "level": "B2+",
        "why": "Netiquette (net + etiquette) = the rules of polite behaviour online.",
-       "hint": "The guide is for an online forum. Which word means polite rules on the internet?",
+       "hint": "Are these rules about feelings, about welcoming guests, or about polite behaviour online?",
        "fb": [
         "The guide lists polite rules, not mocking comments.",
         "Correct: netiquette = etiquette for the internet.",
@@ -2781,14 +3039,14 @@ var U6V = {
        "why": "Hospitality = the hotel, restaurant and tourism industry (and a friendly welcome).",
        "hint": "A resort manager works in which industry?",
        "fb": [
-        "We do not say 'work in heritage' for a resort job.",
+        "Heritage is a country's culture and history; a resort job is in hotels and service.",
         "Etiquette is not an industry.",
         "Correct: hospitality also means the hotel and restaurant industry.",
-        "A resort manager has a long-term job with one employer, not short freelance jobs."
+        "The gig economy means short freelance jobs; a trainee manager is a long-term post."
        ],
        "lesson": 12,
        "type": "choose",
-       "stem": "After graduating, Mint wants to work in ____, perhaps as a manager at a resort in Krabi.",
+       "stem": "JOB NOTICE: A resort in Krabi is looking for trainee managers. Two years' experience in ____ is required.",
        "options": [
         "heritage",
         "etiquette",
@@ -2919,7 +3177,7 @@ var U6V = {
       "hint": "Which word means the opposite of the word in brackets?",
       "fb": [
        "Not this one. Sarcastic = mocking; opposite sincere.",
-       "Close, but not quite. Sarcastic = mocking; opposite sincere.",
+       "This means the same as the word in brackets; the question asks for the opposite.",
        "Not this one. Sarcastic = mocking; opposite sincere.",
        "Correct: Sarcastic = mocking; opposite sincere."
       ],
@@ -2944,13 +3202,13 @@ var U6V = {
       "hint": "Which word means the opposite of the word in brackets?",
       "fb": [
        "Not this one. Ambivalent = mixed feelings; opposite certain.",
-       "Close, but not quite. Ambivalent = mixed feelings; opposite certain.",
+       "This means the same as the word in brackets; the question asks for the opposite.",
        "Correct: Ambivalent = mixed feelings; opposite certain.",
        "Not this one. Ambivalent = mixed feelings; opposite certain."
       ],
       "lesson": 11,
       "type": "choose",
-      "stem": "Opposite: Ann felt [ambivalent] about moving to Phuket.",
+      "stem": "Opposite: Praew felt [ambivalent] about moving to Phuket.",
       "options": [
        "tired",
        "unsure",
@@ -2968,19 +3226,19 @@ var U6V = {
       "why": "Live up to = match; opposite fall short of.",
       "hint": "Which word means the opposite of the word in brackets?",
       "fb": [
-       "Not this one. Live up to = match; opposite fall short of.",
-       "Correct: Live up to = match; opposite fall short of.",
-       "Close, but not quite. Live up to = match; opposite fall short of.",
-       "Not this one. Live up to = match; opposite fall short of."
+       "Not this one. Put up with = accept something annoying.",
+       "Correct: live up to = match; the opposite is fall short of.",
+       "This means the same as the words in brackets; the question asks for the opposite.",
+       "Not this one. Come up with = think of an idea."
       ],
       "lesson": 14,
       "type": "choose",
       "stem": "Opposite: The film [lived up to] the hype.",
       "options": [
-       "ignored",
+       "put up with",
        "fell short of",
-       "matched",
-       "created"
+       "measured up to",
+       "came up with"
       ],
       "answer": 1,
       "word": "live up to",
@@ -3126,18 +3384,18 @@ var U6V = {
        "why": "Live up to = match; opposite fall short of.",
        "hint": "Which word means the opposite of the word in brackets?",
        "fb": [
-        "Not this one. Live up to = match; opposite fall short of.",
-        "Close, but not quite. Live up to = match; opposite fall short of.",
-        "Not this one. Live up to = match; opposite fall short of.",
-        "Correct: Live up to = match; opposite fall short of."
+        "Not this one. Come up with = think of an idea.",
+        "This means the same as the words in brackets; the question asks for the opposite.",
+        "Not this one. Put up with = accept something annoying.",
+        "Correct: live up to = match; the opposite is fall short of."
        ],
        "lesson": 11,
        "type": "choose",
        "stem": "Opposite: The famous café [lived up to] its reputation.",
        "options": [
-        "ignored",
-        "matched",
-        "built",
+        "came up with",
+        "measured up to",
+        "put up with",
         "fell short of"
        ],
        "answer": 3,
@@ -3154,7 +3412,7 @@ var U6V = {
         "Correct: Ambivalent = in two minds; opposite certain.",
         "Not this one. Ambivalent = in two minds; opposite certain.",
         "Not this one. Ambivalent = in two minds; opposite certain.",
-        "Close, but not quite. Ambivalent = in two minds; opposite certain."
+        "This means the same as the word in brackets; the question asks for the opposite."
        ],
        "lesson": 13,
        "type": "choose",
@@ -3176,14 +3434,14 @@ var U6V = {
        "why": "Sarcastic = mocking; opposite sincere.",
        "hint": "Which word means the opposite of the word in brackets?",
        "fb": [
-        "Close, but not quite. Sarcastic = mocking; opposite sincere.",
+        "This means the same as the word in brackets; the question asks for the opposite.",
         "Not this one. Sarcastic = mocking; opposite sincere.",
         "Not this one. Sarcastic = mocking; opposite sincere.",
         "Correct: Sarcastic = mocking; opposite sincere."
        ],
        "lesson": 14,
        "type": "choose",
-       "stem": "Opposite: Nam's comment about the long queue was [sarcastic].",
+       "stem": "Opposite: Nam's comment about the muddy football pitch was [sarcastic].",
        "options": [
         "mocking",
         "angry",
@@ -3233,7 +3491,7 @@ var U6V = {
        "tag": "u6v-review-family",
        "level": "B1",
        "why": "Live up to expectations = be as good as people expected.",
-       "hint": "Which particle completes the phrasal verb meaning 'be as good as expected'?",
+       "hint": "Which small word completes this three-word phrasal verb?",
        "fb": [
         "Correct: the phrasal verb is live up to.",
         "Live on means have money or food to survive.",
@@ -3258,7 +3516,7 @@ var U6V = {
        "tag": "u6v-review-family",
        "level": "B2",
        "why": "Drawback is countable: one drawback, three drawbacks. A setback is something that delays progress.",
-       "hint": "Which -backs word means disadvantages?",
+       "hint": "Are thin walls and a slow lift good points or bad points of the guesthouse?",
        "fb": [
         "A setback is an event that delays a plan; thin walls are features, not delays.",
         "Correct: drawbacks (countable, plural) = disadvantages.",
@@ -3317,7 +3575,7 @@ var U6V = {
        ],
        "lesson": 13,
        "type": "choose",
-       "stem": "Despite her ____ about leaving home, Yuki decided to spend a year at a school in Bangkok.",
+       "stem": "Despite her ____ about leaving home, Hana decided to spend a year at a school in Bangkok.",
        "options": [
         "ambiguity",
         "ambivalent",

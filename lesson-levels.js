@@ -6,7 +6,8 @@
    aloud in Sonia's recorded voice (audio/lessons/, tools/make-lesson-audio.py).
    Every level teaches everything the lesson's questions test; only the English
    changes. Checked 29 Oct 2026: a blind reader answered all 198 questions
-   correctly from each level's text alone.
+   correctly from each level's text alone. Unit 6 v2 (u6c, u6v; 30 Nov 2026):
+   blind reader 62/62 and 67/67 at every level (Fable 5.2).
    Shape: { subId: { B1: { key, body:[paragraph…], examples:[{s, g}…] }, B2, C1 } }
    Allowed tags: <em> <b> <strong> <s> (a struck-out wrong form, read as "…, wrong").
    After an edit: push — GitHub re-records the changed clips by itself.
@@ -1787,307 +1788,6 @@ window.E4_LESSON_LEVELS = {
    ]
   }
  },
- "u6g1s1": {
-  "B1": {
-   "key": "A plain passive says a job was done; <strong>have + object + V3</strong> says a person arranged for somebody else to do it.",
-   "body": [
-    "Look at two sentences. <em>The curtains <b>were washed</b> on Monday.</em> This is a <strong>plain passive</strong> (be + V3). It only reports the job. <em>Fern <b>had the curtains washed</b> on Monday.</em> This is a <strong>causative</strong> (a pattern for a job that another person does for you). Fern arranged it, and a laundry did the work. We do not name the laundry.",
-    "Build the causative in three parts. First, <em>have</em>. Then the <strong>object</strong> (the thing that gets the job). Last, the <strong>V3</strong> (the past participle, like <em>washed, fixed, ironed, printed</em>). The object always sits in the middle. After the object, do not use the base verb, <em>to</em> or <em>-ing</em>. Write <em>had the curtains washed</em>, not <s>had the curtains wash</s> or <s>had the curtains to wash</s>.",
-    "Watch the word order. If nothing comes between <em>had</em> and the V3, it is a different tense. <em>Nan had fixed her bike</em> is the <strong>past perfect</strong> (an earlier past). It means Nan fixed it herself. <em>Nan had her bike fixed</em> means a mechanic fixed it. The past perfect also needs a second, later past moment: something happened <em>before</em> another past event. With only one finished time, such as <em>yesterday</em> or <em>in June</em>, and no later event, the past perfect does not fit. So ask one question: did the subject do the work? If the answer is no, put the object in the middle.",
-    "Only <em>have</em> changes for time. The V3 never changes. Every week: <em>She has her uniform ironed.</em> Now: <em>She is having her uniform ironed.</em> Last week: <em>She had her uniform ironed.</em> A plan: <em>She is going to have her uniform ironed.</em> A polite request: <em>Could I have my uniform ironed, please?</em> Use the time words in the sentence, like <em>yesterday</em> or <em>every week</em>, to choose the form of <em>have</em>.",
-    "The causative needs a person, or a hotel or school, that arranges the job. If the subject is a thing, like windows or a car, use the plain passive: <em>The windows were cleaned.</em> A thing cannot arrange a service. A thing cannot be the doer either. So an active verb is wrong here: <s>The windows had cleaned</s>. Remember that <em>was</em> or <em>were</em> + <em>-ing</em> is active too. It means the subject was doing something. Also, a plain passive cannot have an object after it. Write <em>We had our photos printed</em>, not <s>We were printed our photos</s>.",
-    "Negatives and questions use <em>do, does</em> or <em>did</em>, like normal verbs such as <em>eat</em> or <em>go</em>. Here <em>have</em> is not a helper verb, so it cannot make its own negative. <em>I didn't have my bike fixed, so I walked.</em> <em>Did you have your bike fixed?</em> Do not use any other helper: <s>I haven't my bike fixed</s> is wrong."
-   ],
-   "examples": [
-    {
-     "s": "The classroom fans <b>were cleaned</b> on Friday.",
-     "g": "Plain passive. The subject is a thing, and the sentence just reports the job."
-    },
-    {
-     "s": "Our teacher <b>had the classroom fans cleaned</b> on Friday.",
-     "g": "Causative. The teacher arranged it; somebody else cleaned them."
-    },
-    {
-     "s": "Mint <b>had painted</b> the poster herself before the art teacher saw it.",
-     "g": "Past perfect. Nothing between had and V3, so Mint did it."
-    },
-    {
-     "s": "Could I <b>have this shirt ironed</b> before dinner, please?",
-     "g": "A polite request for a service: could I have + object + V3."
-    },
-    {
-     "s": "I <b>didn't have</b> my passport photo <b>taken</b>, so I couldn't apply.",
-     "g": "Negative with didn't, then have + object + V3."
-    }
-   ]
-  },
-  "B2": {
-   "key": "The plain passive reports a job; <strong>have + object + V3</strong> says the subject arranged for somebody else to do it.",
-   "body": [
-    "<em>The curtains <b>were washed</b> on Monday</em> is a plain passive: it reports a job and the curtains are the subject. <em>Fern <b>had the curtains washed</b> on Monday</em> is a <strong>causative</strong>: Fern arranged the job, a laundry did it, and the doer is not named. Both contain a V3; the difference is whether the subject is the thing that receives the job or the person who arranged it.",
-    "The causative has three fixed slots: <em>have</em>, then the object, then the V3. The object must sit between <em>have</em> and the participle, and the participle is always a V3 — never the base form, never <em>to</em> + verb, never <em>-ing</em>. <s>had the curtains wash</s> and <s>had the curtains to wash</s> are both wrong.",
-    "Word order is also what separates the causative from the perfect tenses. <em>Nan had fixed her bike</em>, with nothing between <em>had</em> and the V3, is the past perfect: Nan did the repair herself, before another past moment. <em>Nan had her bike fixed</em> means a mechanic did it. If the context shows the subject could not or did not do the work (she has no skill or no tools, or the sentence names another doer), you need the object in the middle.",
-    "The tense lives entirely in <em>have</em>: <em>has her uniform ironed</em> (routine), <em>is having it ironed</em> (now), <em>had it ironed</em> (finished past, with markers such as <em>yesterday</em> or <em>in 2025</em>), <em>is going to have it ironed</em> (plan), <em>Could I have it ironed?</em> (request for a service).",
-    "If the subject is a thing that receives the action, use the plain passive (<em>The windows were cleaned</em>), not a causative: windows cannot arrange anything. Any active form wrongly makes the thing the doer, and that includes the continuous: <em>were cleaning</em> is active, just like <s>had cleaned</s>. And a passive verb cannot take an object after it: <s>We were printed our photos</s> should be <em>We had our photos printed</em>.",
-    "Here <em>have</em> is an ordinary main verb, not a helper, so negatives and questions need <em>do, does</em> or <em>did</em>: <em>I didn't have my bike fixed</em>; <em>Did you have it fixed?</em> No other auxiliary can do this job, so a form such as <s>I haven't my bike fixed</s> is wrong."
-   ],
-   "examples": [
-    {
-     "s": "The classroom fans <b>were cleaned</b> on Friday.",
-     "g": "Plain passive: the fans receive the job."
-    },
-    {
-     "s": "Our teacher <b>had the classroom fans cleaned</b> on Friday.",
-     "g": "Causative: the teacher arranged it; the cleaner is not named."
-    },
-    {
-     "s": "Mint <b>had painted</b> the poster herself before the art teacher saw it.",
-     "g": "Past perfect: no object in the middle, so Mint was the painter."
-    },
-    {
-     "s": "Could I <b>have this shirt ironed</b> before dinner, please?",
-     "g": "Request for a service: modal + have + object + V3."
-    },
-    {
-     "s": "I <b>didn't have</b> my passport photo <b>taken</b>, so I couldn't apply.",
-     "g": "Causative have takes did in the negative."
-    }
-   ]
-  },
-  "C1": {
-   "key": "The plain passive reports the job done to a thing; <strong>have + object + V3</strong> keeps the person who arranged it as subject and leaves the doer unnamed.",
-   "body": [
-    "<em>The curtains <b>were washed</b> on Monday</em> is a plain passive: the thing that undergoes the action is the subject, and the job itself is the news. <em>Fern <b>had the curtains washed</b> on Monday</em> is the <strong>causative</strong>, a close relative of the passive: the subject is still not the doer, but she is the person who arranged the service. The laundry that did the work is left unnamed, which is exactly why the pattern exists.",
-    "The form has three fixed slots — <em>have</em>, object, V3 — and nothing else may replace the participle: <s>had the curtains wash</s>, <s>had the curtains to wash</s> and <em>-ing</em> after the object are all errors. The tense is carried by <em>have</em> alone: <em>has it ironed</em> (routine), <em>is having it ironed</em> (in progress), <em>had it ironed</em> (finished, with a past time marker), <em>is going to have it ironed</em> (plan), <em>Could I have it ironed?</em> (a polite request for a service).",
-    "Position is the signal that separates the causative from the perfect. <em>Nan had fixed her bike</em> — auxiliary <em>had</em> plus V3, object after — is the past perfect, so Nan did the repair herself. <em>Nan had her bike fixed</em> means somebody else did. The past perfect also presupposes a later past reference point; with a single finished time adverbial and no subsequent event, it is unmotivated, which leaves the causative as the natural reading. When the context tells you the subject lacked the skill or the tools, only the version with the object in the middle is logical.",
-    "Choose the plain passive when the subject is the thing that receives the action: <em>The windows were cleaned</em>. A causative needs a person or an organisation able to arrange (or suffer) something, so a causative with a thing as subject is nonsense, and any active form, whether past perfect (<s>The windows had cleaned</s>) or past continuous (<em>were cleaning</em>), turns the windows into the doer. Note also that a passive verb leaves no room for a direct object: <s>We were printed our photos</s> must become <em>We had our photos printed</em>.",
-    "Because causative <em>have</em> is a lexical verb, not an auxiliary, it takes <em>do</em>-support: <em>I didn't have my bike fixed</em>, <em>Did you have it fixed?</em> Any form that treats this <em>have</em> as an auxiliary, or borrows <em>be</em> or perfect <em>have</em> to carry the negative (<s>I haven't my bike fixed</s>), is ungrammatical."
-   ],
-   "examples": [
-    {
-     "s": "The classroom fans <b>were cleaned</b> on Friday.",
-     "g": "Plain passive: topic is the thing; the job is the news."
-    },
-    {
-     "s": "Our teacher <b>had the classroom fans cleaned</b> on Friday.",
-     "g": "Causative: arranger as subject, doer unnamed."
-    },
-    {
-     "s": "Mint <b>had painted</b> the poster herself before the art teacher saw it.",
-     "g": "Past perfect: auxiliary had, object after the V3, so Mint did it."
-    },
-    {
-     "s": "Could I <b>have this shirt ironed</b> before dinner, please?",
-     "g": "Service request; the tense or modal sits on have."
-    },
-    {
-     "s": "I <b>didn't have</b> my passport photo <b>taken</b>, so I couldn't apply.",
-     "g": "Lexical have takes do-support."
-    }
-   ]
-  }
- },
- "u6g1s2": {
-  "B1": {
-   "key": "<strong>get + object + V3</strong> means the same as <em>have</em>, and the same pattern can also tell us that something bad was done to the subject.",
-   "body": [
-    "<em>Get</em> + object + V3 (the past participle, like <em>fixed</em>) means the same as <em>have</em> + object + V3. It is a little less formal (more like speaking). <em>We <b>got the Wi-Fi fixed</b> in ten minutes.</em> Somebody else fixed it for us. Use the V3 after the object, not the base verb, <em>to</em> or <em>-ing</em>.",
-    "The pattern has a second meaning: a <strong>bad experience</strong>. Something bad was done to the subject by another person. <em>Ice <b>had her phone stolen</b> at the bus station.</em> Ice did not steal anything, and she did not arrange it. It just happened to her. Do not write <em>Ice had stolen her phone</em>. That is the past perfect, and it says Ice was the thief. <em>Ice was stealing a phone</em> is also wrong here: <em>was</em> + <em>-ing</em> is active, so Ice is doing it.",
-    "Usually we do not say who did the job. But if the doer is important, add <em>by</em> + the doer at the end. <em>The school had its new mural painted <b>by a well-known artist</b>.</em>",
-    "Change <em>have</em> for the time. Then check who is doing the work. <em>We are having the kitchen rebuilt</em> (now, by builders; it is not finished). <em>We are rebuilding the kitchen</em> means we are doing it ourselves. <em>I have had my laptop repaired</em> is the <strong>present perfect</strong> (finished, and the result is important now). The first <em>have</em> is the present perfect helper, and <em>had</em> is the V3 of causative <em>have</em>. Use it with <em>since</em>, <em>so far</em> or <em>this month</em> too.",
-    "Questions use <em>do</em>, <em>does</em> or <em>did</em>, because causative <em>have</em> is a normal verb, not a helper. After <em>did</em>, use the base form <em>have</em>. <em>Did you have your school shoes repaired?</em> Do not start the question with <em>have</em> or <em>had</em> itself: <s>Had you your shoes repaired?</s> is wrong.",
-    "A passive cannot have an object after it. A person is not stolen; the thing is. So do not write <s>We have been stolen our phones</s>. Write <em>We have had our phones stolen</em>, or <em>Our phones have been stolen</em>. Also, keep the object in the middle. Sometimes <em>have</em> or <em>had</em> comes straight before the V3. Then it is a perfect tense, and the subject did the job. <em>I have repaired my laptop</em> means I did it myself."
-   ],
-   "examples": [
-    {
-     "s": "We <b>got the Wi-Fi fixed</b> in ten minutes.",
-     "g": "Service, less formal: get + object + V3."
-    },
-    {
-     "s": "Ice <b>had her phone stolen</b> at the bus station.",
-     "g": "Bad experience: it happened to Ice; she is not the thief."
-    },
-    {
-     "s": "Mint's family <b>is having their kitchen rebuilt</b>, so they are eating at Grandma's.",
-     "g": "Now, by another company: is having + object + V3."
-    },
-    {
-     "s": "Our class <b>has had three umbrellas stolen</b> from the corridor this term.",
-     "g": "Bad experience, present perfect: have had + object + V3."
-    },
-    {
-     "s": "<b>Did</b> you <b>have</b> your school shoes <b>repaired</b> in the end?",
-     "g": "Question: did + have (base form)."
-    }
-   ]
-  },
-  "B2": {
-   "key": "<strong>get + object + V3</strong> is the informal twin of <em>have</em>, and the same shape also reports something bad that somebody did to the subject.",
-   "body": [
-    "<em>We <b>got the Wi-Fi fixed</b> in ten minutes.</em> <em>Get</em> + object + V3 means exactly the same as <em>have</em> + object + V3, in a more spoken register — the one you meet in reviews and at the front desk. The participle is still a V3, never the base form.",
-    "The same pattern has a second sense: a <strong>bad experience</strong> caused by somebody else. <em>Ice <b>had her phone stolen</b> at the bus station</em> — nobody arranged this; the pattern simply keeps the victim as the subject. Compare <em>Ice had stolen a phone</em> (past perfect: Ice is the thief) and <em>Ice was stealing a phone</em> (Ice was doing it).",
-    "The doer is normally left out, but when it matters you can add it at the end with <em>by</em>: <em>The school had its new mural painted <b>by a well-known artist</b></em>. This is the clue in many items: a <em>by</em>-phrase tells you somebody other than the subject did the work.",
-    "Tense still lives in <em>have</em>, and each tense has a reason. Present continuous for an arrangement in progress: <em>We are having the kitchen rebuilt</em> (builders are doing it; the job is not finished). Present perfect for a finished job with a result now, or with <em>since</em>, <em>so far</em>, <em>this month</em>: <em>I have had my laptop repaired, and it is fast again</em>. Past simple for a finished past time: <em>had it repaired last week</em>. Watch the doer: <em>We are rebuilding the kitchen</em> or <em>I have repaired my laptop</em> means we did it ourselves.",
-    "Causative <em>have</em> is an ordinary verb, so it takes <em>do</em>-support: <em>Did you have your school shoes repaired?</em> It cannot move to the front like a helper verb (<s>Had you your shoes repaired?</s>), and after <em>did</em> it stays in the base form.",
-    "A passive cannot keep an object after it, and people are not the things stolen: <s>We have been stolen our phones</s> is wrong. Say <em>We have had our phones stolen</em> or <em>Our phones have been stolen</em>."
-   ],
-   "examples": [
-    {
-     "s": "We <b>got the Wi-Fi fixed</b> in ten minutes.",
-     "g": "get + object + V3: a service, informal."
-    },
-    {
-     "s": "Ice <b>had her phone stolen</b> at the bus station.",
-     "g": "Experience sense: the subject suffered it."
-    },
-    {
-     "s": "Mint's family <b>is having their kitchen rebuilt</b>, so they are eating at Grandma's.",
-     "g": "Present continuous: arrangement in progress, outside workers."
-    },
-    {
-     "s": "Our class <b>has had three umbrellas stolen</b> from the corridor this term.",
-     "g": "Present perfect with this month: have had + object + V3."
-    },
-    {
-     "s": "<b>Did</b> you <b>have</b> your school shoes <b>repaired</b> in the end?",
-     "g": "do-support; base form have after did."
-    }
-   ]
-  },
-  "C1": {
-   "key": "<strong>get + object + V3</strong> is the less formal equivalent of <em>have</em>; both also carry an adversity sense, in which something is done to the subject rather than arranged by her.",
-   "body": [
-    "<em>We <b>got the Wi-Fi fixed</b> in ten minutes</em> is synonymous with <em>had the Wi-Fi fixed</em>; <em>get</em> simply belongs to a more spoken register, which is why reviews and front-desk conversation favour it. The structure is identical: object, then V3.",
-    "Both verbs also carry an <strong>adversity</strong> (bad experience) sense. <em>Ice <b>had her phone stolen</b> at the bus station</em> does not mean she arranged the theft; the pattern lets the victim stay in subject position while the culprit stays unnamed. The past perfect <em>Ice had stolen a phone</em> and the active continuous <em>was stealing</em> both make her the thief, so the position of the object is decisive.",
-    "An agent can be added in final position when it is new or important information: <em>The school had its new mural painted <b>by a well-known artist</b></em>. A <em>by</em>-phrase is therefore strong evidence that the subject did not do the work, and it clashes with any reading in which she did.",
-    "The aspect of <em>have</em> carries real meaning. The present continuous causative presents an arrangement in progress (<em>We are having the kitchen rebuilt</em> — builders are at work, the job unfinished); the present perfect causative presents a completed job with present relevance or a period up to now (<em>I have had my laptop repaired</em>; <em>our class has had three umbrellas stolen this term</em>), where the first <em>have</em> is the perfect auxiliary and <em>had</em> the participle of causative <em>have</em>. Active <em>are repairing</em> or <em>have repaired</em> would claim the subject did the work.",
-    "As a lexical verb, causative <em>have</em> takes <em>do</em>-support with the base form after the auxiliary: <em>Did you have your school shoes repaired?</em> Inverting <em>have</em> itself (<s>Had you your shoes repaired?</s>) or marking the past twice after <em>did</em> is ungrammatical.",
-    "A passive cannot keep a direct object, and in theft the thing, not the person, is what is stolen: <s>We have been stolen our phones</s> must be recast as <em>We have had our phones stolen</em> or <em>Our phones have been stolen</em>."
-   ],
-   "examples": [
-    {
-     "s": "We <b>got the Wi-Fi fixed</b> in ten minutes.",
-     "g": "get-causative: same meaning as have, more spoken."
-    },
-    {
-     "s": "Ice <b>had her phone stolen</b> at the bus station.",
-     "g": "Adversity sense: victim as subject, culprit unnamed."
-    },
-    {
-     "s": "Mint's family <b>is having their kitchen rebuilt</b>, so they are eating at Grandma's.",
-     "g": "Continuous causative: arrangement in progress."
-    },
-    {
-     "s": "Our class <b>has had three umbrellas stolen</b> from the corridor this term.",
-     "g": "Perfect causative over a period up to now."
-    },
-    {
-     "s": "The school <b>had its new mural painted by a well-known artist</b>.",
-     "g": "Agent added in final position because it is newsworthy."
-    }
-   ]
-  }
- },
- "u6g1s3": {
-  "B1": {
-   "key": "Look at the subject: a thing that gets the job takes a plain passive; a person who arranged it, or suffered it, takes <strong>have or get + object + V3</strong>.",
-   "body": [
-    "Hotel adverts and reviews often talk about the same job in two ways. An advert says <em>Bicycles <b>are checked</b> every week.</em> The thing is the subject, so it is a <strong>plain passive</strong>. A review says <em>We <b>had our bicycles checked</b> before the ride.</em> The guests are the subject, and someone else did the job for them. That is the <strong>causative</strong>.",
-    "So, first look at the subject. Is it a thing that gets the job, like a banner, a cake or a room? Use <em>be</em> + V3 (the past participle): <em>The banner <b>was printed</b> in one day.</em> Do not write <em>The banner had printed</em>. That makes the banner the doer. A banner cannot print anything.",
-    "Next, look for an <strong>object</strong> (the thing that gets the job) after <em>have</em> or <em>get</em>. The causative always has one in the middle: <em>had the chairs moved</em>. If <em>have</em> comes straight before a V3, it is a perfect tense. Then the subject did the work: <em>we had moved the chairs</em> (past perfect). It is the same after modal verbs like <em>can</em> or <em>must</em>. <em>Visitors can have their bags stored at reception</em> is a service. But modal + <em>have</em> + V3, with no object in the middle, is different. It is a guess about the past: <em>She must have forgotten.</em>",
-    "<em>Get</em> works like <em>have</em>, and it is less formal: <em>Ploy gets her school bag repaired at the market.</em> After the object, use the V3. Do not use the base verb, <em>-ing</em> or <em>to</em>. A plain passive cannot have an object after it, so <s>We were fixed our bikes</s> is wrong.",
-    "Questions use <em>do</em>, <em>does</em> or <em>did</em>. Present: <em>Does your family have the air conditioner serviced every year?</em> <em>Do you get your bag repaired there?</em> Do not start with <s>Has your family the air conditioner…</s>",
-    "Some questions ask for the sentence with the closest meaning. Check three things: who did the action, who it happened to, and when. If <em>someone broke Praew's glasses during the match</em>, then <em>Praew had her glasses broken during the match.</em> Praew did not break them. The time must stay the same too."
-   ],
-   "examples": [
-    {
-     "s": "Bicycles <b>are checked</b> every week.",
-     "g": "An advert: the thing is the subject, so plain passive."
-    },
-    {
-     "s": "We <b>had our bicycles checked</b> before the ride.",
-     "g": "A review: the guests arranged it, so causative."
-    },
-    {
-     "s": "The banner <b>was printed</b> in one day.",
-     "g": "A thing cannot print, so the thing takes be + V3."
-    },
-    {
-     "s": "You can <b>have your name printed</b> on the cup for free.",
-     "g": "can + have + object + V3: a service on offer."
-    },
-    {
-     "s": "<b>Does</b> Ploy <b>get</b> her school bag <b>repaired</b> at the market?",
-     "g": "Present question: does + get + object + V3."
-    }
-   ]
-  },
-  "B2": {
-   "key": "Choose by the subject: a thing that receives the job takes the plain passive; a person who arranged or suffered it takes <strong>have or get + object + V3</strong>.",
-   "body": [
-    "An advert says <em>Bicycles <b>are checked</b> every week</em> — the bicycles are the subject and the job is the news, so it is a plain passive. A review says <em>We <b>had our bicycles checked</b> before the ride</em> — the guests are the subject and the service done for them is the point, so it is a causative. Same job, two sentences, two meanings.",
-    "Step one, then, is the subject. A thing that receives the action needs <em>be</em> + V3: <em>The banner <b>was printed</b> in one day</em>. <em>The banner had printed</em> is active and makes the banner the printer — impossible.",
-    "Step two is the object. A causative always has its object between <em>have</em> or <em>get</em> and the V3: <em>had the chairs moved</em>. If <em>have</em> is followed directly by a V3, you are reading a perfect tense in which the subject did the work: <em>we had moved the chairs</em>. The same applies after modals: <em>Visitors can have their bags stored at reception</em> offers a service, while modal + <em>have</em> + V3 with no object in the middle (<em>must have forgotten</em>, <em>could have left</em>) is a modal perfect, a guess about the past.",
-    "<em>Get</em> + object + V3 is the informal equivalent: <em>Ploy gets her school bag repaired at the market</em>. The participle is always a V3 — not the base form, not <em>-ing</em>, not <em>to</em> + verb. And because a passive cannot keep an object, <s>We were fixed our bikes</s> is wrong.",
-    "In the present simple, questions use <em>do</em> or <em>does</em>: <em>Does your family have the air conditioner serviced every year?</em> not <s>Has your family the air conditioner serviced?</s>",
-    "In closest-meaning items, test who did it, who it happened to, and when. <em>Someone broke Praew's glasses during the match</em> matches <em>Praew had her glasses broken during the match</em> — a bad experience, with Praew as victim and the time kept. Any option that makes her the doer, or changes the time, changes the meaning."
-   ],
-   "examples": [
-    {
-     "s": "Bicycles <b>are checked</b> every week.",
-     "g": "Advert: thing as subject, plain passive."
-    },
-    {
-     "s": "We <b>had our bicycles checked</b> before the ride.",
-     "g": "Review: guests arranged it, causative."
-    },
-    {
-     "s": "The chef <b>had moved</b> the tables before the guests arrived.",
-     "g": "Past perfect: no object in the middle, the chef did it."
-    },
-    {
-     "s": "You can <b>have your name printed</b> on the cup for free.",
-     "g": "Modal + have + object + V3: a service."
-    },
-    {
-     "s": "<b>Does</b> Ploy <b>get</b> her school bag <b>repaired</b> at the market?",
-     "g": "Present simple question with does."
-    }
-   ]
-  },
-  "C1": {
-   "key": "Decide by the subject and the position of the object: a recipient subject takes the plain passive; an arranging or suffering subject takes <strong>have or get + object + V3</strong>.",
-   "body": [
-    "<em>Bicycles <b>are checked</b> every week</em> and <em>We <b>had our bicycles checked</b> before the ride</em> describe the same job from two perspectives. The advert foregrounds the thing and reports the job (plain passive); the review foregrounds the guests and the service done for them (causative). Register and genre often predict the choice, but the subject decides it.",
-    "If the subject is a thing that undergoes the action, only <em>be</em> + V3 is possible: <em>The banner <b>was printed</b> in one day</em>. <em>The banner had printed</em> is an active past perfect that casts the banner as agent.",
-    "A causative is impossible without its object between <em>have</em> or <em>get</em> and the participle. Where <em>have</em> immediately precedes a V3, it is an auxiliary: <em>we had moved the chairs</em> (past perfect, we did it); after a modal, <em>must have</em> or <em>could have</em> + V3 is a modal perfect expressing speculation about the past, whereas <em>Visitors can have their bags stored at reception</em> offers a service. A passive likewise leaves no slot for an object: <s>We were fixed our bikes</s>.",
-    "<em>Get</em> + object + V3 (<em>Ploy gets her school bag repaired at the market</em>) is the informal variant; the complement is always a V3, never the bare infinitive, <em>-ing</em> or <em>to</em> + verb. Being lexical, causative <em>have</em> takes <em>do</em>-support in present questions too: <em>Does your family have the air conditioner serviced every year?</em>, never <s>Has your family the air conditioner serviced?</s>",
-    "Paraphrase items reward a three-part check: agent, affected person, time. <em>Someone broke Praew's glasses during the match</em> is equivalent to <em>Praew had her glasses broken during the match</em> (adversity sense); any version that shifts the time, or makes her the agent, says something else."
-   ],
-   "examples": [
-    {
-     "s": "Bicycles <b>are checked</b> every week.",
-     "g": "Advert: the thing is topic; plain passive."
-    },
-    {
-     "s": "We <b>had our bicycles checked</b> before the ride.",
-     "g": "Review: guests as topic; causative."
-    },
-    {
-     "s": "The chef <b>had moved</b> the tables before the guests arrived.",
-     "g": "Auxiliary had: past perfect, chef as agent."
-    },
-    {
-     "s": "You can <b>have your name printed</b> on the cup for free.",
-     "g": "Modal + causative, not a modal perfect."
-    },
-    {
-     "s": "Praew <b>had her glasses broken</b> during the match.",
-     "g": "Adversity sense paraphrasing an active with an unknown doer."
-    }
-   ]
-  }
- },
  "u6g2s1": {
   "B1": {
    "key": "<strong>have, make</strong> and <strong>let</strong> + person + base verb have no <em>to</em>; most other verbs, like <em>get, ask</em> and <em>allow</em>, need <em>to</em>.",
@@ -2683,913 +2383,1708 @@ window.E4_LESSON_LEVELS = {
    ]
   }
  },
- "u6w1s1": {
+ "u6c1s1": {
   "B1": {
-   "key": "Five words for hotels and tones: learn each meaning, a word close to it, and the word it is often confused with.",
+   "key": "Before you choose a verb, ask who really did the action. If the subject did it, use the active. If the subject is a thing and the action was done to it, use <em>be</em> and V3.",
    "body": [
-    "This lesson has five words. For each one, learn four things. Learn the <strong>meaning</strong> and the <strong>part of speech</strong> (noun, adjective and so on). Then learn a word with a close meaning, and a word that is easy to confuse with it. In the questions, read the whole sentence. The rest of the sentence usually gives a clue, such as a list of examples.",
-    "<strong>Amenities</strong> (noun, usually plural) are the useful <strong>facilities</strong> (things and places for people to use) in a hotel, a flat or a town. For example: a sauna, a laundry room, free parking or a kettle in your room. The word is always about things and places that people can <strong>use</strong>. A list of useful things, like a lift or a washing machine, is a good clue.",
-    "<strong>Complimentary</strong> (adjective) has two meanings. First, for things a hotel, shop or restaurant gives you, it means <strong>free</strong>: it costs you nothing. Second, for words, like a remark or a review, it means <strong>praising</strong> or flattering (saying nice things). So ask: is it a thing, or is it something somebody says? A free snack cannot praise anybody.",
-    "<strong>Hospitality</strong> (noun) is a <strong>friendly, generous welcome</strong> for guests. You show hospitality when you invite visitors in, give them food and look after them. Be careful: the food or the help is only an <em>example</em> of hospitality. It is not the meaning. The meaning is the warm kindness itself. It is also the name of the hotel and restaurant industry.",
-    "<strong>Nostalgic</strong> (adjective) describes a feeling. Something reminds you of a happy time in the past, and you feel warm and a little sad. A close meaning is <strong>fond of the past</strong> (liking it and missing it). Old songs, photos and toys often make people nostalgic. It always looks <strong>back</strong> at the past, never forward.",
-    "<strong>Sarcastic</strong> (adjective) describes a way of speaking. A sarcastic person says the <strong>opposite</strong> of what she means, to <strong>mock</strong> (laugh at) something bad. Imagine it rains all day on your beach trip. Your friend says, ‘What lovely weather!’ Her words sound happy, but she does not mean them. She is laughing at the bad weather. So a close meaning is <strong>mocking</strong>."
+    "Every gap in this unit starts with one question: <strong>who really did it?</strong> There are three answers. One: the subject did the action. Use the <strong>active</strong>: <em>Mint <b>designed</b> the class banner</em>. Two: the subject is a thing, and the action was done to it. Use <em>be</em> and V3, the passive from Unit 5. Three: the subject is a person who <strong>arranged</strong> the job (asked or paid someone else). That is the new pattern in this unit.",
+    "Look at the subject first. A thing can be a doer: <em>the heat <b>melted</b> the chocolate</em> is active. But often a thing is the one that <strong>receives</strong> the action. Nobody thinks the school clock mended itself. So we say <em>the school clock <b>was repaired</b> on Monday</em>. A thing can never arrange a job, though. Only a person can. So <s>the posters had them printed</s> is wrong.",
+    "The time goes on <em>be</em>. The V3 stays the same. Finished past time, like <em>last week</em> or <em>in 2020</em>: <em>was</em> or <em>were</em> and V3. Every day: <em>is</em> or <em>are</em> and V3. Next month: <em>will be</em> and V3. Up to now, with <em>since</em> or <em>just</em>: <em>has been</em> or <em>have been</em> and V3. Do not drop <em>be</em>. <s>The old swings removed in 2020</s> is wrong. It says the swings did the removing. Write <em>The old swings <b>were removed</b> in 2020</em>.",
+    "Some forms look close, but they are active. They say the subject did it. <em>Had removed</em> is the past perfect: the subject did it, earlier. <em>Were removing</em> means the subject was doing it. <em>Will have removed</em> means the subject will finish doing it. So all three are wrong when the thing received the action. For an earlier past with a thing, add <em>been</em>: <em>had been</em> and V3. When <em>by</em> names the doer, the subject did not do it: <em>the desks <b>had been moved</b> by the caretaker</em>.",
+    "Sometimes the subject is a person, and she did the job herself. Then use the active. Read the whole sentence for clues. Is the job her skill? Does she love it? Does the sentence say <em>herself</em> (with no help)? These clues tell you <em>who</em>. The time words tell you the <em>tense</em>. <em>Always</em> or <em>every week</em> shows a habit. So use the present simple.",
+    "One more check. <em>Be</em> and V3 says the subject received the action. <em>Have</em>, the thing and V3 says someone else did the work. Neither fits when she did the job herself, so keep the active."
    ],
    "examples": [
     {
-     "s": "<b>amenities</b> (noun)",
-     "g": "Our condo has great <b>amenities</b>: a sauna, a co-working room and a laundry."
+     "s": "Mint <b>designed</b> the class banner herself.",
+     "g": "Active: Mint did the work."
     },
     {
-     "s": "<b>complimentary</b> (adjective)",
-     "g": "Every guest gets a <b>complimentary</b> welcome drink of cold lemongrass tea."
+     "s": "The heat <b>melted</b> the chocolate in Fah’s bag.",
+     "g": "A thing can be a doer: active."
     },
     {
-     "s": "<b>hospitality</b> (noun)",
-     "g": "Thank you for your <b>hospitality</b>. Your family made us feel at home in Chiang Mai."
+     "s": "The school clock <b>was repaired</b> last Monday.",
+     "g": "Here the thing received the action: <em>was</em> and V3."
     },
     {
-     "s": "<b>nostalgic</b> (adjective)",
-     "g": "My old school bag from Prathom 1 makes me feel <b>nostalgic</b>."
+     "s": "The desks <b>had been moved</b> by the caretaker before the exam.",
+     "g": "Earlier past for a thing: <em>had been</em> and V3, with <em>by</em> and the doer."
     },
     {
-     "s": "<b>sarcastic</b> (adjective)",
-     "g": "‘Oh, great, another traffic jam,’ Fern said in a <b>sarcastic</b> voice."
+     "s": "The school timetable <b>has been updated</b> since Monday.",
+     "g": "Up to now, and a thing received it: <em>has been</em> and V3."
     }
    ]
   },
   "B2": {
-   "key": "Five words from hotel ads and reviews: know each one's meaning, its closest synonym and the look-alike meaning the wrong options use.",
+   "key": "First decide who really did the action: a subject that did it takes the active, and a thing that had the action done to it takes <em>be</em> and V3.",
    "body": [
-    "Each of these words has a short meaning you can say in a few words, and each has a trap. In the questions, read the whole sentence first: a list of examples, a contrast or a reaction usually tells you which meaning fits.",
-    "<strong>Amenities</strong> (noun, usually plural) are the useful <strong>facilities</strong> that a hotel, building or town provides for comfort or convenience, such as a sauna, a laundry room, free parking or a kettle in each room. The word always refers to practical things and places people can use, and a list of such features is the usual clue.",
-    "<strong>Complimentary</strong> (adjective) has two meanings. Of things a business gives, it means <strong>free</strong>, at no extra cost: <em>complimentary breakfast</em>, <em>a complimentary shuttle</em>. Of words, it means <strong>praising</strong> or flattering: <em>a complimentary remark</em>, <em>a complimentary review</em>. Decide by the noun: an object cannot flatter anyone, so with objects the meaning is ‘free’.",
-    "<strong>Hospitality</strong> (noun, uncountable) is a <strong>friendly, generous welcome</strong> given to guests or visitors. Cooking for guests, offering them a bed or showing them around are examples of hospitality, but the word means the warm welcome itself, not the cooking. It also names the hotel, restaurant and tourism industry.",
-    "<strong>Nostalgic</strong> (adjective) means feeling a warm, slightly sad longing for a happy time in the past; in other words, <strong>fond of the past</strong>. Old songs, photos and toys are typical triggers. It is a gentle, emotional feeling, and it always looks back, never forward.",
-    "<strong>Sarcastic</strong> (adjective) describes a remark or tone that says the <strong>opposite</strong> of what the speaker means, in order to <strong>mock</strong> or criticise. If a flight is cancelled and someone says ‘Fantastic, just what I needed’, the words are positive but the meaning is negative. The speaker does not mean the words literally: the closest meaning is <strong>mocking</strong>."
+    "This unit adds a third choice to the two you met in Unit 5, so every gap starts with the same question: <strong>who really did it?</strong> If the subject performed the action, the verb is <strong>active</strong>: <em>Mint <b>designed</b> the class banner</em>. If the subject is a thing that received the action, use the Unit 5 passive, <em>be</em> and V3. If the subject is a person who <strong>arranged</strong> for someone else to do the job, use the new pattern of this unit.",
+    "Things can be doers (<em>the heat <b>melted</b> the chocolate</em> is active), so never choose the passive just because the subject is a thing. Ask what the thing did in this sentence. If it received the action, use <em>be</em> and V3: <em>the school clock <b>was repaired</b> on Monday</em>. What a thing can never do is arrange a job, so the new pattern needs a person: <s>the posters had them printed</s> makes no sense.",
+    "The tense is carried by <em>be</em>; the V3 stays fixed. Finished time (<em>last week, in 2020</em>) takes <em>was</em> or <em>were</em>; a routine takes <em>is</em> or <em>are</em>; the future takes <em>will be</em>; a period up to now (<em>since, just, so far</em>) takes <em>has been</em> or <em>have been</em>. Dropping <em>be</em> leaves a bare V3 that reads as an active past: <s>The old swings removed in 2020</s> says the swings did the removing.",
+    "Several forms look close to the passive but are active, so they make the subject the doer: <em>had removed</em> (past perfect), <em>were removing</em> (past continuous) and <em>will have removed</em> (future perfect). They are wrong whenever the thing received the action. For an action finished before another past moment, the passive is <em>had been</em> and V3. A <em>by</em> phrase that names someone else as the doer also rules out every active form: <em>the desks <b>had been moved</b> by the caretaker</em>.",
+    "When the subject is a person who did the job herself, keep the active and take the tense from the time words. The context shows who did it: a skill she has, or <em>herself</em> meaning without help. A present habit takes the present simple. Neither <em>be</em> and V3 (the subject received the action) nor the causative (someone else did the work) fits when she did it herself."
    ],
    "examples": [
     {
-     "s": "<b>amenities</b> (noun)",
-     "g": "The serviced flat offers great <b>amenities</b> such as a sauna and a co-working room."
+     "s": "Mint <b>designed</b> the class banner herself.",
+     "g": "Active: the subject is the doer."
     },
     {
-     "s": "<b>complimentary</b> (adjective)",
-     "g": "Guests who stay three nights receive a <b>complimentary</b> Thai massage."
+     "s": "The heat <b>melted</b> the chocolate in Fah’s bag.",
+     "g": "A thing as the doer: still active."
     },
     {
-     "s": "<b>hospitality</b> (noun)",
-     "g": "We will never forget the <b>hospitality</b> of the family who hosted us in Nan."
+     "s": "The school clock <b>was repaired</b> last Monday.",
+     "g": "A thing receives the action: past simple passive."
     },
     {
-     "s": "<b>nostalgic</b> (adjective)",
-     "g": "Watching old Thai cartoons with Praew made us both feel <b>nostalgic</b>."
+     "s": "The desks <b>had been moved</b> by the caretaker before the exam.",
+     "g": "Past perfect passive; the <em>by</em> phrase names the real doer."
     },
     {
-     "s": "<b>sarcastic</b> (adjective)",
-     "g": "When the lift broke again, Kwan made a <b>sarcastic</b> joke about the ‘luxury’ building."
+     "s": "The school timetable <b>has been updated</b> since Monday.",
+     "g": "Present perfect passive: <em>has been</em> and V3."
     }
    ]
   },
   "C1": {
-   "key": "Five words that carry the voice of hotel ads and reviews: pin down the core meaning of each and the near-meaning the distractors exploit.",
+   "key": "The opening question is always who performed the action: a subject that performs it takes the active, a subject that undergoes it takes <em>be</em> and V3, and only a person who arranged the work can take the causative.",
    "body": [
-    "Each word below has one core meaning that a ‘closest meaning’ question targets, and one tempting near-miss. Read the whole sentence: lists of examples, contrasts and reactions are the clues that separate the two.",
-    "<strong>Amenities</strong> (noun, usually plural) are the <strong>facilities</strong> a hotel, building or neighbourhood provides for comfort or convenience: a sauna, a laundry, parking, an in-room kettle. In ads it is the standard upmarket synonym for ‘facilities’. It always denotes usable features, and an enumeration of such features is the usual contextual signal.",
-    "<strong>Complimentary</strong> (adjective) is polysemous. Attached to goods or services, it means <strong>free of charge</strong>: <em>complimentary bottled water</em>, <em>a complimentary upgrade</em>. Attached to speech, it means <strong>praising</strong> or flattering: <em>a complimentary remark</em>. The collocating noun decides: objects cannot flatter, so with objects only ‘free’ survives.",
-    "<strong>Hospitality</strong> (noun, uncountable) is a <strong>friendly, generous welcome</strong> extended to guests. Specific acts, such as cooking for visitors or offering them a room, are evidence of hospitality, not its definition, so never mistake an example for the meaning. The word also names the industry of hotels, restaurants and tourism.",
-    "<strong>Nostalgic</strong> (adjective) denotes a bittersweet longing for a past remembered as happy: the closest paraphrase is <strong>fond of the past</strong>. Music, photographs and old objects typically trigger it. It is an emotional response, and it always faces backwards, never forwards.",
-    "<strong>Sarcastic</strong> (adjective) describes verbal irony used to <strong>mock</strong>: the speaker says the opposite of what she means, usually praise for something that has gone wrong. The literal words sound positive or grateful; the intended meaning is critical. So a sarcastic reply is never meant literally: its closest synonym is <strong>mocking</strong>."
+    "Unit 6 turns the Unit 5 contrast into a three-way choice, settled by one question: <strong>who really did it?</strong> A subject that performs the action takes the active (<em>Mint <b>designed</b> the banner</em>). A subject that undergoes the action takes <em>be</em> and V3. A person who <strong>commissioned</strong> the work (arranged, and usually paid for, someone else to do it) takes the causative, which this unit builds.",
+    "Inanimacy is not the test: inanimate subjects are often agents (<em>the heat <b>melted</b> the chocolate</em>). The test is the role the subject plays in this clause. Where it undergoes the action, use <em>be</em> and V3: <em>the school clock <b>was repaired</b> on Monday</em>. What no inanimate subject can do is commission work, so the causative presupposes a human organiser and <s>the posters had them printed</s> is impossible on meaning.",
+    "Tense and aspect sit on <em>be</em>; the participle never moves. A finished time adverbial takes <em>was</em> or <em>were</em>, a routine takes <em>is</em> or <em>are</em>, a plan takes <em>will be</em>, a period up to now takes <em>has been</em> or <em>have been</em>, and an action completed before a past reference point takes <em>had been</em>: <em>the desks <b>had been moved</b> by the caretaker</em>. Omitting <em>be</em> (<s>the old swings removed in 2020</s>) leaves an active past with an absurd agent.",
+    "The near-misses are all active: <em>had removed</em> (past perfect), <em>were removing</em> (past progressive) and <em>will have removed</em> (future perfect) each make the subject the agent, so each fails when the subject undergoes the action. An explicit <em>by</em> phrase naming another doer confirms this and demands a passive form.",
+    "When a person is the subject and the context shows she did the work unaided (a stated skill, a reflexive <em>herself</em>), the active is required, with the tense taken from the adverbials. A passive would make her the patient and a causative would assign the work to someone else, so both contradict the context."
    ],
    "examples": [
     {
-     "s": "<b>amenities</b> (noun)",
-     "g": "The boutique hotel's <b>amenities</b>, from the sauna to the rooftop library, justify the price."
+     "s": "Mint <b>designed</b> the class banner herself.",
+     "g": "Agentive subject: active."
     },
     {
-     "s": "<b>complimentary</b> (adjective)",
-     "g": "A <b>complimentary</b> airport transfer is included for stays of four nights or more."
+     "s": "The heat <b>melted</b> the chocolate in Fah’s bag.",
+     "g": "Inanimate agent: active."
     },
     {
-     "s": "<b>hospitality</b> (noun)",
-     "g": "Isaan villages are famous for their <b>hospitality</b>: visitors rarely leave hungry."
+     "s": "The school clock <b>was repaired</b> last Monday.",
+     "g": "Inanimate patient: past simple passive."
     },
     {
-     "s": "<b>nostalgic</b> (adjective)",
-     "g": "The retro sweet shop leaves many adults <b>nostalgic</b> for their primary-school days."
+     "s": "The desks <b>had been moved</b> by the caretaker before the exam.",
+     "g": "Past perfect passive; the <em>by</em> phrase rules out the active past perfect."
     },
     {
-     "s": "<b>sarcastic</b> (adjective)",
-     "g": "‘What a relaxing swim,’ was Ice's <b>sarcastic</b> verdict on the crowded hotel pool."
+     "s": "The school timetable <b>has been updated</b> since Monday.",
+     "g": "Present perfect passive: a period up to now."
     }
    ]
   }
  },
- "u6w1s2": {
+ "u6c1s2": {
   "B1": {
-   "key": "Five more words for travel and work: learn each meaning, a word close to it, and what it does not mean.",
+   "key": "When a person arranged for someone else to do a job, use <em>have</em>, then the thing, then V3. <em>Get</em> works the same way and sounds more casual.",
    "body": [
-    "This lesson has five more words. For each one, learn the meaning, the part of speech, a word with a close meaning and the trap. Then use the clues in the sentence to choose.",
-    "<strong>Skeptical</strong> (adjective) means <strong>doubtful</strong>: not easily believing that something is true or good. British English usually writes it <em>sceptical</em>. You know about the idea, but you do not believe it. We say skeptical <em>about</em> or <em>of</em> something.",
-    "<strong>Heritage</strong> (noun) means the <strong>traditions, buildings and culture</strong> that come from the past. Earlier generations (older families) passed them down to us. Old temples, old towns, crafts and festivals are all heritage. We often say <em>cultural heritage</em>. Cultural heritage is made by <strong>people</strong> in the past, not by nature.",
-    "<strong>Etiquette</strong> (noun) means the <strong>rules of polite behaviour</strong> in a place or situation. For example, <em>table etiquette</em> is how to behave politely when you eat. The first word names the <strong>place or situation</strong>, not the topic. Other examples are temple etiquette and phone etiquette.",
-    "<strong>The gig economy</strong> (noun phrase) is work made of many <strong>short-term, freelance jobs</strong> (jobs for yourself, not for one boss) for different clients. People often find the jobs through apps. Delivery riders and online designers work in the gig economy. A <em>gig</em> can also mean a concert, but this phrase is not about music.",
-    "<strong>Bespoke</strong> (adjective) means <strong>made to order</strong>: made specially for one customer. A bespoke dress is made for one person's body. Close words are <em>tailor-made</em> and <em>made to measure</em>. The opposite is things made in a factory, all the same, before anybody orders them."
+    "Sometimes the subject is a person, but she did not do the job. She <strong>arranged</strong> it (she asked or paid someone). Fah took her drawings to the art shop. A man there put them in frames, and Fah paid. So we say: <em>Fah <b>had her drawings framed</b></em>. Fah is the subject, but the man did the work.",
+    "The pattern has three slots, always in this order. First, <em>have</em>. Second, the thing. Third, the V3. The thing goes in the middle: <em>had <b>them</b> framed</em>, <em>have <b>the clock</b> repaired</em>. Do not move the thing to the end. <em>Had framed them</em> is a different tense, the past perfect. It means she did the job herself.",
+    "The past perfect also needs a <strong>later past moment</strong>, like <em>before the exhibition opened</em>. The action happened before that moment. A plain finished time, like <em>in May</em>, has no later moment. Even if we can see the result now, use <em>had</em>, the thing and V3: <em>She had them framed in May.</em>",
+    "The last slot is always V3 (the past participle). It is not the base form, it is not -ing, and there is no <em>to</em>. So the base form, the -ing form and <em>to</em> with a verb never go in this slot. One V3 can cover two things: <em>had her certificates and drawings framed</em>. Two V3s can share one thing: <em>had the poster printed and laminated</em>.",
+    "The time goes on <em>have</em>. <em>Last month</em> is finished past, so use <em>had</em>, not <em>has</em> or <em>have</em>. To ask for a service, say <em>Could I have</em>, the thing and V3: <em>Could I <b>have these pages copied</b>, please?</em> <em>Get</em> means the same, but it is more <strong>informal</strong> (used with friends and in ads). <em>You can <b>get your plants repotted</b> at the plant shop</em>.",
+    "We usually do not say who did the job. Add <em>by</em> and the person only when it is important: <em>Pim had her speech checked <b>by her old English teacher</b></em>."
    ],
    "examples": [
     {
-     "s": "<b>skeptical</b> (adjective)",
-     "g": "Nan is <b>skeptical</b> about online ads for ‘miracle’ face creams."
+     "s": "Fah <b>had her drawings framed</b> at the art shop.",
+     "g": "A man at the shop did it. Fah arranged it."
     },
     {
-     "s": "<b>heritage</b> (noun)",
-     "g": "Songkran water blessings are part of Thailand's cultural <b>heritage</b>."
+     "s": "Could I <b>have these pages copied</b>, please?",
+     "g": "Asking for a service: <em>have</em>, the thing, V3."
     },
     {
-     "s": "<b>etiquette</b> (noun)",
-     "g": "In a Thai temple, good <b>etiquette</b> means taking off your shoes and speaking quietly."
+     "s": "You can <b>get your plants repotted</b> at the plant shop.",
+     "g": "<em>Get</em>: same meaning, more informal. To repot a plant means to move it into a bigger pot."
     },
     {
-     "s": "<b>gig economy</b> (noun phrase)",
-     "g": "My cousin works in the <b>gig economy</b>, taking photos for different online shops."
+     "s": "Mai <b>had the poster printed and laminated</b>.",
+     "g": "Two jobs share one thing; both verbs are V3. Laminated means covered in thin plastic."
     },
     {
-     "s": "<b>bespoke</b> (adjective)",
-     "g": "A shop in Pratunam makes <b>bespoke</b> school bags with each student's name."
+     "s": "Pim <b>had her speech checked</b> by her old English teacher.",
+     "g": "<em>By</em> and the person, only because it matters."
     }
    ]
   },
   "B2": {
-   "key": "Five words for culture, travel and work: know each core meaning, its synonym and the near-miss the wrong options use.",
+   "key": "When a person arranges for someone else to do a job on her thing, use <em>have</em>, the thing, then V3; <em>get</em> has the same meaning and is more informal.",
    "body": [
-    "These five words are common in travel writing and articles about work. Learn each one with a synonym and with the meaning it is easily confused with, then use the context to decide.",
-    "<strong>Skeptical</strong> (adjective; British English usually spells it <em>sceptical</em>) means <strong>doubtful</strong>, not easily convinced that something is true or a good idea. It goes with <em>about</em> or <em>of</em>. A skeptical person knows about the plan or claim but doubts it.",
-    "<strong>Heritage</strong> (noun, uncountable) means the <strong>traditions, buildings, customs and arts passed down</strong> from earlier generations: <em>cultural heritage</em>, <em>national heritage</em>. <em>Cultural</em> heritage is made by people rather than by nature, and it always comes from the past.",
-    "<strong>Etiquette</strong> (noun) is the set of <strong>accepted rules of polite behaviour</strong> in a particular place or situation: <em>table etiquette</em>, <em>temple etiquette</em>, <em>business etiquette</em>. The first word names the situation: table etiquette is about how to behave at a meal.",
-    "<strong>The gig economy</strong> (noun phrase) is a labour market of <strong>short-term, freelance work</strong> for many different clients, often arranged through apps, instead of a long-term job with one employer. Food-delivery riders and freelance designers are typical gig workers. ‘Gig’ also means a concert, but the phrase has nothing to do with music.",
-    "<strong>Bespoke</strong> (adjective) means <strong>made to order</strong> for one particular customer; synonyms are <em>tailor-made</em> and <em>made to measure</em>. Its opposite is something made in large numbers in a factory, before any customer orders it."
+    "The subject of this pattern is a person who did not do the job but <strong>arranged</strong> it: she booked, asked or paid someone else. <em>Fah <b>had her drawings framed</b></em> tells us that someone at the art shop did the framing and Fah organised it. The focus is on the result, not on the worker.",
+    "The order is fixed: <em>have</em>, then the thing, then V3. The thing sits in the middle, whether it is a noun or a pronoun: <em>had <b>them</b> framed</em>, <em>have <b>the clock</b> repaired</em>. If the V3 comes straight after <em>had</em> (<em>had framed them</em>), the sentence becomes a past perfect, and the subject did the job herself.",
+    "The past perfect also needs a later past moment that the action came before (<em>before the exhibition opened</em>). A plain finished time such as <em>in May</em> gives it no such moment, even when the result is visible now, so it calls for the past simple causative: <em>she had them framed in May</em>.",
+    "The final slot is always the past participle, because the thing receives the action. A base form, an -ing form or a <em>to</em> infinitive are all wrong in this slot. Two things can share one V3 (<em>her certificates and drawings framed</em>), and two V3s can share one thing (<em>the poster printed and laminated</em>); the second V3 confirms the form of the first.",
+    "Tense goes on <em>have</em>: a finished past needs <em>had</em>, not <em>has</em> or <em>have</em>. Customers make requests (<em>Could I <b>have these pages copied</b>?</em>) and staff make offers (<em>We can have it done today</em>). <em>Get</em> fills the same slots more informally: <em>you can <b>get your plants repotted</b> in ten minutes</em>. Add <em>by</em> and the doer only when it is important: <em>she had her speech checked <b>by her old English teacher</b></em>."
    ],
    "examples": [
     {
-     "s": "<b>skeptical</b> (adjective)",
-     "g": "Many parents are <b>skeptical</b> about apps that promise fluent English in a month."
+     "s": "Fah <b>had her drawings framed</b> at the art shop.",
+     "g": "Past: someone else did it; Fah arranged it."
     },
     {
-     "s": "<b>heritage</b> (noun)",
-     "g": "The old shophouses of Phuket Town are an important part of the island's <b>heritage</b>."
+     "s": "Could I <b>have these pages copied</b>, please?",
+     "g": "A request for a service."
     },
     {
-     "s": "<b>etiquette</b> (noun)",
-     "g": "Our guide explained Thai temple <b>etiquette</b> before we entered Wat Pho."
+     "s": "You can <b>get your plants repotted</b> at the plant shop.",
+     "g": "<em>Get</em>: informal, same slots."
     },
     {
-     "s": "<b>gig economy</b> (noun phrase)",
-     "g": "Flexible hours attract many university students to the <b>gig economy</b>."
+     "s": "Mai <b>had the poster printed and laminated</b>.",
+     "g": "Two participles sharing one thing."
     },
     {
-     "s": "<b>bespoke</b> (adjective)",
-     "g": "The travel agency designs <b>bespoke</b> tours for each family's interests."
+     "s": "Pim <b>had her speech checked</b> by her old English teacher.",
+     "g": "The doer is added because it is important."
     }
    ]
   },
   "C1": {
-   "key": "Five words for culture, travel and work: fix each core sense and reject the plausible near-misses.",
+   "key": "<em>Have</em>, an object and a past participle presents a job that the subject commissioned and someone else carried out; <em>get</em> fills the same frame in a more informal register.",
    "body": [
-    "Each of these words is tested through a synonym question, so the skill is precision: knowing the core sense well enough to reject options that are related to the topic but not to the word.",
-    "<strong>Skeptical</strong> (adjective; British <em>sceptical</em>) means <strong>doubtful</strong>, reluctant to accept that a claim is true or a plan is wise; it takes <em>about</em> or <em>of</em>. It presupposes awareness, since you can only doubt what you know about, and it describes intellectual doubt rather than an emotion.",
-    "<strong>Heritage</strong> (noun, uncountable) is what a community <strong>inherits from the past</strong>: buildings, sites, customs, crafts, language. In <em>cultural heritage</em> the stress is on human creation, as opposed to <em>natural heritage</em> such as forests; either way, the word names the inheritance itself, not anything it later produces.",
-    "<strong>Etiquette</strong> (noun) is the code of <strong>polite behaviour</strong> expected in a given setting: <em>table</em>, <em>temple</em>, <em>business</em> or <em>online etiquette</em>. The modifier names the situation, not the topic, so table etiquette concerns conduct at a meal.",
-    "<strong>The gig economy</strong> (noun phrase) denotes a labour market built on <strong>short-term, freelance work</strong> for multiple clients, typically mediated by platforms and apps, as opposed to stable employment with a single employer. The concert sense of ‘gig’ is irrelevant here.",
-    "<strong>Bespoke</strong> (adjective, mainly British) means <strong>made to order</strong> for an individual client: tailor-made, made to measure. Originally a tailoring term, it is now used loosely in marketing for anything personalised: bespoke tours, bespoke software. Its antonym is <em>off-the-peg</em>: made in standard sizes before any customer appears."
+    "In the causative, the subject is neither the doer nor the receiver of the action but its organiser. <em>Fah <b>had her drawings framed</b></em> foregrounds Fah and the outcome while leaving the framer in the background. The pattern is a close relative of the passive: in both, the grammatical subject is not the agent.",
+    "The frame is rigid: <em>have</em>, then the object, then the participle. Pronoun or noun, the object stays in the middle (<em>had <b>them</b> framed</em>, <em>have <b>the clock</b> repaired</em>). Reversing the last two slots (<em>had framed them</em>) yields an active past perfect, which makes the subject the person who did the work.",
+    "That past perfect also requires a past reference point for the action to precede (<em>before the exhibition opened</em>). A bare definite past adverbial such as <em>in May</em> supplies none, even where the result is visible now, so the past simple causative is needed: <em>she had them framed in May</em>.",
+    "Because the object undergoes the action, the final slot must be a past participle; a bare infinitive, an -ing form or a <em>to</em> infinitive breaks the passive meaning. One participle may govern two objects (<em>her certificates and drawings framed</em>), or two participles may share one object (<em>printed and laminated</em>), the second confirming the form required for the first.",
+    "All tense marking falls on <em>have</em>. The frame serves requests (<em>Could I <b>have these pages copied</b>?</em>) and offers (<em>We can have it done today</em>); <em>get</em> is interchangeable in meaning and more colloquial (<em>you can <b>get your plants repotted</b> while you wait</em>). The agent is normally omitted unless it is newsworthy: <em>she had her speech checked <b>by her old English teacher</b></em>."
    ],
    "examples": [
     {
-     "s": "<b>skeptical</b> (adjective)",
-     "g": "Economists remain <b>skeptical</b> of the claim that the casino resort will help local people."
+     "s": "Fah <b>had her drawings framed</b> at the art shop.",
+     "g": "Commissioned service; the worker stays in the background."
     },
     {
-     "s": "<b>heritage</b> (noun)",
-     "g": "Lanna woodcarving is a <b>heritage</b> craft that Chiang Mai is trying hard to keep alive."
+     "s": "Could I <b>have these pages copied</b>, please?",
+     "g": "Request frame for a service."
     },
     {
-     "s": "<b>etiquette</b> (noun)",
-     "g": "Business <b>etiquette</b> in Japan, from bowing to exchanging cards, surprised Bow on her internship."
+     "s": "You can <b>get your plants repotted</b> at the plant shop.",
+     "g": "<em>Get</em>: same frame, informal register."
     },
     {
-     "s": "<b>gig economy</b> (noun phrase)",
-     "g": "Critics argue that the <b>gig economy</b> offers flexibility but little security."
+     "s": "Mai <b>had the poster printed and laminated</b>.",
+     "g": "Two coordinated participles, one object."
     },
     {
-     "s": "<b>bespoke</b> (adjective)",
-     "g": "The resort markets <b>bespoke</b> wedding packages, each planned around one couple's wishes."
+     "s": "Pim <b>had her speech checked</b> by her old English teacher.",
+     "g": "Agent included because it is newsworthy."
     }
    ]
   }
  },
- "u6w1s3": {
+ "u6c1s3": {
   "B1": {
-   "key": "Five words for service, clothes and feelings: learn each meaning, a word close to it, and what it does not mean.",
+   "key": "The same pattern can also tell a bad story. <em>Have</em>, her thing and V3 can mean that someone or something did a bad thing to her thing.",
    "body": [
-    "This lesson has five words. Two of them are phrases: <em>cater to</em> and <em>live up to</em>. Learn each phrase as one item, with all its little words.",
-    "<strong>Cater to</strong> (phrasal verb) means to <strong>give a group what it needs or wants</strong>. In other words, you serve that group and meet its needs. A café with vegan food caters to vegans. British English also says <em>cater for</em>.",
-    "<strong>Ambivalent</strong> (adjective) means having <strong>two opposite feelings at the same time</strong>, or <strong>mixed feelings</strong>. For example, you feel happy and sad about the same thing. The idiom <em>in two minds</em> is very close: you feel two ways, so you cannot decide. Do not mix it up with <em>indifferent</em>, which means not interested. An ambivalent person cares a lot, but in two directions.",
-    "<strong>Courteous</strong> (adjective) means <strong>polite and respectful</strong>, even in a difficult situation. A courteous shop assistant says please and thank you, and listens carefully. It is about manners (polite behaviour) towards other people.",
-    "<strong>Attire</strong> (noun) means <strong>clothes</strong>. It is a formal word, often used for special events: <em>formal attire</em>, <em>business attire</em>. It is only about what you wear, not about how you act.",
-    "<strong>Live up to</strong> (phrasal verb) means to <strong>be as good as</strong> people expected, or as good as somebody promised. After it, we usually say <em>reputation</em> (what people say about it), <em>expectations</em> or the <em>hype</em> (lots of excited talk). If a film lives up to the hype, that is good news. It is about <strong>quality</strong>, and it is a positive phrase: the thing matched what people hoped for."
+    "<em>Have</em>, the thing and V3 has a second meaning. It can describe a <strong>bad experience</strong> (something unwanted that happened to you). <em>Praew <b>had her jacket taken</b> from the changing room.</em> Praew did not arrange this! Someone took it, and Praew lost it. The slots are the same: <em>have</em>, the thing, V3.",
+    "Who did the bad thing? Not the subject. It can be a person, an animal or the weather. Read the story for clues. Was she asleep, busy or somewhere else? Then she did not do it. Compare: <em>Praew <b>took</b> a jacket</em> means Praew was the taker. <em>Praew <b>had taken</b> a jacket</em> is the past perfect: she took it herself, earlier. Only <em>had her jacket taken</em> means it happened to her.",
+    "The time goes on <em>have</em>. A story in the past: <em>had</em>. Up to now, with words like <em>since</em> or <em>this year</em>: <em>has had</em> or <em>have had</em>. <em>Several students <b>have had</b> their names spelt wrong on certificates this year.</em> Only <em>have</em> or <em>get</em> can start this pattern. No other verb works in that first slot.",
+    "Why is <s>Praew was taken her jacket</s> wrong? <em>Be</em> and V3 after a person says the person <strong>herself</strong> received the action. <em>Praew was pushed</em> means somebody pushed Praew. So <em>the singers were pushed off the stage</em> means the singers fell off! After <em>be</em> and V3 there is no place for her thing. To put her thing in the sentence, use <em>have</em>, the thing and V3.",
+    "If you want the thing as the subject, use the Unit 5 passive: <em>Praew’s jacket <b>was taken</b></em>. Both sentences are correct. They just start with a different subject. With the person first, the sentence is about her and her bad luck."
    ],
    "examples": [
     {
-     "s": "<b>cater to</b> (phrasal verb)",
-     "g": "This hostel <b>caters to</b> backpackers, with cheap beds and a big shared kitchen."
+     "s": "Praew <b>had her jacket taken</b> from the changing room.",
+     "g": "A bad experience: someone else took it."
     },
     {
-     "s": "<b>ambivalent</b> (adjective)",
-     "g": "My sister has <b>ambivalent</b> feelings about the rainy season. She loves the cool air, but she hates the floods."
+     "s": "Bow <b>had her drawing torn</b> by her little cousin.",
+     "g": "Her cousin did it. <em>By</em> names the doer."
     },
     {
-     "s": "<b>courteous</b> (adjective)",
-     "g": "The tour guide was <b>courteous</b> and helpful to every visitor."
+     "s": "Several students <b>have had</b> their names spelt wrong on certificates this year.",
+     "g": "<em>This year</em>, up to now: <em>have had</em>."
     },
     {
-     "s": "<b>attire</b> (noun)",
-     "g": "Business <b>attire</b> is expected at the job interview."
+     "s": "Praew’s jacket <b>was taken</b>.",
+     "g": "The thing as the subject: Unit 5 passive."
     },
     {
-     "s": "<b>live up to</b> (phrasal verb)",
-     "g": "Did the new Thai drama <b>live up to</b> the hype?"
+     "s": "Fah <b>had torn</b> the page out herself before the teacher saw it.",
+     "g": "Past perfect: Fah did it herself, earlier."
     }
    ]
   },
   "B2": {
-   "key": "Five words for service, dress and attitude: know each core meaning, its synonym and the near-miss the wrong options use.",
+   "key": "The same frame, <em>have</em>, the thing and V3, also reports a bad experience: something unwanted was done to the subject’s thing by someone or something else.",
    "body": [
-    "Two of these items are phrasal verbs, <em>cater to</em> and <em>live up to</em>; learn them as whole units, particles included. For each item, notice the synonym that a ‘closest meaning’ question would use.",
-    "<strong>Cater to</strong> (phrasal verb; British English also says <em>cater for</em>) means to <strong>provide what a particular group needs or wants</strong>, in other words to meet that group's needs. A guesthouse with ramps and wide doors caters to wheelchair users.",
-    "<strong>Ambivalent</strong> (adjective) means having <strong>two opposite feelings at the same time</strong> about something. The idiom <em>in two minds</em> is the closest equivalent: you are pulled two ways and cannot decide. Do not confuse it with <em>indifferent</em>, which means not interested or not caring; an ambivalent person cares a lot.",
-    "<strong>Courteous</strong> (adjective) means <strong>polite and respectful</strong>, especially when it would be easy to be rude. It describes manners and behaviour towards other people.",
-    "<strong>Attire</strong> (noun, formal) means <strong>clothing</strong>, especially the clothes expected on a particular occasion: <em>formal attire</em>, <em>business attire</em>. It refers only to what people wear, not to how they behave.",
-    "<strong>Live up to</strong> (phrasal verb) means to <strong>be as good as</strong> expected or promised. Its object is usually a <em>reputation</em>, <em>expectations</em>, <em>the hype</em> or <em>a name</em>. Saying that a place truly <em>lived up to the hype</em> is strong praise. The phrase is about quality: it means matching expectations."
+    "Not every use of this pattern is a service. It can also report a <strong>bad experience</strong>: <em>Praew <b>had her jacket taken</b> from the changing room</em> does not mean she arranged anything. Someone else took it, and the sentence is about Praew as the person who suffered. The form is identical; only the context decides the meaning.",
+    "The doer is never the subject. It may be a stranger, an animal or the weather, and the story usually shows that the subject could not have done it (she was asleep, away or busy). Compare the active <em>Praew <b>took</b> a jacket</em> (she was the taker) and the past perfect <em>Praew <b>had taken</b> a jacket</em> (she took it herself, earlier). Only <em>had her jacket taken</em> puts her on the receiving end.",
+    "Tense sits on <em>have</em>: <em>had</em> for a past story, <em>has had</em> or <em>have had</em> for experiences up to now, typically with <em>since</em>, <em>so far</em> or <em>this year</em>: <em>several students <b>have had</b> their names spelt wrong on certificates this year</em>. Only <em>have</em> or <em>get</em> can open the pattern; no other verb fits that slot.",
+    "A form like <s>Praew was taken her jacket</s> fails because <em>be</em> and V3 with a person as subject says that the person herself received the action: <em>the singers <b>were pushed</b> off the stage</em> means the singers fell. With verbs like <em>take, break</em> or <em>tear</em>, that passive leaves no room for her thing after it. To include her thing, you need <em>have</em>, the thing and V3.",
+    "If the thing should be the subject, use the Unit 5 passive instead: <em>Praew’s jacket <b>was taken</b></em>. Both versions are correct; they differ only in what the sentence is about, the person or the object."
    ],
    "examples": [
     {
-     "s": "<b>cater to</b> (phrasal verb)",
-     "g": "Several Bangkok hotels now <b>cater to</b> Muslim travellers, with halal menus and prayer rooms."
+     "s": "Praew <b>had her jacket taken</b> from the changing room.",
+     "g": "Bad experience: the doer is someone else."
     },
     {
-     "s": "<b>ambivalent</b> (adjective)",
-     "g": "Fern felt <b>ambivalent</b> about the hotel's new rooftop bar: great views, terrible music."
+     "s": "Bow <b>had her drawing torn</b> by her little cousin.",
+     "g": "The doer is named with <em>by</em>."
     },
     {
-     "s": "<b>courteous</b> (adjective)",
-     "g": "The <b>courteous</b> receptionist remembered every guest's name."
+     "s": "Several students <b>have had</b> their names spelt wrong on certificates this year.",
+     "g": "Present perfect on <em>have</em>: up to now."
     },
     {
-     "s": "<b>attire</b> (noun)",
-     "g": "The temple website reminds visitors that modest <b>attire</b> is required."
+     "s": "Praew’s jacket <b>was taken</b>.",
+     "g": "Same event with the thing as the subject."
     },
     {
-     "s": "<b>live up to</b> (phrasal verb)",
-     "g": "The rooftop café <b>lived up to</b> every promise in its online ads."
+     "s": "Fah <b>had torn</b> the page out herself before the teacher saw it.",
+     "g": "Past perfect: Fah is the doer."
     }
    ]
   },
   "C1": {
-   "key": "Five words for service, dress and attitude: fix each core sense, including two phrasal verbs, and reject the plausible near-misses.",
+   "key": "Beside the service sense, <em>have</em>, an object and V3 has an experiential sense: the subject undergoes an unwanted action on something of hers, caused by an outside agent.",
    "body": [
-    "Two items, <em>cater to</em> and <em>live up to</em>, are phrasal verbs whose meaning depends on the particles, so treat each as a single lexical unit. The other three are adjectives and a noun with a slightly formal register.",
-    "<strong>Cater to</strong> (phrasal verb; British also <em>cater for</em>) means to <strong>serve the needs or wishes</strong> of a specific group: a resort that caters to families, an app that caters to budget travellers. It describes provision aimed at a target group.",
-    "<strong>Ambivalent</strong> (adjective) means holding <strong>two contradictory feelings</strong> at once, typically attraction and reluctance. Its closest idiomatic equivalent is <em>in two minds</em>. It is often confused with <em>indifferent</em> (lacking interest), but the two are almost opposite: ambivalence means strong feelings pulling in different directions.",
-    "<strong>Courteous</strong> (adjective) means <strong>polite and respectful</strong>, with a hint of deliberate good manners, especially under pressure. It is a word about conduct towards other people.",
-    "<strong>Attire</strong> (noun, formal, uncountable) means <strong>clothing</strong>, and it typically appears in dress codes and invitations: <em>formal</em>, <em>business</em>, <em>smart</em> or <em>modest attire</em>. It is strictly about dress; behaviour belongs to <em>etiquette</em>.",
-    "<strong>Live up to</strong> (phrasal verb) means to <strong>match</strong> what was expected or promised: to <strong>be as good as</strong> a reputation, a standard, the hype, or a name. Used positively, often intensified (<em>really</em>, <em>fully</em>), it is high praise: the reality equalled the expectation."
+    "The causative frame has a second, <strong>experiential</strong> reading in which the subject is affected rather than in control: <em>Praew <b>had her jacket taken</b> from the changing room</em>. There is no arrangement here; the sentence centres the person who suffered the loss. The surface form is the same as the service sense, so context alone selects the reading.",
+    "The agent is always external (a stranger, an animal, the weather), and narratives usually make clear that the subject could not have done it herself. The contrast with the active (<em>Praew <b>took</b> a jacket</em>) and with the past perfect (<em>Praew <b>had taken</b> a jacket</em>, where she is the earlier doer) is exactly the contrast between being the agent and being affected.",
+    "Tense attaches to <em>have</em>: past <em>had</em> for a single incident; present perfect <em>has had</em> or <em>have had</em> for experiences across a period running up to now, cued by <em>since</em>, <em>so far</em> or <em>this year</em>: <em>several students <b>have had</b> their names spelt wrong on certificates this year</em>. Only <em>have</em> or <em>get</em> can head the frame.",
+    "<s>Praew was taken her jacket</s> fails because a passive with a person as subject presents that person as the patient (<em>the singers <b>were pushed</b> off the stage</em> describes the singers themselves being moved), and with single-object verbs such as <em>take, break</em> or <em>tear</em> it cannot also carry an object. Verbs with two objects (<em>give, send, show</em>) are the exception, which is why the check is about the verb.",
+    "To make the object the subject, revert to the Unit 5 passive (<em>Praew’s jacket <b>was taken</b></em>). The choice is one of topic: the experiential causative keeps the affected person in subject position, which is why reviews and anecdotes favour it."
    ],
    "examples": [
     {
-     "s": "<b>cater to</b> (phrasal verb)",
-     "g": "Hua Hin's newer resorts increasingly <b>cater to</b> retirees from Europe."
+     "s": "Praew <b>had her jacket taken</b> from the changing room.",
+     "g": "Experiential sense: an outside agent, an affected subject."
     },
     {
-     "s": "<b>ambivalent</b> (adjective)",
-     "g": "Critics were <b>ambivalent</b> about the film, admiring its photography while finding the plot thin."
+     "s": "Bow <b>had her drawing torn</b> by her little cousin.",
+     "g": "External agent, named in a <em>by</em> phrase."
     },
     {
-     "s": "<b>courteous</b> (adjective)",
-     "g": "Reviewers consistently describe the staff as <b>courteous</b> without being stiff."
+     "s": "Several students <b>have had</b> their names spelt wrong on certificates this year.",
+     "g": "Present perfect on <em>have</em> across a period up to now."
     },
     {
-     "s": "<b>attire</b> (noun)",
-     "g": "The invitation specifies traditional Thai <b>attire</b> for the opening ceremony."
+     "s": "Praew’s jacket <b>was taken</b>.",
+     "g": "Unit 5 passive: the object becomes the topic."
     },
     {
-     "s": "<b>live up to</b> (phrasal verb)",
-     "g": "The restaurant's second branch struggled to <b>live up to</b> the standard of the first."
+     "s": "Fah <b>had torn</b> the page out herself before the teacher saw it.",
+     "g": "Past perfect: Fah is the earlier agent."
     }
    ]
   }
  },
- "u6w2s1": {
+ "u6c2s1": {
   "B1": {
-   "key": "Choose the right family member for the gap: a noun after a word like <em>a</em>, <em>every</em> or <em>with</em>; an adjective after <em>be</em> or <em>very</em>.",
+   "key": "In this pattern, only <em>have</em> changes for the time, just as <em>be</em> does in the passive. The thing and the V3 never change.",
    "body": [
-    "Every word has a <strong>family</strong>: a noun, an adjective, an adverb and sometimes a verb. First, look at the word just before the gap. After <em>a</em>, <em>the</em>, <em>every</em>, <em>her</em> or a <strong>preposition</strong> (a small word like <em>with</em>, <em>of</em>, <em>for</em>), you need a <strong>noun</strong>. After <em>be</em>, <em>feel</em> or <em>very</em>, you need an <strong>adjective</strong>. An <strong>adverb</strong> (often with <em>-ly</em>) describes a verb. Then check the meaning and the spelling.",
-    "<strong>Amenity</strong> is the singular noun; <strong>amenities</strong> is the plural. Hotel ads usually use the plural. But <em>every</em> and <em>each</em> take a <strong>singular</strong> noun: <em>every room</em>, <em>each guest</em>, not <s>every rooms</s>. Watch out for look-alike words that begin with the same letters but come from other families, with different meanings.",
-    "<strong>Compliment</strong> (noun) means kind words of praise. We say <em>pay somebody a compliment</em> (say something nice about them). It is also a verb: <em>She complimented me on my speech.</em> <strong>Complimentary</strong> is the adjective: free, or praising. Watch the spelling! <em>Complement</em>, with an E, is different. It means something that completes another thing or goes well with it. After <em>a</em>, choose the noun.",
-    "<strong>Hospitality</strong> is the noun: a warm welcome for guests. <strong>Hospitable</strong> is the adjective: friendly and generous to guests. <strong>Hospitably</strong> is the adverb. So we say <em>The hosts were hospitable</em>, with an adjective after <em>be</em>.",
-    "<strong>Sarcasm</strong> is the noun: saying the opposite of what you mean, to mock. <strong>Sarcastic</strong> is the adjective, and <strong>sarcastically</strong> is the adverb. Sarcasm is <strong>uncountable</strong> (it has no plural), so never write <s>sarcasms</s>. After a preposition, use the noun: <em>with a hint of sarcasm</em>.",
-    "<strong>Nostalgia</strong> is the noun: a warm, sad longing for the past. <strong>Nostalgic</strong> is the adjective, and <strong>nostalgically</strong> is the adverb. Nostalgia is also <strong>uncountable</strong>, so never write <s>nostalgias</s>. After a preposition, use the noun: <em>a wave of nostalgia</em>, <em>nostalgia for the old days</em>."
+    "Read the time words first. Then choose the form of <em>have</em>. The thing and the V3 stay the same in every tense. Here is one job at five different times. A habit: <em>she <b>has</b> the fish tank cleaned every term</em>. Now: <em>she <b>is having</b> it cleaned</em>. Finished past: <em>she <b>had</b> it cleaned</em>. Finished, and the result matters now: <em>she <b>has had</b> it cleaned</em>. Future: <em>she <b>will have</b> it cleaned</em>.",
+    "For now, at the moment, or a job that is still going on, use <em>am, is</em> or <em>are</em>, then <em>having</em>. <em>The club <b>is having</b> its logo redrawn (drawn again) at the moment.</em> The word in this slot is always <em>having</em>. No other -ing word can go there. It can also show a fixed plan: <em>The choir <b>is having</b> new robes made next month.</em>",
+    "For finished past time, like <em>yesterday, last month</em> or <em>last Saturday</em>, use <em>had</em>. In informal English, use <em>got</em>: <em>Ploy <b>got</b> her guitar restrung last week</em> (given new strings). Do not use <em>has</em> or <em>have</em> with finished past time. A pronoun, like <em>it, them</em> or <em>hers</em>, also goes in the middle slot. Write <em>got <b>them</b> restrung</em>, not <s>got restrung them</s>.",
+    "For a finished job that matters now, use <em>has had</em> or <em>have had</em>. Words like <em>since</em> or <em>just</em> can help. <em>The library <b>has had</b> all its old maps scanned (copied into a computer), so students can read them online.</em> Do not use <em>has</em> alone for one finished job. The present simple means a habit, something that happens again and again.",
+    "Check who is doing the work. If the subject’s own people do it, use the active: <em>we are building it ourselves</em>. If an outside company or an expert does it for them, use <em>have</em>, the thing and V3. <em>This term, the school <b>is having</b> a climbing wall built in the gym.</em> Keep the order: <em>having it built</em>, not <s>having built it</s>."
    ],
    "examples": [
     {
-     "s": "<b>amenity</b> (noun, plural amenities)",
-     "g": "The hostel is cheap, but each room has one useful <b>amenity</b>: a small fridge."
+     "s": "The club <b>is having</b> its logo redrawn at the moment.",
+     "g": "Still going on now: <em>is having</em>."
     },
     {
-     "s": "<b>compliment</b> (noun)",
-     "g": "The guest's kind <b>compliment</b> about the clean room made the housekeeper smile."
+     "s": "The choir <b>is having</b> new robes made next month.",
+     "g": "A fixed plan with a future time: <em>is having</em>."
     },
     {
-     "s": "<b>hospitable</b> (adjective)",
-     "g": "The family in Nan were so <b>hospitable</b> that we stayed for dinner."
+     "s": "Ploy <b>got</b> her guitar restrung last week.",
+     "g": "Finished past: <em>got</em>, the informal form of <em>had</em>."
     },
     {
-     "s": "<b>sarcasm</b> (noun)",
-     "g": "‘Nice timing,’ said Kwan, with a touch of <b>sarcasm</b>, when the bus left without us."
+     "s": "The library <b>has had</b> all its old maps scanned.",
+     "g": "Finished, and the result matters now: <em>has had</em>."
     },
     {
-     "s": "<b>nostalgia</b> (noun)",
-     "g": "Visiting my old kindergarten gave me a sudden wave of <b>nostalgia</b>."
+     "s": "This term, the school <b>is having</b> a climbing wall built in the gym.",
+     "g": "Experts do the work for the school."
     }
    ]
   },
   "B2": {
-   "key": "Pick the family member the slot demands, then check countability and spelling: noun after a determiner or preposition, adjective after <em>be</em> or <em>very</em>.",
+   "key": "Only <em>have</em> carries the tense in this pattern, exactly as <em>be</em> does in the passive; the thing and the V3 stay the same in every tense.",
    "body": [
-    "Word-family questions test two things: the <strong>slot</strong> and the <strong>spelling</strong>. A determiner (<em>a</em>, <em>every</em>, <em>her</em>) or a preposition (<em>with</em>, <em>of</em>, <em>for</em>, <em>in</em>) needs a <strong>noun</strong>; <em>be</em>, <em>feel</em> or an intensifier like <em>very</em> needs an <strong>adjective</strong>; a verb is modified by an <strong>adverb</strong>. Then check whether the noun is countable and whether a look-alike word has crept into the options.",
-    "<strong>Amenity</strong> (singular) and <strong>amenities</strong> (plural): the plural is more common in hotel ads, but <em>every</em> and <em>each</em> always take a singular countable noun, so <em>every guest</em>, not <s>every guests</s>. Beware of look-alikes that start with the same letters but belong to different families.",
-    "<strong>Compliment</strong> is a noun meaning praise, as in <em>pay somebody a compliment</em>, and a verb, as in <em>compliment somebody on something</em>. <strong>Complimentary</strong> is the adjective (free, or praising). Do not confuse these with <em>complement</em>, spelled with an E, which is something that completes or goes well with something else. After <em>a</em>, you need the noun.",
-    "<strong>Hospitality</strong> (noun), <strong>hospitable</strong> (adjective, friendly and generous to guests), <strong>hospitably</strong> (adverb). After <em>be</em> or <em>very</em>, choose the adjective: <em>a hospitable host</em>, <em>she is always hospitable</em>.",
-    "<strong>Sarcasm</strong> (noun, uncountable), <strong>sarcastic</strong> (adjective), <strong>sarcastically</strong> (adverb). Because sarcasm is uncountable, <s>sarcasms</s> is wrong. Typical phrases: <em>a hint of sarcasm</em>, <em>dripping with sarcasm</em>, <em>said sarcastically</em>.",
-    "<strong>Nostalgia</strong> (noun, uncountable), <strong>nostalgic</strong> (adjective), <strong>nostalgically</strong> (adverb). Again, no plural: <s>nostalgias</s> is wrong. Typical phrases: <em>nostalgia for</em> something, <em>a wave of nostalgia</em>, <em>feel nostalgic about</em> something."
+    "Choose the tense from the time words, then put it on <em>have</em> and leave the rest alone. One job in five tenses: <em>she <b>has</b> the fish tank cleaned every term</em> (a routine), <em>she <b>is having</b> it cleaned</em> (in progress), <em>she <b>had</b> it cleaned</em> (finished past), <em>she <b>has had</b> it cleaned</em> (finished, with a result now) and <em>she <b>will have</b> it cleaned</em> (future).",
+    "The present continuous is <em>am, is</em> or <em>are</em> followed by <em>having</em>; no other -ing form fits that slot: <em>the club <b>is having</b> its logo redrawn at the moment</em>. Like any present continuous, it can also express a fixed arrangement when a future time is given: <em>the choir <b>is having</b> new robes made next month</em>.",
+    "A finished past time (<em>yesterday, last month, last Saturday</em>) requires the past simple <em>had</em>, or <em>got</em> in informal English: <em>Ploy <b>got</b> her guitar restrung last week</em>. The present perfect clashes with a finished time. Pronouns such as <em>it, them</em> or <em>hers</em> take the middle slot, before the V3: <em>got <b>them</b> restrung</em>, not <s>got restrung them</s>.",
+    "A completed job with a result that matters now takes the present perfect, <em>has had</em> or <em>have had</em>: <em>the library <b>has had</b> all its old maps scanned, so students can now read them online</em>. The present simple on its own would describe a repeated habit, which does not fit a single job that is now finished.",
+    "Always confirm who is doing the work. If the subject’s own people do it, an active form fits (<em>we are building it ourselves</em>). If outside workers or experts do it, use the causative: <em>this term, the school <b>is having</b> a climbing wall built in the gym</em>. The order never changes: <em>having it built</em>, not <s>having built it</s>."
    ],
    "examples": [
     {
-     "s": "<b>amenity</b> (noun, plural amenities)",
-     "g": "The guesthouse lacks one important <b>amenity</b>: there is no lift."
+     "s": "The club <b>is having</b> its logo redrawn at the moment.",
+     "g": "Present continuous on <em>have</em>: in progress."
     },
     {
-     "s": "<b>compliment</b> (noun)",
-     "g": "Hearing that her presentation looked professional was the best <b>compliment</b> Ice had ever had."
+     "s": "The choir <b>is having</b> new robes made next month.",
+     "g": "Present continuous for a fixed future arrangement."
     },
     {
-     "s": "<b>hospitable</b> (adjective)",
-     "g": "Our homestay hosts in Mae Kampong were warm and <b>hospitable</b>."
+     "s": "Ploy <b>got</b> her guitar restrung last week.",
+     "g": "Past simple with informal <em>get</em>."
     },
     {
-     "s": "<b>sarcasm</b> (noun)",
-     "g": "Her ‘thanks a lot’ was dripping with <b>sarcasm</b>."
+     "s": "The library <b>has had</b> all its old maps scanned.",
+     "g": "Present perfect: a finished job, a present result."
     },
     {
-     "s": "<b>nostalgia</b> (noun)",
-     "g": "The 1990s theme night brought a wave of <b>nostalgia</b> to the hotel bar."
+     "s": "This term, the school <b>is having</b> a climbing wall built in the gym.",
+     "g": "Outside doer, so the causative, not the active."
     }
    ]
   },
   "C1": {
-   "key": "Let syntax choose the part of speech, then let countability and spelling eliminate the rest: the traps here are false friends and impossible plurals.",
+   "key": "All tense and aspect marking falls on <em>have</em>, mirroring the role of <em>be</em> in the passive; the object and the participle are invariant.",
    "body": [
-    "Read the gap's grammatical environment before thinking about meaning. Determiners, possessives and prepositions require a <strong>noun</strong>; copular verbs and intensifiers (<em>be</em>, <em>feel</em>, <em>very</em>) require an <strong>adjective</strong>; verbs take <strong>adverbs</strong>. The distractors then fall into three types: the wrong part of speech, an impossible plural of an uncountable noun, and a false friend that merely looks related.",
-    "<strong>Amenity</strong> and <strong>amenities</strong>: the plural dominates in marketing, but distributive determiners such as <em>every</em> and <em>each</em> take a singular count noun (<em>every guest</em>, <em>each suite</em>), however common the plural form of a word may be. Words that merely begin with the same letters belong to other families and are false friends.",
-    "<strong>Compliment</strong> is both noun (<em>pay somebody a compliment</em>) and verb (<em>compliment somebody on something</em>); <strong>complimentary</strong> is its adjective, meaning free or praising. Its homophone <em>complement</em> (something that completes or enhances something else) is a classic spelling trap: the I spelling is about praise, the E spelling about completion. After an article, only the noun fits.",
-    "<strong>Hospitality</strong> (noun), <strong>hospitable</strong> (adjective: generous and welcoming to guests), <strong>hospitably</strong> (adverb). A predicative slot after <em>be</em> or <em>very</em> requires the adjective.",
-    "<strong>Sarcasm</strong> (uncountable noun), <strong>sarcastic</strong> (adjective), <strong>sarcastically</strong> (adverb). As an abstract, uncountable noun it has no plural, so <s>sarcasms</s> is impossible. It collocates with <em>a hint of</em>, <em>a note of</em>, <em>heavy</em> and <em>dripping with</em>.",
-    "<strong>Nostalgia</strong> (uncountable noun), <strong>nostalgic</strong> (adjective), <strong>nostalgically</strong> (adverb). Likewise uncountable, so <s>nostalgias</s> is impossible. It collocates with <em>for</em> (the object of longing), <em>a wave</em> or <em>pang of</em>, and verbs such as <em>evoke</em> and <em>stir</em>."
+    "The causative inflects only on <em>have</em>: <em>has</em> the fish tank cleaned every term (routine), <em>is having</em> it cleaned (in progress), <em>had</em> it cleaned (finished past), <em>has had</em> it cleaned (completed, with present relevance), <em>will have</em> it cleaned (future). The object and the participle never alter, so every tense decision is a decision about <em>have</em>, read from the adverbials.",
+    "The progressive requires <em>be</em> and <em>having</em>; no other -ing form can fill that slot: <em>the club <b>is having</b> its logo redrawn at the moment</em>. As with any present progressive, a future time adverbial turns it into a fixed arrangement: <em>the choir <b>is having</b> new robes made next month</em>.",
+    "A definite past adverbial (<em>yesterday, last month, last Saturday</em>) selects the past simple, <em>had</em> or colloquial <em>got</em>, and excludes the present perfect: <em>Ploy <b>got</b> her guitar restrung last week</em>. Pronoun objects (<em>it, them, hers</em>) occupy the same medial position as nouns: <em>got <b>them</b> restrung</em>, never <s>got restrung them</s>.",
+    "A single completed job with current relevance takes <em>has had</em> or <em>have had</em>: <em>the library <b>has had</b> all its old maps scanned, so students can now read them online</em>. The simple present would recast the job as a recurring practice, which conflicts with a one-off job that is now complete.",
+    "Tense alone does not settle the choice; the agent check still applies. An active form (<em>we are building it ourselves</em>) asserts that the subject’s own people do the work. Where outside workers are the doers, the causative is required: <em>this term, the school <b>is having</b> a climbing wall built in the gym</em>, with the object before the participle, not <s>having built it</s>."
    ],
    "examples": [
     {
-     "s": "<b>amenity</b> (noun, plural amenities)",
-     "g": "Free filtered water is the one <b>amenity</b> every guest seems to notice."
+     "s": "The club <b>is having</b> its logo redrawn at the moment.",
+     "g": "Progressive causative: an arrangement in progress."
     },
     {
-     "s": "<b>compliment</b> (noun)",
-     "g": "Being told her brochure was ‘better than a real hotel's’ was quite a <b>compliment</b> for Bow."
+     "s": "The choir <b>is having</b> new robes made next month.",
+     "g": "Progressive with a future adverbial: a fixed arrangement."
     },
     {
-     "s": "<b>hospitable</b> (adjective)",
-     "g": "Few places are as <b>hospitable</b> to solo travellers as the old quarter of Chiang Mai."
+     "s": "Ploy <b>got</b> her guitar restrung last week.",
+     "g": "Definite past time: past simple, colloquial <em>get</em>."
     },
     {
-     "s": "<b>sarcasm</b> (noun)",
-     "g": "There was a note of <b>sarcasm</b> in the reviewer's praise for the ‘cosy’ six-square-metre room."
+     "s": "The library <b>has had</b> all its old maps scanned.",
+     "g": "Present perfect: one completed job, current relevance."
     },
     {
-     "s": "<b>nostalgia</b> (noun)",
-     "g": "The hotel's vintage décor is designed to evoke <b>nostalgia</b> for 1960s Bangkok."
+     "s": "This term, the school <b>is having</b> a climbing wall built in the gym.",
+     "g": "External agent: causative rather than active."
     }
    ]
   }
  },
- "u6w2s2": {
+ "u6c2s2": {
   "B1": {
-   "key": "Learn which family member a gap needs, an idea or a person, and learn fixed phrases exactly, word for word.",
+   "key": "Words like <em>will, can, should, going to</em> and <em>need to</em> go before <em>have</em>. After them, keep the same order: <em>have</em>, the thing, V3.",
    "body": [
-    "This lesson is about word families and <strong>fixed phrases</strong> (words that always go together). After a preposition or <em>a</em>, you need a <strong>noun</strong>. Sometimes two nouns look similar: one is an idea, one is a person. Choose by meaning.",
-    "<strong>Skeptical</strong> family (British English writes these with C: <em>sceptical</em>, <em>scepticism</em>, <em>sceptic</em>). <strong>Skeptical</strong> is the adjective: doubtful. <strong>Skepticism</strong> is the noun for the idea or feeling of doubt. A <strong>skeptic</strong> is a person who doubts. <strong>Skeptically</strong> is the adverb. Some phrases need a noun for a <strong>reaction</strong> (a feeling or an idea), not a person. For example, <em>be met with</em> + noun tells you how people reacted: <em>The news was met with joy</em>. <em>The plan was met with anger</em>. A person noun cannot be a reaction. The opposite of skeptical is <strong>convinced</strong> (sure it is true). We say skeptical <em>about</em> something, but convinced <em>by</em> something. So if you change skeptical to convinced, the meaning becomes the opposite.",
-    "<strong>Heritage</strong> is an uncountable noun: <em>cultural heritage</em>, <em>national heritage</em>. UNESCO (a United Nations group) keeps a famous list of special places. Each place on the list has one fixed name: a <strong>World Heritage Site</strong>. This name never changes, so do not swap in a word with a similar meaning.",
-    "<strong>Etiquette</strong> goes with <em>table</em>, <em>temple</em> and <em>business</em>. We <em>follow</em> etiquette. When somebody breaks a polite rule, we call it <strong>a breach of etiquette</strong>. A <em>breach</em> (noun) means breaking a rule or a promise. We can say <em>break a rule</em> with the verb. But in this phrase the noun is always <em>breach</em>, never <s>a break of etiquette</s>.",
-    "<strong>Bespoke</strong> means made for one customer. A tailor (a person who makes clothes) first takes your <strong>measurements</strong>: the sizes of your body. Then the clothes are made to fit those measurements. Be careful: <em>measures</em> means actions to solve a problem (safety measures) or units of amount. After an adjective, you need a noun.",
-    "<strong>The gig economy</strong> also has a small family. A <strong>gig</strong> is one short job. A <strong>gig worker</strong> does these jobs. We say <em>work in the gig economy</em> and <em>the rise of the gig economy</em>."
+    "Plans, offers and advice use the same pattern. Put the planning word first, then <em>have</em>, then the thing, then V3. A plan: <em>Mai is <b>going to have</b> her birthday party filmed on Saturday</em>. An offer: <em>We <b>can have</b> your books sent to your home.</em> Advice: <em>You <b>should have</b> that knee looked at</em> (checked by a doctor). After <em>will, can</em> and <em>should</em>, use plain <em>have</em>. The last slot is still V3: not the base form, not -ing, and no <em>to</em>.",
+    "After <em>need</em>, <em>want</em> or <em>would like</em>, add <em>to</em>: <em>Bow <b>needs to have</b> her name added to the team list</em>. Do not drop the <em>to</em>, and do not use <em>having</em> after <em>need</em>. The words <em>after, before</em> and <em>without</em> are different. They take <em>having</em>, then the thing, then V3. <em>Before <b>having</b> her room wallpapered, Mai chose the colours.</em>",
+    "Some adjectives also take <em>to</em> and a verb. Examples are <em>eligible</em> (allowed because you fit the rules), <em>able, free</em> and <em>welcome</em>. After them, the <em>to</em> goes on <em>have</em>: <em>to have it done</em>. Never use <em>having</em> after these adjectives. <em>Students are welcome <b>to have</b> their projects bound in the library</em> (made into a book).",
+    "Watch the order after these words. <em>We could have the leaflets reprinted</em> is a plan: someone else will print them again. <em>We could have reprinted the leaflets</em> is about the past: we did not do it, and now it is too late. <em>To have reprinted them</em> also means we did the job ourselves, earlier. So when someone else will do the job, the thing must come before the V3. And do not add <em>be</em>: after <em>going to be</em> and V3, there is no room for the thing.",
+    "Who does the job? Look for clues. Is there a place where workers do it, like a repair shop, a print shop or a doctor’s? Is there <em>by</em> and a worker? Does the person pay for it? Then use <em>have</em>, the thing and V3. If she will do it herself, use the active: <em>I’m going to tidy my desk.</em>",
+    "In a dialogue gap, read the <strong>next line</strong> (what the other person says after the gap). It tells you what was offered or what happened. In a ‘closest meaning’ question, find who arranged the job, who did it, and when. Keep all three. The person who arranged it stays the subject of <em>have</em>. The worker never becomes that subject, because the worker did not arrange anything."
    ],
    "examples": [
     {
-     "s": "<b>skepticism</b> (noun)",
-     "g": "Fern's parents listened to her plan for a trip to Japan with obvious <b>skepticism</b>."
+     "s": "Mai is <b>going to have</b> her birthday party filmed on Saturday.",
+     "g": "A plan: <em>going to have</em>, the thing, V3."
     },
     {
-     "s": "<b>World Heritage Site</b> (noun phrase)",
-     "g": "Ban Chiang in Udon Thani is a UNESCO <b>World Heritage Site</b>."
+     "s": "We <b>can have</b> your books sent to your home.",
+     "g": "A service offer: <em>can have</em>."
     },
     {
-     "s": "<b>breach of etiquette</b> (noun phrase)",
-     "g": "Touching a monk's robe is a <b>breach of etiquette</b> for women in Thailand."
+     "s": "You <b>should have</b> that knee looked at.",
+     "g": "Advice: a doctor will check it."
     },
     {
-     "s": "<b>measurements</b> (noun)",
-     "g": "For her <b>bespoke</b> graduation dress, the tailor took Nan's <b>measurements</b> twice."
+     "s": "Bow <b>needs to have</b> her name added to the team list.",
+     "g": "<em>Need</em> takes <em>to</em>, then <em>have</em>."
     },
     {
-     "s": "<b>gig worker</b> (noun phrase)",
-     "g": "Praew's aunt is a <b>gig worker</b> who drives for two different apps."
+     "s": "We <b>could have reprinted</b> the leaflets last week, but we forgot.",
+     "g": "A different meaning: a past chance that we missed."
     }
    ]
   },
   "B2": {
-   "key": "Separate the idea noun from the person noun, and learn fixed collocations exactly: no synonyms allowed.",
+   "key": "After a modal, <em>going to</em> or <em>to</em>, use plain <em>have</em>, then keep the thing and the V3 in the same order: <em>will have it done</em>, <em>can have it done</em>, <em>need to have it done</em>.",
    "body": [
-    "These items test families and fixed collocations. A noun slot may offer two nouns from the same family, one abstract (an idea or reaction) and one for a person; choose by meaning. Fixed phrases cannot be changed, even for a synonym.",
-    "<strong>Skeptical</strong> family (British: <em>sceptical</em>, <em>scepticism</em>, <em>sceptic</em>): <strong>skeptical</strong> (adjective, doubtful), <strong>skepticism</strong> (noun, the attitude of doubt), <strong>skeptic</strong> (noun, a person who doubts), <strong>skeptically</strong> (adverb). The pattern <em>be met with</em> + noun describes a reaction, and a reaction is an attitude, not a group of people: <em>met with criticism</em>, <em>met with applause</em>, <em>met with silence</em>. The adjective takes <em>about</em> or <em>of</em>; its opposite is <strong>convinced</strong>, which takes <em>by</em> or <em>of</em>. Swapping one for the other reverses the meaning.",
-    "<strong>Heritage</strong> (uncountable) appears in <em>cultural</em> and <em>national heritage</em>, <em>heritage building</em> and <em>heritage site</em>. UNESCO's list uses one fixed name, <strong>World Heritage Site</strong>; no synonym can replace any word in this title.",
-    "<strong>Etiquette</strong> collocates with <em>table</em>, <em>temple</em> and <em>business</em>, and with the verbs <em>follow</em> and <em>observe</em>. Breaking the rules is <strong>a breach of etiquette</strong>; <em>breach</em> is the noun for breaking a rule or agreement (<em>a breach of contract</em>). We <em>break</em> a rule with the verb, but the noun phrase is always <em>a breach of</em>, never <s>a break of etiquette</s>.",
-    "<strong>Bespoke</strong> (made for one customer) is linked to the idea of size: a bespoke garment is <em>made to measure</em>, the tailor first takes the client's <strong>measurements</strong>, meaning the sizes of her body. <em>Measures</em> means actions to deal with a problem (<em>safety measures</em>) or units, so it does not fit. After an adjective, a noun is needed.",
-    "<strong>The gig economy</strong>: a <em>gig</em> is one short job, a <em>gig worker</em> does such jobs, and people <em>work in</em> or <em>join</em> the gig economy, often during <em>the rise of the gig economy</em>."
+    "The causative fits after any word that needs a following verb. Plans take <em>going to have</em> (<em>Mai is <b>going to have</b> her birthday party filmed on Saturday</em>); promises and offers take <em>will have</em> or <em>can have</em> (<em>we <b>can have</b> your books sent to your home</em>); advice takes <em>should have</em> (<em>you <b>should have</b> that knee looked at</em>). After a modal the form is always plain <em>have</em>, and the final slot is still a V3, never a base form, an -ing form or a <em>to</em> infinitive.",
+    "<em>Need, want</em> and <em>would like</em> take <em>to</em> before <em>have</em>: <em>Bow <b>needs to have</b> her name added to the team list</em>. Neither a bare <em>have</em> nor <em>having</em> is correct after <em>need</em> here. Prepositions such as <em>after, before</em> and <em>without</em> are different: they take <em>having</em>, the thing and V3 (<em>before <b>having</b> her room wallpapered, Mai chose the colours</em>).",
+    "The same applies after adjectives that take a <em>to</em> infinitive, such as <em>eligible, able, free</em> or <em>welcome</em>: the frame is <em>to have it done</em>, never <em>having it done</em>. <em>Students are welcome <b>to have</b> their projects bound in the library.</em>",
+    "Word order changes the meaning after these words. <em>We could have the leaflets reprinted</em> describes a service someone else would do. <em>We could have reprinted the leaflets</em> is a modal perfect: a past chance to do it ourselves that we missed. Likewise, <em>to have reprinted them</em> is a perfect infinitive, so the subject did the job herself, earlier. For a service, the thing must come before the V3. A passive such as <em>going to be</em> and V3 cannot take the thing after it either.",
+    "Decide who does the job from the context: a place where workers do it, a <em>by</em> phrase naming a worker, or a price. In dialogue items, the line after the gap shows what was offered and whether it solved the problem. In closest-meaning items, keep who arranged it, who did it and when: the organiser is the subject of <em>have</em>, and the worker can never become the person who arranged it."
    ],
    "examples": [
     {
-     "s": "<b>skepticism</b> (noun)",
-     "g": "Environmental groups expressed deep <b>skepticism</b> about the resort's promise of ‘zero plastic’."
+     "s": "Mai is <b>going to have</b> her birthday party filmed on Saturday.",
+     "g": "A plan for a service."
     },
     {
-     "s": "<b>World Heritage Site</b> (noun phrase)",
-     "g": "The Historic City of Ayutthaya has been a <b>World Heritage Site</b> for over three decades."
+     "s": "We <b>can have</b> your books sent to your home.",
+     "g": "An offer from staff."
     },
     {
-     "s": "<b>breach of etiquette</b> (noun phrase)",
-     "g": "Using your phone during a Thai wedding ceremony is a clear <b>breach of etiquette</b>."
+     "s": "You <b>should have</b> that knee looked at.",
+     "g": "Advice: someone else will examine it."
     },
     {
-     "s": "<b>measurements</b> (noun)",
-     "g": "The hotel's tailor took every receptionist's <b>measurements</b> for the new <b>bespoke</b> uniforms."
+     "s": "Bow <b>needs to have</b> her name added to the team list.",
+     "g": "<em>Need to</em>, then the causative."
     },
     {
-     "s": "<b>gig worker</b> (noun phrase)",
-     "g": "As a <b>gig worker</b>, Ice chooses her own hours but gets no paid holiday."
+     "s": "We <b>could have reprinted</b> the leaflets last week, but we forgot.",
+     "g": "Modal perfect: a missed past chance, not a service."
     }
    ]
   },
   "C1": {
-   "key": "Choose the abstract noun over the agent noun where the frame names a reaction, and treat fixed collocations as unchangeable.",
+   "key": "Modals, <em>going to</em> and <em>to</em> infinitives simply precede a bare <em>have</em>; the object then precedes the participle, and reversing that order produces a perfect with a quite different meaning.",
    "body": [
-    "Two kinds of knowledge are tested here: derivation (which member of the family the slot needs) and collocation (which word convention has fixed in a phrase). Fixed collocations do not tolerate synonyms, even near-perfect ones.",
-    "<strong>Skeptical</strong> (British <em>sceptical</em>) gives <strong>skepticism</strong>, the abstract noun for the attitude of doubt, and <strong>skeptic</strong>, the agent noun for a person who doubts, plus the adverb <strong>skeptically</strong>. The frame <em>be met with</em> + noun names a reaction (<em>met with derision</em>, <em>with enthusiasm</em>, <em>with silence</em>), so it requires the abstract noun, not the agent. The adjective takes <em>about</em> or <em>of</em>; its antonym <strong>convinced</strong> takes <em>by</em> or <em>of</em>, so replacing one with the other inverts the proposition.",
-    "<strong>Heritage</strong> is uncountable and collocates with <em>cultural</em>, <em>national</em> and <em>architectural</em>. UNESCO's designation is fixed as <strong>World Heritage Site</strong>; no near-synonym can be substituted in the title.",
-    "<strong>Etiquette</strong> collocates with <em>observe</em>, <em>follow</em> and the settings <em>table</em>, <em>temple</em>, <em>business</em>. Violating it is <strong>a breach of etiquette</strong>: <em>breach</em> is the nominal for breaking a rule, law or agreement (<em>a breach of contract</em>, <em>a security breach</em>). The verb <em>break</em> collocates with <em>rules</em>, but its noun is not used in this phrase.",
-    "<strong>Bespoke</strong>, originally a tailoring term, implies <em>made to measure</em>: a bespoke garment begins with the tailor taking a client's <strong>measurements</strong>, the plural noun for body dimensions. <em>Measures</em> denotes steps taken to address a problem or units of quantity, so it is the wrong noun, and participles cannot head a noun phrase after an adjective.",
-    "<strong>The gig economy</strong> forms a compact family: <em>a gig</em> (one short assignment), <em>gig work</em>, <em>gig workers</em>, and the frames <em>work in</em>, <em>the rise of</em> and <em>regulate</em> the gig economy."
+    "The causative embeds after any verb-taking element. Intention: <em>Mai is <b>going to have</b> her birthday party filmed on Saturday</em>. Offer or promise: <em>we <b>can have</b> your books sent to your home</em>, <em>we <b>will have</b> it ready by noon</em>. Advice: <em>you <b>should have</b> that knee looked at</em>. Modals are followed by bare <em>have</em>, and the final slot remains a past participle, never a base form, an -ing form or a <em>to</em> infinitive.",
+    "Verbs such as <em>need, want</em> and <em>would like</em> license a <em>to</em> infinitive, and the <em>to</em> attaches to <em>have</em>: <em>Bow <b>needs to have</b> her name added to the team list</em>. A bare <em>have</em> or an -ing form after <em>need</em> is ungrammatical in this sense. Prepositions, by contrast, require the gerund: <em>after, before</em> or <em>without</em> take <em>having</em>, the object and the participle (<em>before <b>having</b> her room wallpapered, Mai chose the colours</em>).",
+    "Adjectives that take a <em>to</em> infinitive, among them <em>eligible, able, free</em> and <em>welcome</em>, behave the same way: <em>to have it done</em>, never <em>having it done</em>. <em>Students are welcome <b>to have</b> their projects bound in the library.</em>",
+    "Order is decisive. <em>We could have the leaflets reprinted</em> describes a commissioned service; <em>we could have reprinted the leaflets</em> is a modal perfect, an unrealised past possibility with the subject as agent. A perfect infinitive (<em>to have reprinted them</em>) likewise makes the subject the earlier agent. Only object-before-participle order keeps someone else as the doer, and a passive (<em>going to be</em> and V3) is no alternative, since with a person as subject it cannot take the object.",
+    "The agent is inferred from context: a professional setting, a <em>by</em> phrase identifying a worker, or a payment. In gapped dialogues, the following turn shows what was offered and whether it met the speaker’s need. In paraphrase items, preserve organiser, agent and time: the organiser takes subject position, and promoting the worker to the subject of <em>have</em> would wrongly make the worker the organiser."
    ],
    "examples": [
     {
-     "s": "<b>skepticism</b> (noun)",
-     "g": "Analysts voiced open <b>skepticism</b> about claims that the new airport would ‘double tourism overnight’."
+     "s": "Mai is <b>going to have</b> her birthday party filmed on Saturday.",
+     "g": "Intention: <em>going to</em> and bare <em>have</em>."
     },
     {
-     "s": "<b>World Heritage Site</b> (noun phrase)",
-     "g": "The Kaeng Krachan forest became a natural <b>World Heritage Site</b> in 2021."
+     "s": "We <b>can have</b> your books sent to your home.",
+     "g": "Service offer with a modal."
     },
     {
-     "s": "<b>breach of etiquette</b> (noun phrase)",
-     "g": "Raising your voice at a hotel receptionist is seen as a glaring <b>breach of etiquette</b> in Thailand."
+     "s": "You <b>should have</b> that knee looked at.",
+     "g": "Advice; the doctor is the implied agent."
     },
     {
-     "s": "<b>measurements</b> (noun)",
-     "g": "<b>Bespoke</b> tailoring begins with more than twenty <b>measurements</b>, from collar to cuff."
+     "s": "Bow <b>needs to have</b> her name added to the team list.",
+     "g": "<em>To</em> infinitive licensed by <em>need</em>."
     },
     {
-     "s": "<b>gig work</b> (noun phrase)",
-     "g": "Policymakers are debating how to give <b>gig work</b> the same protections as regular employment."
+     "s": "We <b>could have reprinted</b> the leaflets last week, but we forgot.",
+     "g": "Modal perfect: unrealised past possibility, subject as agent."
     }
    ]
   }
  },
- "u6w2s3": {
+ "u6c2s3": {
   "B1": {
-   "key": "Look at the word before the gap: do you need a person, a thing or an idea, and can that noun be plural? Keep <em>live up to</em> whole.",
+   "key": "In this pattern <em>have</em> is a normal verb. For questions and negatives, use <em>do, does</em> or <em>did</em>, just like with <em>play</em> or <em>go</em>.",
    "body": [
-    "First, look at the word before the gap. After <em>a</em>, <em>her</em>, <em>with</em> or an adjective like <em>formal</em>, you need a <strong>noun</strong>. Is it a person or a thing? Can it be plural? Then check that the word is really in the family; some look-alikes are not.",
-    "<strong>Cater</strong> is the verb. It means to provide food for an event, and <em>cater to</em> (or <em>cater for</em>) a group means to give them what they want. A <strong>caterer</strong> is a <strong>person or company</strong> that provides food for events. The ending <em>-er</em> often means a person, like <em>teacher</em>. <strong>Catering</strong> is the service or activity: <em>a catering company</em>. <em>Catered</em> is a verb form. So when the sentence needs <strong>somebody who does the job</strong>, choose the <em>-er</em> word. When it needs the service, choose <em>catering</em>.",
-    "<strong>Attire</strong> (clothes) is an <strong>uncountable</strong> noun. It has no plural, so never write <s>attires</s>. It often comes after an adjective: <em>formal attire</em>, <em>suitable attire</em>, <em>business attire</em>. <strong>Attired</strong> is an adjective meaning dressed: <em>attired in silk</em>.",
-    "<strong>Live up to</strong> means to be as good as people expected. Keep all three words. We say <em>live up to</em> + a <strong>reputation</strong>, <strong>expectations</strong>, a <strong>promise</strong> or <strong>the hype</strong>. Now the negative: <em>didn't live up to</em> means it was <strong>worse</strong> than people expected. It was disappointing. Be careful: when something is even better than people expected, we say it <strong>exceeded</strong> expectations. That is a different idea.",
-    "<strong>Ambivalent</strong> is the adjective: having mixed feelings. <strong>Ambivalence</strong> is the noun: mixed feelings. <strong>Ambivalently</strong> is the adverb. After a possessive like <em>my</em>, <em>our</em> or <em>their</em>, use the noun: <em>their ambivalence</em>. Do not mix it up with <em>ambiguity</em>. That noun means having more than one possible meaning, so it is unclear.",
-    "<strong>Courteous</strong> is the adjective: polite. <strong>Courtesy</strong> is the noun: politeness. <strong>Courteously</strong> is the adverb. After a preposition, use the noun: <em>Thank you for your courtesy</em>. Some look-alike words also begin with <em>court</em>, but they have other meanings, so check the meaning too."
+    "Think of <em>have</em> here like the verb <em>play</em>. We say <em>Did she play?</em>, not <s>Played she?</s> In the same way, we say <em>Did she have it fixed?</em> Do not move any form of <em>have</em> to the front of the question. Only <em>do, does</em> or <em>did</em> can go there.",
+    "After <em>do, does</em> or <em>did</em>, always use the base form, <em>have</em>. The time is already on <em>did</em>, so never use a past form after it. Past question: <em><b>Did</b> Bow <b>have</b> the poster laminated?</em> A habit now: <em><b>Does</b> Mint <b>have</b> her schoolbooks covered at the bookshop?</em> (given a plastic cover).",
+    "Negatives follow the same rule. For the past, use <em>didn’t have</em>. For a habit now, use <em>don’t have</em> or <em>doesn’t have</em>. <em>We <b>didn’t have</b> the projector fixed, so the film was blurry</em> (not clear). Do not just add <em>n’t</em> to <em>have, has</em> or <em>had</em>. That cannot make this pattern negative. And <em>be</em> has no place in this pattern at all.",
+    "How do you know the sentence needs a negative? Read the result. Is the thing still broken or not ready? Then the job was not done. Next, choose the time. A story in the past takes <em>didn’t</em>. A habit now, with words like <em>usually</em> or <em>often</em>, takes <em>don’t</em> or <em>doesn’t</em>. <em>Hana <b>doesn’t have</b> her schoolbooks covered; she covers them herself at home.</em>",
+    "Short answers use <em>do</em> too. <em>Did Bow have the poster laminated? Yes, she <b>did</b>.</em> <em>Does Mint have her schoolbooks covered? No, she <b>doesn’t</b>.</em> The rule is the same everywhere: questions, negatives and short answers all take <em>do, does</em> or <em>did</em>."
    ],
    "examples": [
     {
-     "s": "<b>caterer</b> (noun)",
-     "g": "The <b>caterer</b> arrived early with khao man gai for our sports day."
+     "s": "<b>Did</b> Bow <b>have</b> the poster laminated?",
+     "g": "Past question: <em>did</em>, then <em>have</em>."
     },
     {
-     "s": "<b>attire</b> (noun)",
-     "g": "Swimwear is not suitable <b>attire</b> for the hotel restaurant."
+     "s": "<b>Does</b> Mint <b>have</b> her schoolbooks covered at the bookshop?",
+     "g": "A habit now: <em>does</em>, then <em>have</em>."
     },
     {
-     "s": "<b>live up to</b> (phrasal verb)",
-     "g": "Sadly, the famous noodle shop did not <b>live up to</b> its reputation."
+     "s": "We <b>didn’t have</b> the projector fixed, so the film was blurry.",
+     "g": "Past negative; the result shows the job was not done."
     },
     {
-     "s": "<b>ambivalence</b> (noun)",
-     "g": "You could hear Mint's <b>ambivalence</b> when she talked about the new mall near her house."
+     "s": "Hana <b>doesn’t have</b> her schoolbooks covered.",
+     "g": "Present negative: <em>doesn’t have</em>."
     },
     {
-     "s": "<b>courtesy</b> (noun)",
-     "g": "The staff answered every question with <b>courtesy</b>."
+     "s": "Yes, she <b>did</b>.",
+     "g": "Short answer: <em>do</em> again."
     }
    ]
   },
   "B2": {
-   "key": "Use the slot to choose the family member, a person or an idea, countable or uncountable, and keep <em>live up to</em> complete, including its negative.",
+   "key": "In the causative, <em>have</em> is a main verb, not an auxiliary, so questions and negatives are made with <em>do, does</em> or <em>did</em>.",
    "body": [
-    "In a noun slot (after an article, a possessive, a preposition or an adjective), decide whether you need a person or an abstract idea, and whether the noun can be plural. Then reject look-alikes from different families.",
-    "<strong>Cater</strong> (verb) means to provide food and drink for an event; <em>cater to</em> or <em>for</em> a group means to provide what they want. <strong>Caterer</strong> is the agent noun, a person or company that supplies food for events; <strong>catering</strong> is the service or industry (<em>catering staff</em>, <em>a catering firm</em>); <em>catered</em> is a verb form. If the sentence needs the person or firm that does the job, choose the agent noun.",
-    "<strong>Attire</strong> is an <strong>uncountable</strong> noun, so <s>attires</s> is wrong. It typically follows an adjective: <em>suitable</em>, <em>formal</em>, <em>business</em> or <em>casual attire</em>. <strong>Attired</strong> is a formal adjective meaning dressed (<em>attired in a traditional silk sabai</em>), so it cannot fill a noun slot.",
-    "<strong>Live up to</strong> + <em>a reputation</em>, <em>expectations</em>, <em>a promise</em>, <em>the hype</em>: to be as good as expected. The negative, <em>didn't live up to</em>, means the thing was <strong>worse than expected</strong>, a disappointment. Going beyond expectations is a different idea, expressed with <em>exceed</em>.",
-    "<strong>Ambivalent</strong> (adjective), <strong>ambivalence</strong> (noun, mixed feelings), <strong>ambivalently</strong> (adverb). After a possessive such as <em>my</em> or <em>their</em>, the noun is needed. Do not confuse ambivalence (mixed <em>feelings</em>) with <em>ambiguity</em> (more than one possible <em>meaning</em>).",
-    "<strong>Courteous</strong> (adjective), <strong>courtesy</strong> (noun, politeness), <strong>courteously</strong> (adverb). After a preposition, use the noun: <em>out of courtesy</em>, <em>thanks for your courtesy</em>. Not every word that begins with <em>court</em> belongs to this family."
+    "Causative <em>have</em> behaves like any ordinary verb such as <em>play</em>: it does not move in front of the subject. So <em>Did she have it fixed?</em> is correct, while a question that starts with any form of <em>have</em> before the subject is not. Only <em>do, does</em> or <em>did</em> can take that front position.",
+    "After <em>do, does</em> or <em>did</em>, the verb returns to its base form, <em>have</em>, because the tense is already carried by <em>did</em>. A past question: <em><b>Did</b> Bow <b>have</b> the poster laminated?</em> A present habit: <em><b>Does</b> Mint <b>have</b> her schoolbooks covered at the bookshop?</em>",
+    "Negatives work in the same way: <em>didn’t have</em> for the past, <em>don’t have</em> or <em>doesn’t have</em> for present habits: <em>we <b>didn’t have</b> the projector fixed, so the film was blurry</em>. Adding <em>n’t</em> directly to <em>have, has</em> or <em>had</em> cannot negate this pattern, and no form of <em>be</em> belongs in it.",
+    "The rest of the sentence usually shows that a negative is needed: if the result shows the job was not done (the thing is still broken or not ready), choose a negative. Then choose the tense: a finished story takes <em>didn’t</em>; a present habit with <em>usually</em> or <em>often</em> takes <em>don’t</em> or <em>doesn’t</em>.",
+    "Short answers follow the same rule: <em>Did Bow have the poster laminated? Yes, she <b>did</b>.</em> Questions, negatives and short answers all work through <em>do</em>."
    ],
    "examples": [
     {
-     "s": "<b>caterer</b> (noun)",
-     "g": "The wedding <b>caterer</b> prepared a buffet of northern Thai dishes for two hundred guests."
+     "s": "<b>Did</b> Bow <b>have</b> the poster laminated?",
+     "g": "Past question with <em>did</em>."
     },
     {
-     "s": "<b>attire</b> (noun)",
-     "g": "Hotel staff must wear formal <b>attire</b> at all times, including name badges."
+     "s": "<b>Does</b> Mint <b>have</b> her schoolbooks covered at the bookshop?",
+     "g": "Present habit with <em>does</em>."
     },
     {
-     "s": "<b>live up to</b> (phrasal verb)",
-     "g": "The ‘sea-view’ room didn't <b>live up to</b> the photos: we could only see a car park."
+     "s": "We <b>didn’t have</b> the projector fixed, so the film was blurry.",
+     "g": "Past negative; the result proves it."
     },
     {
-     "s": "<b>ambivalence</b> (noun)",
-     "g": "The villagers' <b>ambivalence</b> towards tourism shows in their careful rules for homestay guests."
+     "s": "Hana <b>doesn’t have</b> her schoolbooks covered.",
+     "g": "Present negative."
     },
     {
-     "s": "<b>courtesy</b> (noun)",
-     "g": "Fern handled the angry customer with great <b>courtesy</b>."
+     "s": "Yes, she <b>did</b>.",
+     "g": "Short answer with <em>do</em>."
     }
    ]
   },
   "C1": {
-   "key": "Let the slot select the derivative (agent noun, uncountable abstract noun or participle adjective) and keep <em>live up to</em> intact, especially in the negative.",
+   "key": "Causative <em>have</em> is a lexical verb, so it takes <em>do</em> support in questions, negatives and short answers and cannot be inverted or negated directly.",
    "body": [
-    "These items combine derivation with countability and with false friends. Ask three questions: what part of speech does the frame require; if it is a noun, is it an agent or an abstraction, and is it countable; and is the option genuinely from this family?",
-    "<strong>Cater</strong> (verb: supply food for an event; <em>cater to</em> or <em>for</em>: provide for a group's needs) yields <strong>caterer</strong>, the agent noun for a person or firm that supplies food, and <strong>catering</strong>, the activity or industry, often used attributively (<em>catering services</em>). Where the sentence needs the provider rather than the service, only the agent noun fits; <em>catered</em> is merely a verb form.",
-    "<strong>Attire</strong> is an uncountable, formal noun; <s>attires</s> does not exist. It is usually premodified: <em>formal</em>, <em>business</em>, <em>ceremonial</em>, <em>modest attire</em>. <strong>Attired</strong> is a participial adjective (<em>elegantly attired</em>), which cannot head a noun phrase.",
-    "<strong>Live up to</strong> takes objects that encode a standard: <em>a reputation</em>, <em>expectations</em>, <em>the hype</em>, <em>a name</em>. Negated (<em>fail to</em> or <em>didn't live up to</em>), it expresses disappointment: reality fell short of the standard. Its antonym is <em>surpass</em> or <em>exceed expectations</em>.",
-    "<strong>Ambivalent</strong> gives <strong>ambivalence</strong> (noun: coexisting contradictory feelings) and <strong>ambivalently</strong>. A possessive determiner requires the noun. The false friend <em>ambiguity</em> (and <em>ambiguous</em>) concerns meaning that can be read more than one way, not emotion.",
-    "<strong>Courteous</strong> gives <strong>courtesy</strong> (noun: politeness, considerate behaviour) and <strong>courteously</strong>. After a preposition such as <em>with</em>, the noun is required. <em>Courtesy</em> also appears attributively for a free service (<em>a courtesy shuttle</em>)."
+    "Unlike auxiliary <em>have</em> in the perfect, causative <em>have</em> is a lexical verb and needs <em>do</em> support: <em>Did she have it fixed?</em> Inverting any form of <em>have</em> with the subject is ungrammatical in this pattern; only <em>do, does</em> or <em>did</em> can occupy the front position.",
+    "After the <em>do</em> auxiliary the lexical verb is bare: <em><b>Did</b> Bow <b>have</b> the poster laminated?</em>; <em><b>Does</b> Mint <b>have</b> her schoolbooks covered at the bookshop?</em> Marking the past twice, on <em>did</em> and again on <em>have</em>, is a common slip.",
+    "Negation likewise uses <em>do</em>: <em>didn’t have</em> for a past event, <em>don’t have</em> or <em>doesn’t have</em> for present habits: <em>we <b>didn’t have</b> the projector fixed, so the film was blurry</em>. Direct negation, with <em>n’t</em> attached to <em>have, has</em> or <em>had</em>, is impossible, and so is any form of <em>be</em>.",
+    "Polarity is usually signalled by the consequence: a result clause showing the job was not done requires a negative. Tense then follows the frame: a past narrative selects <em>didn’t</em>; habitual adverbs such as <em>usually</em> or <em>often</em> select the present simple.",
+    "The same lexical status shows in short answers and tags: <em>Did Bow have the poster laminated? Yes, she <b>did</b>.</em>; <em>She had it laminated, <b>didn’t</b> she?</em>"
    ],
    "examples": [
     {
-     "s": "<b>caterer</b> (noun)",
-     "g": "The embassy engaged a halal <b>caterer</b> for its reception at the Siam Kempinski."
+     "s": "<b>Did</b> Bow <b>have</b> the poster laminated?",
+     "g": "<em>Do</em> support in a past question."
     },
     {
-     "s": "<b>attire</b> (noun)",
-     "g": "The dress code calls for business <b>attire</b>; jackets are available at reception."
+     "s": "<b>Does</b> Mint <b>have</b> her schoolbooks covered at the bookshop?",
+     "g": "Present habitual question."
     },
     {
-     "s": "<b>live up to</b> (phrasal verb)",
-     "g": "The much-hyped glamping site failed to <b>live up to</b> its glossy brochure."
+     "s": "We <b>didn’t have</b> the projector fixed, so the film was blurry.",
+     "g": "Negative signalled by the result clause."
     },
     {
-     "s": "<b>ambivalence</b> (noun)",
-     "g": "Her <b>ambivalence</b> towards influencer culture shows in every post she writes."
-    },
-    {
-     "s": "<b>courtesy</b> (noun)",
-     "g": "Reviewers praise the concierge for her unfailing <b>courtesy</b>, even at three in the morning"
+     "s": "She had it laminated, <b>didn’t</b> she?",
+     "g": "Question tag: <em>do</em> support again."
     }
    ]
   }
  },
- "u6w3s1": {
+ "u6c3s1": {
   "B1": {
-   "key": "In ads and reviews, find the clue in the sentence, then choose the word whose meaning matches it, not just a word about hotels.",
+   "key": "Word order changes who did the work. <em>Had</em>, then the thing, then V3 means someone else did it. <em>Had</em>, V3, then the thing is the past perfect: she did it herself, earlier.",
    "body": [
-    "In these questions, all four options are words from Unit 6. They all sound like hotel words, so the topic does not help. Do this: first, find the <strong>clue</strong> in the sentence (a list, a price, a feeling, a reaction). Next, say in your own words what the gap means. Then choose the word with that meaning.",
-    "<strong>Hospitality</strong> has two meanings. One is a warm welcome for guests. The other is the <strong>industry</strong> (business area) of hotels, restaurants and tourism. We say <em>work in hospitality</em> and <em>the hospitality industry</em>. A hotel receptionist or a restaurant chef works in hospitality. It is the only word in this unit that names an industry. <em>The gig economy</em> is different: it is a way of working, with many short jobs for different clients, not a long-term job with one employer.",
-    "<strong>Amenities</strong> are useful facilities. Ads often say <em>basic amenities</em> (the simple things everybody needs) or <em>modern amenities</em>. A list of useful things in a room or building is your clue.",
-    "<strong>Complimentary</strong> in an ad means <strong>free</strong>: it is included in the price, with no extra charge. Words like ‘included’, ‘at no cost’ or ‘free of charge’ are clues.",
-    "<strong>Nostalgic</strong> is a warm feeling about the past. Old things, like old photos, old songs or a retro shop, make people feel nostalgic.",
-    "<strong>Sarcastic</strong> is a way of speaking. The speaker says something nice, but the situation is bad, so she means the opposite. Ask: does the situation match the words? If not, the remark is sarcastic. The words sound like praise, but the real meaning is mocking. So it is not a polite or praising remark at all.",
-    "Finally, look at the grammar of the gap. After <em>feel</em> or <em>is</em>, you need an adjective. After <em>the</em>, or after an adjective like <em>modern</em>, you need a noun. This can remove one or two options fast."
+    "Look at these two sentences. They have the same words in a different order. <em>Praew <b>had the invitations illustrated</b></em>: an art student illustrated them (added drawings), and Praew arranged it. <em>Praew <b>had illustrated the invitations</b></em>: Praew illustrated them herself, before another moment in the past. In the first, the thing comes before the V3. In the second, the V3 comes first. That is the past perfect.",
+    "So the question is the same as always: <strong>who did the work?</strong> Find the clues in the sentence. Could she do the job? Did she have time? Did she go to an expert or a shop? Does <em>by</em> name another person as the doer? If someone else did it, use <em>had</em>, the thing, then V3.",
+    "Other clues say she did it with her own hands. It is her hobby or skill, or she is proud of it. Or the sentence says <em>herself</em> or <em>on her own</em> (with no help). Is there also a later past moment, like <em>when the bell rang</em> or <em>before her teacher arrived</em>? Then use the past perfect: <em>had</em>, then V3, then the thing. <em>When the bell rang, Bow <b>had</b> already <b>written</b> the whole report on her own.</em>",
+    "Other active forms also say she did the work. <em>She illustrated them herself</em> (past simple) and <em>she was illustrating them</em> (past continuous) both make her the worker. So they are wrong if someone else did the job. And remember: there is no <em>to</em> after the thing. Write <em>had the invitations illustrated</em>, not <s>had the invitations to illustrate</s>.",
+    "Two more wrong forms. <em>Was</em> and V3 cannot have a thing after it: <s>Bow was written the report</s> is not English. And <em>has</em> and V3, like <em>has written</em>, is the present perfect. It does not fit a story that is finished, in the past."
    ],
    "examples": [
     {
-     "s": "<b>hospitality</b> (noun)",
-     "g": "Praew studied tourism because she wants a career in <b>hospitality</b>."
+     "s": "Praew <b>had the invitations illustrated</b> by an art student.",
+     "g": "The student did it; Praew arranged it."
     },
     {
-     "s": "<b>amenities</b> (noun)",
-     "g": "The resort's modern <b>amenities</b> include a gym, a laundry and a kids' pool."
+     "s": "Praew <b>had illustrated the invitations</b> herself before the meeting.",
+     "g": "Past perfect: she did it, earlier."
     },
     {
-     "s": "<b>complimentary</b> (adjective)",
-     "g": "Parking is <b>complimentary</b> for hotel guests; visitors pay 50 baht an hour."
+     "s": "Nam <b>had a song written</b> for her parents’ anniversary by a local musician.",
+     "g": "<em>By</em> names another doer: someone else wrote it."
     },
     {
-     "s": "<b>nostalgic</b> (adjective)",
-     "g": "Seeing her old school uniform, Ploy's mother became quite <b>nostalgic</b>."
-    },
-    {
-     "s": "<b>sarcastic</b> (adjective)",
-     "g": "After waiting an hour for room service, Mint wrote a <b>sarcastic</b> review: ‘Lightning-fast service!’"
+     "s": "When the bell rang, Bow <b>had</b> already <b>written</b> the whole report on her own.",
+     "g": "No help, and earlier than the bell: past perfect."
     }
    ]
   },
   "B2": {
-   "key": "In ads and reviews every option is a Unit 6 word, so decide what the gap means from the clue, then match it to the exact sense of one word.",
+   "key": "Word order decides who did the work: <em>had</em>, the thing and V3 means someone else did it, while <em>had</em>, V3 and the thing is the past perfect, so the subject did it herself, earlier.",
    "body": [
-    "In context questions the distractors are other words from the same unit, so they all fit the topic. The method is to find the clue (examples, a price, a reaction, a contrast between words and situation), paraphrase the missing idea, and only then look at the options. Grammar helps too: a noun after a determiner, an adjective after <em>feel</em> or <em>be</em>.",
-    "<strong>Hospitality</strong> means both a warm welcome and the <strong>industry</strong> of hotels, restaurants and tourism: <em>work in hospitality</em>, <em>a hospitality degree</em>, <em>the hospitality sector</em>. Careers such as hotel reception or restaurant management belong here. No other unit word names an industry; <em>the gig economy</em> is a way of working (short freelance jobs for many clients), not a sector, and it does not describe a long-term post with one employer.",
-    "<strong>Amenities</strong> are the useful facilities a place provides; ads use <em>basic</em>, <em>modern</em> or <em>on-site amenities</em>, followed by a list.",
-    "<strong>Complimentary</strong> in an ad means <strong>free</strong>, included in the price. Clues include ‘at no extra cost’ and ‘included’.",
-    "<strong>Nostalgic</strong> is the warm feeling that old things trigger: vintage décor, old songs, retro snacks. It is a feeling, so it follows <em>feel</em> or <em>make somebody feel</em>.",
-    "<strong>Sarcastic</strong> describes speech: a remark that praises a situation that is obviously bad, so the speaker means the opposite. The test is a mismatch between the words and the facts. Read literally, the remark sounds like praise, but the speaker is mocking, not praising or being polite."
+    "The same three words can mean opposite things. <em>Praew <b>had the invitations illustrated</b></em> is the causative: an art student did the drawings, Praew organised it. <em>Praew <b>had illustrated the invitations</b></em> is the past perfect: Praew did it herself, before another past event. The only difference is whether the thing comes before or after the V3.",
+    "Settle it with the usual question, <strong>who did the work?</strong>, and look for evidence in the sentence. If she could not do the job, had no time for it, went to an expert, or if a <em>by</em> phrase names somebody else as the doer, choose <em>had</em>, the thing and V3.",
+    "If the context shows she did it with her own hands (a hobby, a skill, pride in the result, or <em>herself</em> or <em>on her own</em>) and there is a later past reference point (<em>when the bell rang</em>, <em>before her teacher arrived</em>), the past perfect is right: <em>when the bell rang, Bow <b>had</b> already <b>written</b> the whole report on her own</em>.",
+    "Any active form, whether past simple (<em>she illustrated them herself</em>) or past continuous (<em>she was illustrating them</em>), makes the subject the worker, so it fails when someone else did the job. In the causative, nothing comes between the thing and the V3: <em>had the invitations illustrated</em>, not <s>had the invitations to illustrate</s>.",
+    "Two further forms never work here. <em>Was</em> and V3 cannot be followed by a thing (<s>Bow was written the report</s>). The present perfect (<em>has written</em>) clashes with a finished past story."
    ],
    "examples": [
     {
-     "s": "<b>hospitality</b> (noun)",
-     "g": "After her internship at a Phuket hotel, Fern decided to build a career in <b>hospitality</b>."
+     "s": "Praew <b>had the invitations illustrated</b> by an art student.",
+     "g": "Causative: the student is the doer."
     },
     {
-     "s": "<b>amenities</b> (noun)",
-     "g": "On-site <b>amenities</b> at the hostel include lockers, a shared kitchen and a washing machine."
+     "s": "Praew <b>had illustrated the invitations</b> herself before the meeting.",
+     "g": "Past perfect: Praew is the doer, earlier."
     },
     {
-     "s": "<b>complimentary</b> (adjective)",
-     "g": "Guests receive a <b>complimentary</b> boat ticket to the island at no extra cost."
+     "s": "Nam <b>had a song written</b> for her parents’ anniversary by a local musician.",
+     "g": "The <em>by</em> phrase names the real doer."
     },
     {
-     "s": "<b>nostalgic</b> (adjective)",
-     "g": "Fern's grandmother grew <b>nostalgic</b> as she walked through the restored 1960s cinema."
-    },
-    {
-     "s": "<b>sarcastic</b> (adjective)",
-     "g": "When the air conditioning failed in April, Ice's <b>sarcastic</b> review praised the room's ‘natural sauna’."
+     "s": "When the bell rang, Bow <b>had</b> already <b>written</b> the whole report on her own.",
+     "g": "Unaided and earlier: past perfect."
     }
    ]
   },
   "C1": {
-   "key": "When every option belongs to the same lexical field, the decision rests on the clue in the sentence and on each word's exact sense, part of speech and typical frame.",
+   "key": "The position of the object relative to the participle decides the agent: object then participle is causative, with someone else as doer; participle then object is the past perfect, with the subject as the earlier doer.",
    "body": [
-    "Context items deliberately offer four words from the same unit, so topical relevance cannot decide. Isolate the clue (an enumeration, a price phrase, an emotional trigger, or a mismatch between what is said and what is happening), paraphrase the gap, then test each option against both meaning and syntax.",
-    "<strong>Hospitality</strong> has a second, institutional sense: the <strong>industry</strong> of hotels, restaurants and tourism, as in <em>work in hospitality</em> or <em>the hospitality sector</em>. It is the only unit word that names a field of employment; <em>the gig economy</em> names a mode of work (short-term freelance assignments for multiple clients), which is incompatible with a stable post with one employer.",
-    "<strong>Amenities</strong> are facilities, typically premodified (<em>basic</em>, <em>modern</em>, <em>on-site</em>) and followed by an enumeration of practical features.",
-    "<strong>Complimentary</strong>, in commercial copy, means <strong>free of charge</strong>; paraphrases such as ‘at no extra cost’ or ‘included’ are the signal.",
-    "<strong>Nostalgic</strong> describes the bittersweet feeling evoked by reminders of the past, so it pairs with emotional frames (<em>feel</em>, <em>make somebody feel</em>) and with triggers like vintage objects.",
-    "<strong>Sarcastic</strong> describes verbal irony: overtly positive words about an obviously negative situation, used to mock. Read literally, such a remark looks like praise; the intended meaning is the reverse, so it is neither genuinely praising nor polite."
+    "The minimal pair <em>Praew <b>had the invitations illustrated</b></em> and <em>Praew <b>had illustrated the invitations</b></em> uses identical words with opposite agency. In the first, <em>had</em> is a lexical causative and someone else is the implied agent. In the second, <em>had</em> is the perfect auxiliary, so Praew herself illustrated them before some other past reference point.",
+    "The context supplies the agent. Inability or lack of time, a visit to a professional, or a <em>by</em> phrase identifying another doer all point to the causative. These clues concern meaning, not form, so read the whole sentence before choosing.",
+    "Conversely, evidence of personal agency (a hobby or skill, pride in one’s own work, an emphatic <em>herself</em> or <em>on her own</em>) combined with a later past anchor (<em>when the bell rang</em>, <em>before her teacher arrived</em>) requires the past perfect: <em>when the bell rang, Bow <b>had</b> already <b>written</b> the whole report on her own</em>.",
+    "Other active forms, past simple or past progressive, likewise assert the subject’s agency and fail wherever someone else did the job. The causative frame admits nothing between the object and the participle: <em>had the invitations illustrated</em>, never <s>had the invitations to illustrate</s>.",
+    "Two remaining distractor types are excluded on form and on time: a passive with a person as subject cannot carry an object (<s>Bow was written the report</s>), and the present perfect (<em>has written</em>) is incompatible with a closed past narrative."
    ],
    "examples": [
     {
-     "s": "<b>hospitality</b> (noun)",
-     "g": "Thailand's <b>hospitality</b> sector employs millions, from street-food vendors to five-star concierges."
+     "s": "Praew <b>had the invitations illustrated</b> by an art student.",
+     "g": "Causative: the agent is named."
     },
     {
-     "s": "<b>amenities</b> (noun)",
-     "g": "Despite its budget price, the capsule hotel offers modern <b>amenities</b>, including USB sockets and blackout blinds."
+     "s": "Praew <b>had illustrated the invitations</b> herself before the meeting.",
+     "g": "Perfect auxiliary: Praew is the earlier agent."
     },
     {
-     "s": "<b>complimentary</b> (adjective)",
-     "g": "A <b>complimentary</b> afternoon tea is included for guests on the club floor."
+     "s": "Nam <b>had a song written</b> for her parents’ anniversary by a local musician.",
+     "g": "Agent identified in the <em>by</em> phrase."
     },
     {
-     "s": "<b>nostalgic</b> (adjective)",
-     "g": "Hearing the jingle of the old ice-cream cart, many thirty-somethings turn instantly <b>nostalgic</b>."
-    },
-    {
-     "s": "<b>sarcastic</b> (adjective)",
-     "g": "Her <b>sarcastic</b> five-star review thanked the hotel for ‘the authentic experience of cold showers’."
+     "s": "When the bell rang, Bow <b>had</b> already <b>written</b> the whole report on her own.",
+     "g": "Personal agency and a past anchor: past perfect."
     }
    ]
   }
  },
- "u6w3s2": {
+ "u6c3s2": {
   "B1": {
-   "key": "In travel texts, use the clue to decide the idea, then choose: doubt, culture from the past, polite rules, short app jobs, or made for one customer.",
+   "key": "When a thing is the subject and something was done to it, use <em>be</em> and V3. <em>Had</em> and V3 alone is active, so it is wrong when the thing received the action.",
    "body": [
-    "All four options in these questions are Unit 6 words. So find the clue first, and say the missing idea in simple words. Then match the idea to one word.",
-    "<strong>Skeptical</strong> (British English: <em>sceptical</em>) means doubting. Reviewers and customers are often skeptical <em>about</em> a <strong>claim</strong> (something a company says about itself). Look for evidence that goes <strong>against</strong> the claim. For example, a hotel says it has ‘super-fast Wi-Fi’, but guests cannot even open their email. Then people doubt the claim; they do not praise it.",
-    "<strong>The gig economy</strong> is work made of many short jobs for <strong>different</strong> clients, often found through apps, instead of a long-term job with one company. It is a way of working, not an industry.",
-    "<strong>Heritage</strong> is culture and buildings from the past. We <strong>preserve</strong> (keep safe) and <strong>restore</strong> (repair) heritage, because it is precious and cannot be replaced. Old palaces, markets, crafts and wooden houses can all be part of a town's heritage.",
-    "<strong>Etiquette</strong> is the <strong>rules of polite behaviour</strong>: how to greet people, where to stand, what to do with your hands. Guidebooks often explain a country's etiquette before you visit. Be careful with <em>attire</em>. Attire is clothes. If the examples are about how people <strong>act</strong>, the word is etiquette, not attire.",
-    "<strong>Bespoke</strong> means made specially for one customer. So every bespoke item is <strong>one of a kind</strong> (unique).",
-    "Notices and reviews often use the passive with these words: <em>The old market <strong>is being restored</strong> as part of the town's heritage</em>. <em>Each cake <strong>is made</strong> to order</em>."
+    "Reviews often start a sentence with a thing: the food, the seats, the floors. A thing can be a doer: <em>the sun <b>faded</b> the old posters</em> is active. But in most reviews the thing <strong>received</strong> the action. So it takes <em>be</em> and V3: <em>The fruit <b>was cut</b> fresh every morning.</em> <em>The floors <b>were mopped</b> twice a day.</em> One thing takes <em>was</em> or <em>is</em>. Two or more things take <em>were</em> or <em>are</em>.",
+    "<em>Had</em> and V3 alone is active. It says the subject did something. So <s>The seats had cleaned</s> is wrong: it says the seats did the cleaning! For an earlier past, use <em>had been</em> and V3: <em>The seats <b>had been cleaned</b> by the time the doors opened.</em> The past simple is also fine: <em>were cleaned</em>.",
+    "Other wrong forms also make the thing the doer. A V3 alone, like <s>the fruit cut fresh every morning</s>, says the fruit cut something. <em>Were</em> and -ing, like <em>were mopping</em>, says the floors were mopping. And <em>had them</em> and V3 needs a person who arranged it. A thing can never arrange a job.",
+    "Now the other side. When a person did the job herself, use the active. The clues are about meaning. Is it her job or her skill? Does she do it with her own hands? Does the sentence say <em>herself</em> or <em>myself</em>? Then she did it. <em>Last term, Mai <b>made</b> the class calendar herself.</em>",
+    "Then check the form. With verbs like <em>make, cut</em> or <em>paint</em>, <em>be</em> and V3 cannot have a thing after it. <s>Mai was made the calendar</s> is wrong. <em>Have</em>, the thing and V3 means someone else did the work. That cannot be true when she did it herself. Take the tense from the time words. A habit now takes the present simple. A past perfect needs a later past moment."
    ],
    "examples": [
     {
-     "s": "<b>skeptical</b> (adjective)",
-     "g": "Ploy was <b>skeptical</b> about the resort's ‘private beach’, because the photos showed crowds."
+     "s": "The fruit <b>was cut</b> fresh every morning.",
+     "g": "A thing received the action: <em>was</em> and V3."
     },
     {
-     "s": "<b>gig economy</b> (noun phrase)",
-     "g": "In the <b>gig economy</b>, a rider may work for three delivery apps in one evening."
+     "s": "The floors <b>were mopped</b> twice a day.",
+     "g": "Plural thing: <em>were</em>."
     },
     {
-     "s": "<b>heritage</b> (noun)",
-     "g": "Old wooden houses in Chanthaburi are being restored as part of the town's <b>heritage</b>."
+     "s": "The seats <b>had been cleaned</b> by the time the doors opened.",
+     "g": "Earlier past for a thing: <em>had been</em> and V3."
     },
     {
-     "s": "<b>etiquette</b> (noun)",
-     "g": "In Thai dining <b>etiquette</b>, you use your fork to push food onto your spoon."
+     "s": "The sun <b>faded</b> the old posters.",
+     "g": "A thing can be a doer: active."
     },
     {
-     "s": "<b>bespoke</b> (adjective)",
-     "g": "The shop sells <b>bespoke</b> sandals: each pair is made for one customer's feet."
+     "s": "Last term, Mai <b>made</b> the class calendar herself.",
+     "g": "She did it: past simple active."
     }
    ]
   },
   "B2": {
-   "key": "In travel and work texts, paraphrase the gap from the clue (doubt, inherited culture, behaviour rules, app-based work, made to order), then match it to one exact sense.",
+   "key": "A thing that received the action takes <em>be</em> and V3; <em>had</em> and V3 alone is active, so it wrongly makes the thing the doer.",
    "body": [
-    "The four options always come from the unit, so check the clue rather than the topic. Decide whether the gap is about an attitude, a kind of work, the past, behaviour or how something is made.",
-    "<strong>Skeptical</strong> (British <em>sceptical</em>) <em>about</em> a <strong>claim</strong>: the typical context is a review or report in which the evidence contradicts what a company says, for example a ‘family-friendly’ resort with no lifeguard and no children's menu. That contradiction makes doubt the logical reaction, not praise.",
-    "<strong>The gig economy</strong> describes work divided into short tasks for <strong>many different clients or platforms</strong> rather than a long-term contract with a single company. It is a way of working, not an industry.",
-    "<strong>Heritage</strong> is the culture, buildings and customs <strong>passed down</strong> from the past; it is something we <em>preserve</em> or <em>restore</em> because it cannot be replaced. Historic buildings, crafts and festivals all belong to a place's heritage.",
-    "<strong>Etiquette</strong> is about <strong>behaviour</strong>: greetings, gestures, where to stand, when to stay quiet. Guidebooks often explain local etiquette to visitors. The near-miss is <em>attire</em>, which is about clothes only; if the examples describe actions rather than clothing, choose etiquette.",
-    "<strong>Bespoke</strong> means made to order for one customer, so each item is <strong>unique</strong>. In notices and ads these words often appear with passives: <em>is preserved as heritage</em>, <em>is made to order</em>, <em>is considered a breach of etiquette</em>."
+    "Reviews often make an object the subject (the food, the seats, the floors). Things can be doers (<em>the sun <b>faded</b> the old posters</em>), so ask what the thing did in this sentence. When it received the action, use the Unit 5 passive, with <em>be</em> agreeing in number: <em>the fruit <b>was cut</b> fresh every morning</em>; <em>the floors <b>were mopped</b> twice a day</em>.",
+    "<em>Had</em> and V3 alone is an active past perfect: it says the subject did the action. So <s>The seats had cleaned</s> claims the seats did the cleaning. When the action came before another past moment, use the past perfect passive, <em>had been</em> and V3: <em>the seats <b>had been cleaned</b> by the time the doors opened</em>; the past simple passive (<em>were cleaned</em>) is also acceptable.",
+    "The other near-misses fail for the same reason. A bare V3 (<s>the fruit cut fresh every morning</s>) and <em>were</em> with an -ing form (<em>were mopping</em>) are both active, and a causative (<em>had them</em> and V3) requires a person who arranged the work.",
+    "The reverse case matters just as much: when a person did the job herself, the active is required. Look for evidence of who did it (her job, her skill, her own hands, or a reflexive such as <em>herself</em> or <em>myself</em>): <em>last term, Mai <b>made</b> the class calendar herself</em>.",
+    "With verbs like <em>make, cut</em> or <em>paint</em>, a passive cannot be followed by an object (<s>Mai was made the calendar</s>), and the causative would say that someone else did the work. Tense comes from the time words: a present habit takes the present simple, and a past perfect needs a later past moment."
    ],
    "examples": [
     {
-     "s": "<b>skeptical</b> (adjective)",
-     "g": "Mint stayed <b>skeptical</b> of the ‘quiet location’ in the advert: the map showed a nightclub next door."
+     "s": "The fruit <b>was cut</b> fresh every morning.",
+     "g": "Singular thing: <em>was</em> and V3."
     },
     {
-     "s": "<b>gig economy</b> (noun phrase)",
-     "g": "The <b>gig economy</b> gives students flexible ways to earn money around their classes."
+     "s": "The floors <b>were mopped</b> twice a day.",
+     "g": "Plural thing: <em>were</em> and V3."
     },
     {
-     "s": "<b>heritage</b> (noun)",
-     "g": "Lampang's horse carriages are preserved as part of the city's <b>heritage</b>."
+     "s": "The seats <b>had been cleaned</b> by the time the doors opened.",
+     "g": "Past perfect passive, not the active past perfect."
     },
     {
-     "s": "<b>etiquette</b> (noun)",
-     "g": "The hotel welcome pack includes a short guide to local <b>etiquette</b>, such as how to wai."
+     "s": "The sun <b>faded</b> the old posters.",
+     "g": "An inanimate doer: active."
     },
     {
-     "s": "<b>bespoke</b> (adjective)",
-     "g": "Every invitation from the stationery studio is <b>bespoke</b>, designed around the couple's story."
+     "s": "Last term, Mai <b>made</b> the class calendar herself.",
+     "g": "Finished past, the subject as doer: active."
     }
    ]
   },
   "C1": {
-   "key": "Same-field distractors are defeated by the logic of the clue: contradiction signals doubt, multiple platforms signal gig work, preservation signals heritage, conduct signals etiquette, uniqueness signals bespoke.",
+   "key": "An inanimate subject that undergoes the action takes <em>be</em> and V3; <em>had</em> and V3 alone is an active past perfect and makes the subject the agent.",
    "body": [
-    "Every option is topically plausible, so the decision depends on the logical relationship the sentence sets up. Identify it first: a contradiction, a contrast between one employer and many, a duty to preserve, a list of behaviours, a claim of uniqueness.",
-    "<strong>Skeptical</strong> (British <em>sceptical</em>) <em>about</em> or <em>of</em> a <strong>claim</strong>: when the evidence a sentence supplies undermines a stated claim (a ‘luxury’ label alongside peeling paint and broken lifts), doubt is the only coherent reaction; praise would contradict the evidence.",
-    "<strong>The gig economy</strong> is defined by fragmentation: short assignments for <strong>multiple clients or platforms</strong> instead of a single employer. It names a mode of employment that cuts across industries, not an industry in itself.",
-    "<strong>Heritage</strong> is inheritance from the past and therefore the natural object of verbs of conservation such as <em>preserve</em>, <em>restore</em> and <em>safeguard</em>. Monuments, crafts and rituals belong to it; practical facilities do not.",
-    "<strong>Etiquette</strong> governs <strong>conduct</strong>: greetings, gestures, posture, how one addresses a monk. Its closest distractor is <em>attire</em>, since dress codes and etiquette often appear together; but attire covers only clothing.",
-    "<strong>Bespoke</strong> implies individual commissioning, so uniqueness is its logical consequence. Note the passive frames these words favour in notices and reviews: <em>is preserved as part of our heritage</em>, <em>is considered a breach of etiquette</em>, <em>are made to order</em>."
+    "Review writing frequently promotes the object to subject position (the food, the seats, the floors). Inanimacy is not the test, since things can be agents (<em>the sun <b>faded</b> the old posters</em>); the test is the role in the clause. Where the subject undergoes the action, the Unit 5 passive is required, with <em>be</em> agreeing with the head noun: <em>the fruit <b>was cut</b> fresh every morning</em>; <em>the floors <b>were mopped</b> twice a day</em>.",
+    "<em>Had</em> and V3 alone is an active past perfect, so with a patient subject (<s>The seats had cleaned</s>) it wrongly assigns agency to the seats. Anteriority in the passive requires <em>had been</em> and V3: <em>the seats <b>had been cleaned</b> by the time the doors opened</em>; the past simple passive is also acceptable.",
+    "The remaining distractors share the same flaw: a bare participle with no finite verb (<s>the fruit cut fresh every morning</s>) and a past progressive (<em>were mopping</em>) are active, while a causative (<em>had them</em> and V3) presupposes a human organiser.",
+    "The converse also needs checking: where the subject is a person and the context establishes her own agency (her profession, her skill, a reflexive <em>herself</em> or <em>myself</em>), the active is obligatory: <em>last term, Mai <b>made</b> the class calendar herself</em>.",
+    "For single-object verbs such as <em>make, cut</em> or <em>paint</em>, a passive with a person as subject cannot take an object (<s>Mai was made the calendar</s>); a causative contradicts the reflexive; and the adverbials fix the tense, so a present habit excludes a past perfect, which in any case needs a later past anchor."
    ],
    "examples": [
     {
-     "s": "<b>skeptical</b> (adjective)",
-     "g": "Guests grew <b>skeptical</b> of the resort's ‘organic farm-to-table’ menu after spotting supermarket bags in the kitchen."
+     "s": "The fruit <b>was cut</b> fresh every morning.",
+     "g": "Inanimate patient: passive."
     },
     {
-     "s": "<b>gig economy</b> (noun phrase)",
-     "g": "Critics warn that the <b>gig economy</b> shifts risk from companies to individual workers."
+     "s": "The floors <b>were mopped</b> twice a day.",
+     "g": "Plural agreement on <em>be</em>."
     },
     {
-     "s": "<b>heritage</b> (noun)",
-     "g": "Conservationists argue that Bangkok's shophouses must be safeguarded as living <b>heritage</b>."
+     "s": "The seats <b>had been cleaned</b> by the time the doors opened.",
+     "g": "Past perfect passive for anteriority."
     },
     {
-     "s": "<b>etiquette</b> (noun)",
-     "g": "At Doi Suthep, <b>etiquette</b> requires visitors to remove their shoes and keep their voices low."
+     "s": "The sun <b>faded</b> the old posters.",
+     "g": "Inanimate agent: active."
     },
     {
-     "s": "<b>bespoke</b> (adjective)",
-     "g": "The atelier's <b>bespoke</b> silk scarves are hand-painted, so each design exists only once."
+     "s": "Last term, Mai <b>made</b> the class calendar herself.",
+     "g": "Personal agency: past simple active."
     }
    ]
   }
  },
- "u6w3s3": {
+ "u6c3s3": {
   "B1": {
-   "key": "In notices and reviews, check the clue and the object: <em>cater to</em> a group, <em>live up to</em> expectations, and choose the right feeling, behaviour or clothing word.",
+   "key": "Adverts use <em>have</em> or <em>get</em>, the thing and V3 to offer a service. Reviews use the same pattern for bad experiences. Read the whole text first.",
    "body": [
-    "In these questions, some options are <strong>phrasal verbs</strong> (verbs with small words like <em>to</em>, <em>up</em>, <em>with</em>). To choose, look at the <strong>object</strong>: the words after the gap. Is it a group of people? Or is it a reputation or an expectation?",
-    "<strong>Cater to</strong> means to give a group what it needs or wants. Its object is a <strong>group of people</strong>: <em>cater to students</em>, <em>cater to older guests</em>. The clue is often a list of special things for that group, like a menu or special rooms.",
-    "<strong>Live up to</strong> means to be as good as people expected. Its object is a <strong>standard</strong>: a reputation, people's expectations, the hype, or the promises in an advert. <em>Didn't live up to</em> means it was worse than people hoped. Other phrasal verbs with <em>up</em> look similar but mean something quite different, so check the meaning and the object, not just the shape.",
-    "<strong>Ambivalent</strong> means having two <strong>opposite</strong> feelings at once. For example, people like one part of something and dislike another part, at the same time. Do not confuse it with <em>skeptical</em>. Skeptical means doubting that a claim is true. That is one attitude, not two feelings.",
-    "<strong>Courteous</strong> means polite and respectful. It describes how somebody <strong>behaves</strong> towards other people, and we notice it most when a customer is rude or difficult.",
-    "<strong>Attire</strong> means clothes. Invitations and notices give a <strong>dress code</strong> (rules about clothes): <em>formal attire</em>, <em>business attire</em>, <em>casual attire</em>. They often say <em>is required</em>. Attire is about what people wear. <em>Etiquette</em> is about how they behave, so do not mix them up."
+    "An <strong>advert</strong> (an ad) tells customers what a business can do for them. It often uses <em>can have</em> or <em>can get</em>, then the thing, then V3. <em>Students can <b>have their essays marked</b> by a tutor.</em> A habit uses the present simple: <em>Every month, Ms Lee <b>gets</b> her scissors sharpened</em> (made sharp again).",
+    "After <em>have</em> or <em>get</em> and the thing, use the V3 alone. It is not the base form. It is not -ing. There is no <em>to</em>, and there is no <em>be</em>: <s>gets her scissors be sharpened</s> is wrong. ",
+    "After <em>can</em>, keep the order: <em>can have</em>, the thing, V3. If the V3 comes before the thing, it is not a service any more. It is a perfect form, and it says the subject did the job. And <em>be</em> and V3 cannot have a thing after it, so <s>can be marked their essays</s> is not English.",
+    "A <strong>review</strong> may use the same pattern for a bad experience. <em>On the first day, we <b>had our sandcastle flattened</b> by a big wave.</em> Some writers are <strong>sarcastic</strong> (they say the opposite of what they mean). <em>The repair shop was so helpful: I <b>had my headphones returned</b> with a brand-new crack.</em> The praise is not real. The grammar still shows that someone else did a bad thing to the writer’s things.",
+    "To rewrite a bad-luck sentence, keep the person who suffered as the subject. <em>A goat ate Bow’s map at the farm</em> becomes <em>Bow <b>had her map eaten</b> by a goat at the farm</em>. Then check your new sentence. It must keep the same people, the same doer and the same time."
    ],
    "examples": [
     {
-     "s": "<b>cater to</b> (phrasal verb)",
-     "g": "The new co-working café <b>caters to</b> students, with long tables and cheap iced coffee."
+     "s": "Students can <b>have their essays marked</b> by a tutor.",
+     "g": "A service in an advert."
     },
     {
-     "s": "<b>live up to</b> (phrasal verb)",
-     "g": "The ‘secret beach’ did not <b>live up to</b> the hype: it was full of rubbish."
+     "s": "Every month, Ms Lee <b>gets</b> her scissors sharpened.",
+     "g": "A habit: present simple. <em>Get</em> is informal."
     },
     {
-     "s": "<b>ambivalent</b> (adjective)",
-     "g": "Nan felt <b>ambivalent</b> on the last day of the school trip, happy to go home and sad to say goodbye."
+     "s": "The repair shop was so helpful: I <b>had my headphones returned</b> with a brand-new crack.",
+     "g": "Sarcastic praise; really a bad experience."
     },
     {
-     "s": "<b>courteous</b> (adjective)",
-     "g": "The guide answered every complaint about the heat in a <b>courteous</b> way."
-    },
-    {
-     "s": "<b>attire</b> (noun)",
-     "g": "The rooftop bar has a dress code: casual <b>attire</b> is fine, but no swimwear."
+     "s": "Bow <b>had her map eaten</b> by a goat at the farm.",
+     "g": "Bad luck; the person stays the subject."
     }
    ]
   },
   "B2": {
-   "key": "In notices and reviews, match each phrasal verb to its typical object and each adjective to its clue: a group, a standard, two opposite feelings, polite patience, a dress code.",
+   "key": "Adverts use <em>have</em> or <em>get</em>, the thing and V3 to offer services; reviews use the same frame for bad experiences, so read the whole text before choosing.",
    "body": [
-    "When the options are phrasal verbs, the deciding factor is usually the <strong>object</strong> and the subject. When they are adjectives or nouns from the unit, it is the clue: a contrast, a description of behaviour, or a rule about clothes.",
-    "<strong>Cater to</strong> takes a <strong>group of people</strong> as its object: <em>cater to families</em>, <em>to business travellers</em>, <em>to vegetarians</em>. The clue is a list of features chosen for that group. In notices it often follows <em>aim to</em>: <em>We aim to cater to every guest</em>.",
-    "<strong>Live up to</strong> takes a <strong>standard</strong> as its object: <em>a reputation</em>, <em>expectations</em>, <em>the hype</em>, <em>an advert's promises</em>. <em>Didn't live up to</em> means the reality was worse. Phrasal verbs that look similar have different meanings and different objects, so check both, not the shape.",
-    "<strong>Ambivalent</strong> means having <strong>mixed</strong> or <strong>opposite feelings</strong> at the same time: one positive and one negative reaction to the same thing. Do not confuse it with <em>skeptical</em>, which means doubting whether a claim is true: one attitude, not two feelings.",
-    "<strong>Courteous</strong> describes polite, respectful behaviour, most noticeable when a customer is difficult. It describes behaviour, not an inner feeling.",
-    "<strong>Attire</strong> belongs to <strong>dress codes</strong> on invitations and signs: <em>formal</em>, <em>business</em> or <em>casual attire</em>, often with <em>is required</em> or <em>is expected</em>. Keep it apart from <em>etiquette</em>, which concerns behaviour, not clothing."
+    "<strong>Adverts</strong> describe what a business can do for its customers, so they favour <em>can have</em> or <em>can get</em> with the thing and V3: <em>students can <b>have their essays marked</b> by a tutor</em>. A regular habit uses the present simple: <em>every month, Ms Lee <b>gets</b> her scissors sharpened</em>.",
+    "Whatever comes before, the slot after the thing takes a bare V3: no base form, no -ing, no <em>to</em> and no <em>be</em> (<s>gets her scissors be sharpened</s>).",
+    "After a modal, keep <em>have</em>, the thing and V3 in that order; putting the V3 straight after <em>have</em> creates a perfect form in which the subject did the job, not a service. A passive cannot be followed by the thing either: <s>can be marked their essays</s>.",
+    "<strong>Reviews</strong> use the same frame to report bad experiences: <em>on the first day, we <b>had our sandcastle flattened</b> by a big wave</em>. Watch out for <strong>sarcasm</strong>, where praise means the opposite: <em>The repair shop was so helpful: I <b>had my headphones returned</b> with a brand-new crack.</em> The grammar still says that someone else did something unwanted to the writer’s things.",
+    "To paraphrase a bad-luck sentence, keep the affected person as the subject: <em>A goat ate Bow’s map at the farm</em> becomes <em>Bow <b>had her map eaten</b> by a goat at the farm</em>. Then compare the two sentences: an equivalent keeps the same people, the same doer and the same time."
    ],
    "examples": [
     {
-     "s": "<b>cater to</b> (phrasal verb)",
-     "g": "The hostel now <b>caters to</b> digital nomads, with desks and fast internet in every room."
+     "s": "Students can <b>have their essays marked</b> by a tutor.",
+     "g": "Service offer in an advert."
     },
     {
-     "s": "<b>live up to</b> (phrasal verb)",
-     "g": "The sunset cruise failed to <b>live up to</b> its glowing online reviews."
+     "s": "Every month, Ms Lee <b>gets</b> her scissors sharpened.",
+     "g": "Present simple habit, informal <em>get</em>."
     },
     {
-     "s": "<b>ambivalent</b> (adjective)",
-     "g": "Ice's <b>ambivalent</b> reply showed that she both wanted the internship and dreaded the long commute."
+     "s": "The repair shop was so helpful: I <b>had my headphones returned</b> with a brand-new crack.",
+     "g": "Sarcasm: the frame reports a bad experience."
     },
     {
-     "s": "<b>courteous</b> (adjective)",
-     "g": "Reviewers praised the <b>courteous</b> staff at the check-in desk."
-    },
-    {
-     "s": "<b>attire</b> (noun)",
-     "g": "Business <b>attire</b> is expected at the conference dinner."
+     "s": "Bow <b>had her map eaten</b> by a goat at the farm.",
+     "g": "Paraphrase keeps the affected person, the doer and the time."
     }
    ]
   },
   "C1": {
-   "key": "Phrasal verbs are resolved by their argument structure, and attitude, conduct and dress words by the clue; in notices, expect them inside passive frames.",
+   "key": "Advertising exploits the service sense of <em>have</em> or <em>get</em>, an object and V3, and reviews exploit its experiential sense, so the reading depends on the genre and the full text.",
    "body": [
-    "With phrasal-verb options, check argument structure: what kind of subject and object each verb accepts. With the adjectives and nouns, identify whether the sentence describes an attitude, a pattern of conduct or a dress requirement.",
-    "<strong>Cater to</strong> requires a <strong>human target group</strong> as its object (<em>cater to young professionals</em>), and in venue descriptions it often follows purpose frames such as <em>aims to</em> or <em>sets out to</em>. The clue is provision tailored to that group.",
-    "<strong>Live up to</strong> requires a <strong>standard</strong> as its object: a reputation, expectations, the hype, a brand's promises. Its negation expresses disappointment. Look-alike phrasal verbs with <em>up</em> differ in both meaning and argument structure, so test the object, not the form.",
-    "<strong>Ambivalent</strong> denotes <strong>coexisting contradictory feelings</strong>, so a sentence that sets a positive reaction against a negative one is its natural setting. Keep it apart from <em>skeptical</em>, which denotes doubt about the truth of a claim, a single epistemic stance rather than divided emotion.",
-    "<strong>Courteous</strong> describes deliberate politeness, a quality of conduct rather than an inner state, most tested by a rude interlocutor.",
-    "<strong>Attire</strong> is the register-appropriate noun for <strong>dress codes</strong>: <em>formal</em>, <em>business</em>, <em>casual</em>, <em>ceremonial attire</em>, usually inside a passive notice frame (<em>is required</em>, <em>is expected</em>, <em>is not permitted</em>). Where a requirement concerns clothing rather than conduct, the word is attire, not <em>etiquette</em>."
+    "Promotional copy frames services as things the customer can commission: <em>students can <b>have their essays marked</b> by a tutor</em>. Habitual use takes the present simple: <em>every month, Ms Lee <b>gets</b> her scissors sharpened</em>. The register is often informal, so <em>get</em> is common.",
+    "After the object, only a bare past participle is possible: no base form, no -ing form, no <em>to</em> infinitive and no <em>be</em> (<s>gets her scissors be sharpened</s>).",
+    "Under a modal the frame keeps the object before the participle; placing the participle first produces a modal perfect, which makes the subject the agent. A passive with a person as subject cannot carry the object either (<s>can be marked their essays</s>).",
+    "Reviews exploit the experiential sense: <em>on the first day, we <b>had our sandcastle flattened</b> by a big wave</em>. Sarcasm inverts the evaluation without changing the grammar: in <em>The repair shop was so helpful: I <b>had my headphones returned</b> with a brand-new crack</em>, the praise is ironic, and the causative still encodes an unwanted act by an outside agent.",
+    "In paraphrase, keep the affected person in subject position: <em>A goat ate Bow’s map at the farm</em> becomes <em>Bow <b>had her map eaten</b> by a goat at the farm</em>. Equivalence then depends on preserving every participant role and the time reference of the original."
    ],
    "examples": [
     {
-     "s": "<b>cater to</b> (phrasal verb)",
-     "g": "The Sukhumvit food hall now <b>caters to</b> office workers on a thirty-minute lunch break."
+     "s": "Students can <b>have their essays marked</b> by a tutor.",
+     "g": "Service sense in promotional copy."
     },
     {
-     "s": "<b>live up to</b> (phrasal verb)",
-     "g": "The boutique hotel's spa did not <b>live up to</b> the promise of ‘total tranquillity’; drilling began at eight."
+     "s": "Every month, Ms Lee <b>gets</b> her scissors sharpened.",
+     "g": "Habitual present, informal register."
     },
     {
-     "s": "<b>ambivalent</b> (adjective)",
-     "g": "Many teachers hold an <b>ambivalent</b> view of AI chatbots, grateful for the time saved yet wary of what students lose."
+     "s": "The repair shop was so helpful: I <b>had my headphones returned</b> with a brand-new crack.",
+     "g": "Ironic praise, experiential sense."
     },
     {
-     "s": "<b>courteous</b> (adjective)",
-     "g": "The airline's <b>courteous</b> handling of refund requests won it many loyal customers."
+     "s": "Bow <b>had her map eaten</b> by a goat at the farm.",
+     "g": "Equivalent paraphrase: same roles, same time."
+    }
+   ]
+  }
+ },
+ "u6v1s1": {
+  "B1": {
+   "key": "Three ad words: amenities are the useful things a place offers, complimentary usually means free, and eligible means the rules give you the right to something.",
+   "body": [
+    "Each question puts a word in a sentence and asks for the closest meaning. First, read the whole sentence. Then try each option in place of the word. The right option keeps the meaning the same. Some wrong options fit the story, but they do not mean the same thing.",
+    "<strong>Amenities</strong> (plural noun) are the useful things a place offers. They make your stay easy and comfortable. A close word is <strong>facilities</strong>. A games room, a shared lounge and a reading corner are all amenities. Ask yourself: is it something useful that guests can use?",
+    "<strong>Complimentary</strong> (adjective) has two meanings. With things a business gives you, it means <strong>free</strong>. You get it at no extra cost. A complimentary snack comes with your ticket. The opposite is something you pay <strong>extra</strong> for. The second meaning is <strong>praising</strong> (saying kind, admiring things). It goes with words and people only, like a complimentary remark.",
+    "So look at the noun after complimentary. Is it a thing you receive, like a drink or a map? Then it means free. Is it a remark about someone? Then it means praising. In ads it almost always means free.",
+    "<strong>Eligible</strong> (adjective) means <strong>permitted</strong> (allowed) by the rules, because you meet a condition. The condition can be your age, your grades, your ticket or your membership. Then you have the right to take part or receive something. Eligible is about the rules. Look for the condition in the sentence."
+   ],
+   "examples": [
+    {
+     "s": "The new condo has great <b>amenities</b>: a games room, a prayer room and a big car park.",
+     "g": "Plural noun: useful things a place offers. Close word: facilities."
     },
     {
-     "s": "<b>attire</b> (noun)",
-     "g": "Ceremonial <b>attire</b> is required for all speakers at the graduation."
+     "s": "Every cinema ticket on Tuesdays comes with a <b>complimentary</b> bag of popcorn.",
+     "g": "Adjective: free, at no extra cost."
+    },
+    {
+     "s": "The coach was very <b>complimentary</b> about Pim’s serve after the match.",
+     "g": "The other meaning: praising. It goes with words and people."
+    },
+    {
+     "s": "Readers who finish twenty books this term are <b>eligible</b> for a prize.",
+     "g": "They meet the reading rule, so they have the right to get the prize."
+    },
+    {
+     "s": "Students who finish the first-aid course are <b>eligible</b> to help at sports day.",
+     "g": "Eligible to plus a verb: permitted by the rules to do it."
+    }
+   ]
+  },
+  "B2": {
+   "key": "Amenities are the facilities a place provides, complimentary usually means free (and sometimes praising), and eligible means permitted by the rules because you meet a condition.",
+   "body": [
+    "In closest-meaning questions, test each option by putting it in place of the word. The right one keeps the sentence’s meaning exactly. Wrong options often belong to the same scene, but they say something different.",
+    "<strong>Amenities</strong> (plural noun; singular <em>amenity</em>) are the features and services that make a place comfortable or convenient, so <strong>facilities</strong> is the closest meaning. Think of a shared lounge, a games room or a reading corner. The word names useful things a place provides for guests to use. Common collocations: basic amenities, modern amenities, local amenities.",
+    "<strong>Complimentary</strong> (adjective) has two senses. With things a business gives you, such as drinks, snacks or parking, it means <strong>free</strong>: included at no extra cost. Its opposite is something you pay <em>extra</em> for, or something that is charged. With words and people it means <strong>praising</strong>: a complimentary remark, or be complimentary about someone’s work. The noun it describes tells you which sense fits.",
+    "<strong>Eligible</strong> (adjective) means <strong>permitted</strong> to do or receive something because you meet the conditions: a minimum age, a grade, a type of ticket or a membership. In other words, you have the right to take part or receive it. Patterns: eligible for plus a noun, eligible to plus a verb.",
+    "Eligible describes your position under the rules. Look for the condition in the sentence; it explains why she is eligible."
+   ],
+   "examples": [
+    {
+     "s": "The apartment block’s <b>amenities</b> include a co-working room, a parcel room and a playground.",
+     "g": "Facilities and services for the people who live there."
+    },
+    {
+     "s": "Passengers in business class get <b>complimentary</b> snacks and drinks throughout the flight.",
+     "g": "Free: the ticket price already covers them."
+    },
+    {
+     "s": "The judges were highly <b>complimentary</b> about the girls’ speech.",
+     "g": "Praising: the sense used about words, work and people."
+    },
+    {
+     "s": "People who bring their own cup are <b>eligible</b> for a 10-baht discount at the juice stall.",
+     "g": "Eligible for plus a noun: they meet the condition."
+    },
+    {
+     "s": "Only M5 students are <b>eligible</b> to enter the debate competition.",
+     "g": "Eligible to plus a verb: the rule decides who may enter."
+    }
+   ]
+  },
+  "C1": {
+   "key": "Amenities are a place’s facilities, complimentary means free when it describes something a business provides and praising when it describes words, and eligible means entitled under the rules because you satisfy a condition.",
+   "body": [
+    "Closest-meaning items test substitution: the correct option can replace the word without altering what the sentence claims. Distractors tend to come from the same setting, or to name an attitude rather than a meaning, so judge each one against the sentence, not against the topic.",
+    "<strong>Amenities</strong> (plural noun, singular <em>amenity</em>) are the features and services that make a place comfortable or convenient to stay in, live in or visit, so <strong>facilities</strong> is the standard paraphrase. The word is concrete and functional: it covers what guests can use, from a prayer room to a reading corner. Collocations: basic, modern or local amenities; the amenities include.",
+    "<strong>Complimentary</strong> (adjective) has two senses. Attached to something a business supplies, it means <strong>free</strong>, given as a courtesy and included in what you have already paid; its opposite is anything charged <em>extra</em>. Attached to speech or to a person, it means <strong>praising</strong> or admiring: a complimentary review, be complimentary about a design. The noun it modifies settles the sense, and in ads it is almost always the first.",
+    "<strong>Eligible</strong> (adjective, formal) means entitled or <strong>permitted</strong> to do or receive something because you satisfy stated conditions, typically age, results, residence or membership: eligible for a grant, eligible to compete. To be eligible is to hold a right that the rules grant.",
+    "Eligible reports a status conferred by rules. The condition is usually stated nearby, often in a <em>because</em> or <em>so</em> clause. The opposite is <em>ineligible</em>, and the noun is <em>eligibility</em>."
+   ],
+   "examples": [
+    {
+     "s": "Residents complain that the new estate lacks basic <b>amenities</b> such as street lights and a bus service.",
+     "g": "Local amenities can be services a neighbourhood provides."
+    },
+    {
+     "s": "Passengers on the overnight train receive a <b>complimentary</b> toiletry kit.",
+     "g": "Free, as a courtesy; already covered by the fare."
+    },
+    {
+     "s": "Critics were unusually <b>complimentary</b> about the young director’s first play.",
+     "g": "Praising: the sense used with remarks, reviews and people."
+    },
+    {
+     "s": "Applicants are <b>eligible</b> only if they have completed two years of volunteer work.",
+     "g": "A status under a rule; the condition follows."
+    },
+    {
+     "s": "Praew checked her <b>eligibility</b> for the scholarship before she wrote her essay.",
+     "g": "Noun form; the opposite adjective is ineligible."
+    }
+   ]
+  }
+ },
+ "u6v1s2": {
+  "B1": {
+   "key": "Know the word family: one amenity, many amenities; compliment is the noun and complimentary the adjective; eligible goes with for plus a noun.",
+   "body": [
+    "These questions have a gap. First, look at the words just before and after the gap. They tell you the <strong>part of speech</strong> (word type) you need: a noun, a verb, an adjective or an adverb. After <em>a</em> or <em>an</em>, you need a noun. Then check the meaning. Some options look and sound alike, so check the spelling too. A similar spelling does not mean a similar meaning.",
+    "<strong>Amenity</strong> is the singular noun. <strong>Amenities</strong> is the plural. Ads usually use the plural. But after <em>every</em>, <em>each</em> or <em>one</em>, you need the singular: <em>every amenity</em>, <em>one amenity</em>. It is <strong>countable</strong> (you can count it), so <em>three amenities</em> is fine too. An amenity is always a good, useful thing.",
+    "<strong>Compliment</strong> with <em>i</em> means kind words of praise. We say <em>pay someone a compliment</em>, or <em>thank someone for a compliment</em>. Spelling matters here. <strong>Complement</strong> with <em>e</em> has a different meaning: something that goes well with something else.",
+    "<strong>Complimentary</strong> has two meanings. A complimentary drink is free. But if a person is <em>complimentary about</em> something, she praises it. She says only good things. So look for words of praise near the gap.",
+    "<strong>Eligible</strong> goes with <strong>for</strong> plus a noun: <em>eligible for a prize</em>, <em>eligible for a discount</em>. It goes with <strong>to</strong> plus a verb: <em>eligible to enter</em>. No other small word works after eligible. The noun is <em>eligibility</em>. The opposite is <em>ineligible</em> (not eligible)."
+   ],
+   "examples": [
+    {
+     "s": "Each <b>amenity</b> in the new park has a sign in Thai and English.",
+     "g": "After each, use the singular noun."
+    },
+    {
+     "s": "The campsite lists its <b>amenities</b> on a big board at the gate.",
+     "g": "Plural: ads and notices usually use amenities."
+    },
+    {
+     "s": "Bow’s grandmother paid her a <b>compliment</b> on her neat handwriting.",
+     "g": "Pay someone a compliment: a noun, spelt with i."
+    },
+    {
+     "s": "Mint’s aunt was <b>complimentary</b> about her first painting.",
+     "g": "Complimentary about: praising something."
+    },
+    {
+     "s": "Pim is <b>eligible</b> for the poetry prize because her poem came first.",
+     "g": "Eligible for plus a noun."
+    }
+   ]
+  },
+  "B2": {
+   "key": "Choose the form the slot needs: amenity or amenities, the noun compliment or the adjective complimentary, and eligible for a noun or eligible to a verb.",
+   "body": [
+    "Family and collocation questions are solved in two steps. First, read the grammar around the gap: a word such as <em>a</em>, <em>every</em> or <em>one</em> needs a noun, <em>very</em> or <em>so</em> needs an adjective, and an adjective such as <em>eligible</em> needs its own preposition. Then check meaning and spelling, because the options often include look-alike words from different families.",
+    "<strong>Amenities</strong> is usually plural in ads, but the singular <strong>amenity</strong> is correct after <em>every</em>, <em>each</em> and <em>one</em>, because those words need a singular countable noun. An amenity is a useful feature or service, so the word is always positive. Words that merely begin with the same letters belong to other families and have unrelated meanings.",
+    "<strong>Compliment</strong> (with <em>i</em>) means kind words of praise, and it is countable: pay someone a compliment, a lovely compliment. Spelling matters: <strong>complement</strong> (with <em>e</em>) is a different word, meaning something that completes or suits something else.",
+    "Besides free, <strong>complimentary</strong> has a second sense: <em>be complimentary about something</em> means to praise it. If the sentence reports only positive words, the speaker is complimentary. A mixture of good and bad feelings is not praise.",
+    "<strong>Eligible</strong> takes <strong>for</strong> before a noun (eligible for a discount, eligible for membership) and <strong>to</strong> before a verb (eligible to apply). No other preposition is possible. Related forms: <em>eligibility</em> (noun) and <em>ineligible</em> (opposite), never <s>uneligible</s>."
+   ],
+   "examples": [
+    {
+     "s": "The guide describes every <b>amenity</b> on the campus, from the prayer room to the photocopy room.",
+     "g": "Every plus a singular countable noun."
+    },
+    {
+     "s": "The town has few local <b>amenities</b>: just a petrol station and a post office.",
+     "g": "Plural, the usual form in ads and reviews."
+    },
+    {
+     "s": "Praew took her coach’s remark as a <b>compliment</b>.",
+     "g": "Noun, with i: kind words of praise."
+    },
+    {
+     "s": "Fresh mint is a good <b>complement</b> to lime juice.",
+     "g": "With e: something that goes well with something else. A different word."
+    },
+    {
+     "s": "The judges were <b>complimentary</b> about the girls’ dance routine.",
+     "g": "Be complimentary about: praise it."
+    },
+    {
+     "s": "Teams that finish the race are <b>eligible</b> for a certificate.",
+     "g": "Eligible for plus a noun."
+    }
+   ]
+  },
+  "C1": {
+   "key": "Form questions turn on the slot: a singular amenity after every or one, the noun compliment after an article, complimentary about for praise, and eligible for with a noun but eligible to with a verb.",
+   "body": [
+    "Read the syntax round the gap before you weigh meaning. Determiners demand a noun, and the number they carry decides singular or plural; intensifiers such as <em>very</em> and <em>so</em> demand an adjective; adjectives like <em>eligible</em> select a fixed preposition. Then eliminate look-alikes, which these items use freely: similar spelling is no evidence of a shared family or meaning.",
+    "<strong>Amenity</strong> is a countable noun that ads almost always pluralise, yet <em>every</em>, <em>each</em> and <em>one</em> require the singular: every amenity a family might need. Its meaning is positive by definition, a feature that adds comfort or convenience, so it cannot name a weakness.",
+    "<strong>Compliment</strong> (with <em>i</em>) denotes an expression of praise and is countable: pay someone a compliment, fish for compliments. The homophone <strong>complement</strong> (with <em>e</em>) means something that completes or enhances something else; only spelling and sense tell them apart.",
+    "Beside its commercial sense of free, <strong>complimentary</strong> means praising: <em>be complimentary about</em> a performance. It signals unmixed approval. A speaker torn between approval and disapproval is not complimentary.",
+    "<strong>Eligible</strong> selects <strong>for</strong> with a noun phrase (eligible for a rebate, for membership) and <strong>to</strong> with an infinitive (eligible to compete). Other prepositions are simply ungrammatical here. The noun is <em>eligibility</em> (eligibility criteria), and the negative is <em>ineligible</em>."
+   ],
+   "examples": [
+    {
+     "s": "The estate agent listed every <b>amenity</b> within walking distance of the flat.",
+     "g": "Singular after every; the plural is the usual ad form."
+    },
+    {
+     "s": "Bow’s piano teacher rarely pays <b>compliments</b>, so her praise meant a great deal.",
+     "g": "Countable noun of praise."
+    },
+    {
+     "s": "The sharp lime pickle is a perfect <b>complement</b> to the mild rice soup.",
+     "g": "With e: something that completes or balances; a different word."
+    },
+    {
+     "s": "Reviewers were broadly <b>complimentary</b> about the museum’s new wing.",
+     "g": "Be complimentary about: praise it."
+    },
+    {
+     "s": "Only full-time students are <b>eligible</b> for the research grant.",
+     "g": "Eligible for plus a noun; the noun is eligibility."
+    }
+   ]
+  }
+ },
+ "u6v1s3": {
+  "B1": {
+   "key": "In ads and fine print, amenities are the useful facilities a place lists, complimentary describes the free thing, and eligible describes the people who meet the rule.",
+   "body": [
+    "Ads, notices and reviews often have a gap. Read the whole text first, not only the gap. The other parts of the text are clues. A list of examples, a price, or a rule about who can get something will tell you the word.",
+    "<strong>Amenities</strong> often comes just before or after a list. An ad says a place has good amenities, then lists them: a games room, a prayer room, a reading corner. Something you can <em>use</em> during your stay is an amenity. In a review, a guest may complain about poor amenities, like a broken kettle or a dripping tap.",
+    "Amenities are things. <strong>Hospitality</strong> is different: it is the friendly welcome from the people. If a review talks about kind, helpful staff, that is hospitality. If it talks about the things in the building, that is amenities.",
+    "<strong>Complimentary</strong> in an ad means free. Look for clues like <em>included in the price</em>, <em>free of charge</em> or <em>at no extra cost</em>. In an ad about a service, it does not mean praising.",
+    "<strong>Eligible</strong> describes <strong>people</strong>. <strong>Complimentary</strong> describes the free <strong>thing</strong>. Look at this fine print (the small, careful words at the bottom of an ad): <em>card holders are eligible for a complimentary cake on their birthday</em>. The people meet the rule. The cake costs nothing. Before you choose, ask: does the gap describe a person or a thing?",
+    "Ads use polite, formal words. Fine print often adds a condition, like <em>subject to availability</em> (only if there is one left). Do not worry about these phrases. Find the person, the thing and the rule."
+   ],
+   "examples": [
+    {
+     "s": "Lakeview Camp, Kanchanaburi: tents from 600 baht. <b>Amenities</b> include a first-aid hut, clean toilets and a campfire area.",
+     "g": "An ad lists its amenities: things guests can use."
+    },
+    {
+     "s": "Phone charging is <b>complimentary</b> at the shopping centre’s information desk.",
+     "g": "In an ad, the free thing is complimentary."
+    },
+    {
+     "s": "Fine print: Diners who book online are <b>eligible</b> for a free dessert, subject to availability.",
+     "g": "The people who meet the rule are eligible."
+    },
+    {
+     "s": "Review, 4 stars: The staff were lovely, and the <b>amenities</b> were modern and clean.",
+     "g": "Amenities are things; lovely staff show hospitality."
+    }
+   ]
+  },
+  "B2": {
+   "key": "In ads, reviews and fine print, decide what the gap describes: amenities are the facilities offered, complimentary is the free item, and eligible is the person who meets the condition.",
+   "body": [
+    "Context items give you a short ad, notice or review. Read the whole text before you look at the options, and decide what the gap must describe: a set of things, a feeling, a person or a rule. The surrounding sentences usually contain the proof: a list of examples, a price, or a condition.",
+    "<strong>Amenities</strong> is the ad word for what a place offers: <em>modern amenities</em>, <em>local amenities</em>, <em>the amenities include</em>. When a gap is followed or explained by a list of features or services, amenities is likely. Amenities are things guests use. In a review, complaints about equipment and rooms are complaints about the amenities.",
+    "Keep amenities apart from <strong>hospitality</strong>, the friendly, generous treatment guests get from people. A reviewer who praises warm staff is praising hospitality; one who criticises a broken kettle is criticising the amenities.",
+    "<strong>Complimentary</strong> in commercial texts means free: included in the price or given at no extra cost. Signals include <em>included</em>, <em>free of charge</em> and <em>on the house</em>. Remember the two senses; in an ad about a service it means free, not praising.",
+    "Fine print (the small text with the conditions) often pairs <strong>eligible</strong> and <strong>complimentary</strong>, but they are not interchangeable. Eligible describes the <em>people</em> who meet the condition; complimentary describes the <em>thing</em> they get free. A person cannot be complimentary in this sense, and a service cannot be eligible.",
+    "Ad English is formal and compressed: <em>subject to availability</em> (only if there is space), <em>terms and conditions apply</em>, <em>per person</em>. These phrases add conditions, not new meanings, so look past them to the person, the item and the rule."
+   ],
+   "examples": [
+    {
+     "s": "Ad: Green Lane Lofts, Nonthaburi. Modern <b>amenities</b> include a co-working room and a small cinema room.",
+     "g": "The list proves the word: features residents can use."
+    },
+    {
+     "s": "Bow’s review praised the <b>hospitality</b> of the owners but not the outdated <b>amenities</b>.",
+     "g": "People give hospitality; buildings have amenities."
+    },
+    {
+     "s": "Fine print: Customers who order three main dishes are <b>eligible</b> for a <b>complimentary</b> dessert.",
+     "g": "Eligible describes the customers; complimentary describes the dessert."
+    },
+    {
+     "s": "Gift wrapping is <b>complimentary</b> for all purchases over 500 baht.",
+     "g": "Free, as part of the purchase."
+    }
+   ]
+  },
+  "C1": {
+   "key": "In commercial texts the gap’s target decides the word: amenities names the facilities on offer, complimentary qualifies the item supplied free, and eligible qualifies the person who satisfies the condition.",
+   "body": [
+    "Context items embed the word in a realistic ad, notice or review, so the decisive evidence usually lies outside the gap: an enumerated list, a price, or a stated condition. Identify what the gap predicates, a set of facilities, an item, a person or an attitude, before you weigh the options.",
+    "<strong>Amenities</strong> is the conventional label for what a property or neighbourhood provides; ads introduce it and then enumerate, while reviews judge it. It denotes concrete things that guests use.",
+    "It is equally distinct from <strong>hospitality</strong>, which concerns people: the warmth and generosity of hosts and staff. A reviewer who faults equipment and facilities, however disappointed, is assessing amenities; one who singles out a thoughtful receptionist is assessing hospitality.",
+    "<strong>Complimentary</strong>, in this register, means supplied without charge, usually because it is bundled into the price: complimentary parking, a complimentary tasting. Its antonym in pricing language is <em>charged extra</em> or <em>at an additional cost</em>. The praising sense exists, but not when the noun is a product or service.",
+    "Fine print typically links <strong>eligible</strong> and <strong>complimentary</strong> in a single clause, and confusing them is the classic error. Eligibility belongs to the person who meets the condition, whereas the item itself is complimentary: a service can be free, but it cannot be eligible.",
+    "Expect formal, compressed phrasing such as <em>subject to availability</em>, <em>per night</em> and <em>terms apply</em>; it hedges the offer without changing what each word means."
+   ],
+   "examples": [
+    {
+     "s": "Listing: The Clock Tower Inn, Nakhon Phanom. Rooms from 1,200 baht. <b>Amenities</b> include a reading terrace, a games room and a prayer room.",
+     "g": "The enumeration confirms the word."
+    },
+    {
+     "s": "Review: The <b>amenities</b> were tired, but the owners’ <b>hospitality</b> made up for it.",
+     "g": "Facilities versus the warmth of the people who run the place."
+    },
+    {
+     "s": "Fine print: Annual pass holders are <b>eligible</b> for one <b>complimentary</b> guest pass per month, subject to availability.",
+     "g": "Eligible qualifies the people; complimentary qualifies the item."
+    },
+    {
+     "s": "Each concert ticket includes a <b>complimentary</b> programme.",
+     "g": "Bundled into the price; nothing extra to pay."
+    }
+   ]
+  }
+ },
+ "u6v2s1": {
+  "B1": {
+   "key": "Three culture words: hospitality is a warm welcome for guests, etiquette is the polite rules for a place, and heritage is the traditions and old buildings we keep from the past.",
+   "body": [
+    "Each question gives a word in a sentence and asks for the closest meaning. The sentence often gives an <strong>example</strong>. An example shows the word, but it is not the meaning. So ask: what is this an example of? Then choose the option that means the same as the word.",
+    "<strong>Hospitality</strong> (uncountable noun) means a <strong>friendly, warm welcome</strong> for guests or visitors. Close words are <strong>welcome</strong> and <strong>friendliness</strong>. Hosts show hospitality when they share food, give guests a bed, or help them find their way. These are only examples. The meaning is the kindness behind them. The word looks like <em>hospital</em>, but it has nothing to do with doctors.",
+    "<strong>Etiquette</strong> (uncountable noun) means the <strong>polite rules</strong> for how to behave in a place or situation. A close word is <strong>manners</strong>. There is etiquette for weddings, for concerts and for giving gifts. It tells you what polite people do and do not do. It is always about how people behave.",
+    "<strong>Heritage</strong> (uncountable noun) means the <strong>traditions</strong>, old buildings and culture that come from the past. People made them long ago, and they passed them down to us. A country keeps them and looks after them. A close word is <strong>traditions</strong>. <em>Cultural heritage</em> is made by people, over many years.",
+    "To check your answer, put the close word in place of the word. <em>The family’s hospitality</em> becomes <em>the family’s friendliness</em>. <em>Wedding etiquette</em> becomes <em>wedding manners</em>. <em>Our heritage</em> becomes <em>our traditions</em>. If the sentence still means the same, you are right."
+   ],
+   "examples": [
+    {
+     "s": "When Pim’s class visited a school in Laos, the students sang a welcome song and showed them every classroom. It was real <b>hospitality</b>.",
+     "g": "Uncountable noun: a warm, friendly welcome."
+    },
+    {
+     "s": "At a Thai wedding, <b>etiquette</b> says guests give money in an envelope.",
+     "g": "Uncountable noun: polite rules. Close word: manners."
+    },
+    {
+     "s": "The old city wall and moat of Chiang Mai are part of the city’s <b>heritage</b>.",
+     "g": "Uncountable noun: buildings and traditions from the past."
+    },
+    {
+     "s": "The Ubon Candle Festival is part of the province’s <b>heritage</b>.",
+     "g": "Heritage is passed down from older people to younger people."
+    }
+   ]
+  },
+  "B2": {
+   "key": "Hospitality is a warm, generous welcome, etiquette is the accepted rules of polite behaviour, and heritage is the culture and traditions a society passes down.",
+   "body": [
+    "Closest-meaning items often give an example of the word in the same sentence, so the trap is to choose the example instead of the meaning. Ask what category the example belongs to, then pick the option that names that category and could replace the word.",
+    "<strong>Hospitality</strong> (uncountable noun) is friendly, generous treatment of guests and visitors, so <strong>welcome</strong> and <strong>friendliness</strong> are close. Sharing food, offering a bed or showing visitors around are all examples of it; the word itself means the kindness, not the activity. Collocations: warm hospitality, show hospitality to someone. Despite the spelling, it is unrelated to <em>hospital</em>.",
+    "<strong>Etiquette</strong> (uncountable noun) is the set of accepted rules for polite behaviour in a particular place or situation, so <strong>manners</strong> or <strong>polite rules</strong> are the closest meanings. Collocations: wedding etiquette, business etiquette, social etiquette. It always describes conduct: how people should act.",
+    "<strong>Heritage</strong> (uncountable noun) means the traditions, buildings, crafts and customs that a community has had for a long time and wants to keep for later generations, so <strong>traditions</strong> is close. Cultural heritage is created by people, over centuries; it is old by definition and passed from one generation to the next. Collocations: cultural heritage, national heritage, a rich heritage.",
+    "A quick check: replace the word with its close meaning and reread. If the sentence still says the same thing, the option is right."
+   ],
+   "examples": [
+    {
+     "s": "Hana’s host family in Seoul met her at the airport with a handmade sign. Their <b>hospitality</b> made the first night easy.",
+     "g": "Warm, generous treatment of a guest."
+    },
+    {
+     "s": "Concert <b>etiquette</b> means staying quiet and keeping your phone in your bag during the music.",
+     "g": "The accepted polite behaviour for one situation."
+    },
+    {
+     "s": "Bow made a poster about gift-giving <b>etiquette</b> for the new students in her class.",
+     "g": "Polite rules; close word: manners."
+    },
+    {
+     "s": "Muay Thai is part of Thailand’s cultural <b>heritage</b>.",
+     "g": "Traditions passed down for generations."
+    }
+   ]
+  },
+  "C1": {
+   "key": "Hospitality denotes generous, welcoming treatment of guests, etiquette the conventions of polite conduct in a given setting, and heritage the traditions and built culture a society inherits and preserves.",
+   "body": [
+    "When a sentence supplies an instance of the word, the instance is evidence, not a paraphrase: an option that names the instance is a distractor. Abstract upward to the category the instance illustrates, then test the candidate by substitution.",
+    "<strong>Hospitality</strong> (uncountable) is the generous and friendly reception of guests, so <strong>welcome</strong> or <strong>friendliness</strong> paraphrases it; it also names the hotel and restaurant industry. Any particular act, a meal, a spare room or a guided walk, merely exemplifies it. It shares a Latin root with <em>host</em> and, historically, <em>hospital</em>, but in modern English the meanings have parted entirely.",
+    "<strong>Etiquette</strong> (uncountable) denotes the conventional code of polite behaviour in a particular community or situation: business, wedding or online etiquette. <strong>Manners</strong> is the nearest everyday equivalent, though strictly manners belong to the individual, while etiquette is the shared code those manners follow. Either way, the word is about conduct.",
+    "<strong>Heritage</strong> (uncountable) refers to the traditions, monuments, crafts and values a society has inherited and chooses to preserve: cultural, national or architectural heritage. <strong>Traditions</strong> is a fair paraphrase. Two features define it: it is handed down from the past, and it is valued as something to keep. <em>Cultural heritage</em> is the product of human activity over time.",
+    "Do not confuse heritage with <em>inheritance</em>, money or property received from a relative who has died; the root is shared, the meaning is not."
+   ],
+   "examples": [
+    {
+     "s": "The owners’ <b>hospitality</b> went well beyond the booking: they phoned three clinics to find Pim a dentist on a public holiday.",
+     "g": "The phone calls are an instance of it, not its meaning."
+    },
+    {
+     "s": "Wedding <b>etiquette</b> in many Thai families says that guests should wear bright colours rather than black.",
+     "g": "The shared code; guests show good manners by following it."
+    },
+    {
+     "s": "Many Bangkok residents see Hua Lamphong station as part of the city’s architectural <b>heritage</b>.",
+     "g": "Inherited from the past and valued as worth keeping."
+    },
+    {
+     "s": "She received a small <b>inheritance</b> from her grandfather.",
+     "g": "Not heritage: money or property passed down within a family."
+    }
+   ]
+  }
+ },
+ "u6v2s2": {
+  "B1": {
+   "key": "Learn the family and partners: hospitable is the adjective, we show hospitality to guests, netiquette is etiquette online, a breach of etiquette is breaking it, and a protected place is a World Heritage Site.",
+   "body": [
+    "These questions have a gap. Look at the word before the gap. After <em>very</em> or <em>so</em>, you need an adjective. After <em>a</em>, you need a noun. Some answers are part of a <strong>fixed phrase</strong> (words that always go together). Learn those phrases as one piece.",
+    "The <strong>hospitality</strong> family: <em>hospitality</em> is the noun. <strong>Hospitable</strong> is the adjective: <em>a hospitable family</em>, <em>they were very hospitable</em>. It means friendly and generous to guests. <em>Hospitably</em> is the adverb. It tells you how someone does something. The opposite adjective is <strong>inhospitable</strong> (unfriendly to guests, or hard to live in). A <em>hospital</em> is not in this family.",
+    "Hospitality has a verb partner: <strong>show</strong>. Hosts <em>show hospitality to</em> their guests. The hosts give it. The guests <em>receive</em> it, and they <em>thank</em> the hosts <em>for their hospitality</em>.",
+    "The <strong>etiquette</strong> family: <strong>netiquette</strong> is <em>net</em> plus <em>etiquette</em>. It means the polite rules on the internet, for chats, emails and posts. When someone breaks the rules of etiquette, we call it <strong>a breach of etiquette</strong>. This is a fixed phrase. <em>Breach</em> means breaking a rule or a promise. Etiquette is uncountable: never say <s>etiquettes</s>.",
+    "The <strong>heritage</strong> family: UNESCO keeps a list of very important places in the world. Each one is a <strong>World Heritage Site</strong>. Learn the words together: <em>a UNESCO World Heritage Site</em>. Do not change any of them. Heritage is uncountable too: <em>a rich heritage</em> is fine, but <s>heritages</s> is wrong."
+   ],
+   "examples": [
+    {
+     "s": "Our <b>hospitable</b> neighbours brought soup every day when Mai’s mother was ill.",
+     "g": "Adjective: friendly and generous to guests and visitors."
+    },
+    {
+     "s": "Mai’s grandparents <b>showed</b> great <b>hospitality</b> to her new classmates at the weekend.",
+     "g": "Show hospitality to someone: the hosts give it."
+    },
+    {
+     "s": "Good <b>netiquette</b> means you do not send ten messages in a row to a busy friend.",
+     "g": "Netiquette: etiquette online."
+    },
+    {
+     "s": "Talking loudly during a school assembly is a <b>breach of etiquette</b>.",
+     "g": "Fixed phrase: breaking the polite rules."
+    },
+    {
+     "s": "UNESCO lists Angkor Wat in Cambodia as a <b>World Heritage Site</b>.",
+     "g": "Fixed name for a place on UNESCO’s list."
+    },
+    {
+     "s": "The mountain road is cold and <b>inhospitable</b> in winter.",
+     "g": "Opposite adjective: unfriendly, hard for visitors."
+    }
+   ]
+  },
+  "B2": {
+   "key": "Use hospitable after very or so, show hospitality to guests, netiquette for online etiquette, a breach of etiquette for breaking it, and the fixed name World Heritage Site.",
+   "body": [
+    "In family and collocation items, the grammar before the gap narrows the choice: an intensifier such as <em>very</em> or <em>so</em> needs an adjective; an article needs a noun. Fixed phrases cannot be rebuilt from synonyms, so learn them whole.",
+    "<strong>Hospitality</strong> is the uncountable noun; <strong>hospitable</strong> is the adjective (a hospitable family, so hospitable to visitors); <em>hospitably</em> is the adverb; <strong>inhospitable</strong> is the opposite, used for unwelcoming people and for harsh places such as deserts. <em>Hospital</em> only looks related. Choose the adjective whenever the sentence describes what kind of hosts people are.",
+    "The main verb partner of hospitality is <strong>show</strong>: hosts <em>show hospitality to</em> visitors, and the visitors <em>receive</em> or <em>enjoy</em> it. You can also <em>thank someone for their hospitality</em>. Keep the roles straight: the giver shows it, the guest receives it.",
+    "<strong>Etiquette</strong> is uncountable and builds compounds: business, wedding or social etiquette, and <strong>netiquette</strong> (net plus etiquette), the code of polite behaviour online. Breaking the code is <strong>a breach of etiquette</strong>; <em>breach</em> is the formal noun for breaking a rule, a promise or a contract, and it is the fixed partner here.",
+    "<strong>Heritage</strong> is also uncountable (a rich heritage, our national heritage). Its best-known compound is UNESCO’s official title, <strong>World Heritage Site</strong>. The words are fixed, so no synonym can replace <em>Heritage</em> or <em>Site</em>. Related words: <em>heritage building</em>, <em>heritage trail</em>, and the verb <em>inherit</em>."
+   ],
+   "examples": [
+    {
+     "s": "Bow’s grandmother is the most <b>hospitable</b> person in the village; nobody leaves her house hungry.",
+     "g": "Adjective, describing the kind of host."
+    },
+    {
+     "s": "Volunteers at the fun run <b>showed</b> real <b>hospitality</b> to every runner, handing out cold towels at the finish.",
+     "g": "Show hospitality to: the host is the giver."
+    },
+    {
+     "s": "Her cousin’s office has strict email <b>netiquette</b>: short subject lines and no reply-all.",
+     "g": "Etiquette for online communication."
+    },
+    {
+     "s": "Answering a phone call in the middle of a job interview is a clear <b>breach of etiquette</b>.",
+     "g": "Fixed phrase: breaking the accepted rules."
+    },
+    {
+     "s": "Hoi An in Vietnam has been on UNESCO’s list as a <b>World Heritage Site</b> since 1999.",
+     "g": "UNESCO’s fixed title: all three words."
+    }
+   ]
+  },
+  "C1": {
+   "key": "Collocation decides these: the adjective hospitable, hospitality shown to guests, netiquette as the online code, a breach of etiquette, and UNESCO’s fixed title World Heritage Site.",
+   "body": [
+    "These items combine word form and fixed partnership. Word-class slots are diagnosed from the syntax, and collocations must be recalled rather than reasoned, because near-synonyms that make logical sense can still be unidiomatic.",
+    "From <strong>hospitality</strong> come the adjective <strong>hospitable</strong>, the adverb <em>hospitably</em> and the antonym <strong>inhospitable</strong>, which describes both grudging hosts and hostile terrain (an inhospitable climate). <em>Hospital</em> shares a distant root but no current sense. When a clause characterises hosts after <em>very</em>, <em>so</em> or a linking verb, an adjective is required.",
+    "Hospitality takes <strong>show</strong> or the more formal <em>extend</em>: <em>extend hospitality to a delegation</em>. The direction matters: hosts show or extend it, while guests receive, enjoy or repay it, and the gracious response is to <em>thank someone for their hospitality</em>.",
+    "<strong>Etiquette</strong> is uncountable and readily compounds: business, social and, by blending, <strong>netiquette</strong>, the norms of polite online behaviour. A violation is <strong>a breach of etiquette</strong>; <em>breach</em> is the established noun for breaking a rule, contract or trust, and it is the only idiomatic noun in this frame.",
+    "<strong>Heritage</strong> is uncountable and appears in fixed institutional names, above all UNESCO’s <strong>World Heritage Site</strong>. The title is frozen, so plausible substitutes for either noun are wrong. Related forms include <em>heritage site</em>, <em>heritage conservation</em> and the verb <em>inherit</em>."
+   ],
+   "examples": [
+    {
+     "s": "Pim’s aunt in Korat is endlessly <b>hospitable</b>, introducing every visitor to half the street.",
+     "g": "Adjective after a linking verb; it characterises the host."
+    },
+    {
+     "s": "The old couple next door have <b>extended</b> their <b>hospitality</b> to every new family on the street.",
+     "g": "Extend, a formal partner of show; the hosts are the givers."
+    },
+    {
+     "s": "Copying the whole office into a personal complaint is a notorious <b>breach of</b> email <b>etiquette</b>.",
+     "g": "Breach, the fixed noun for breaking a code."
+    },
+    {
+     "s": "<b>Netiquette</b> frowns on sending voice messages to people who have asked for text.",
+     "g": "A blend of net and etiquette."
+    },
+    {
+     "s": "Luang Prabang, in Laos, was inscribed as a <b>World Heritage Site</b> in 1995.",
+     "g": "UNESCO’s frozen title; neither noun can be swapped."
+    },
+    {
+     "s": "The plateau is famously <b>inhospitable</b>: cold, dry and almost treeless.",
+     "g": "Antonym used of places as well as people."
+    }
+   ]
+  }
+ },
+ "u6v2s3": {
+  "B1": {
+   "key": "In notices and reviews, a set of polite habits is etiquette, a warm welcome or the hotel and restaurant business is hospitality, and old culture that people value and keep is heritage.",
+   "body": [
+    "These texts are real-life notices, ads, guides and reviews. Read the whole text before you choose. Then ask what the gap is about. Is it how people should behave? Is it how hosts treat guests? Is it something old that a place keeps from the past?",
+    "<strong>Etiquette</strong> is the whole set of polite habits for one place or situation. Speaking quietly and waiting your turn are examples. It is always about <em>behaviour</em>. Etiquette is not the law. Nobody gets a fine, but people may think you are rude. There is etiquette for many places: a wedding, a concert, a classroom. At work, it is called <em>business etiquette</em>.",
+    "<strong>Hospitality</strong> has two uses. In a review or an ad, it is the <strong>warm welcome</strong> from hosts. Great hospitality makes guests feel at home. Hospitality comes from people. Second, <strong>hospitality</strong> is also the name of a <strong>job area</strong>: hotels, restaurants and tourism. If you <em>work in hospitality</em>, you might be a hotel receptionist, a chef or an event planner.",
+    "<strong>Heritage</strong> appears in guides about old places, crafts and customs. It is always something from the past. A community values it and wants to keep it, like an old market street or a traditional dance. People talk about <em>preserving</em> (keeping safe) their heritage.",
+    "Keep the unit’s nouns apart. Etiquette is rules for behaviour. Hospitality is a welcome, or the hotel business. Heritage is old culture. <strong>Amenities</strong>, from the first group, are useful things in a building."
+   ],
+   "examples": [
+    {
+     "s": "At a concert, good <b>etiquette</b> means you keep your phone off and stay in your seat until the interval.",
+     "g": "Etiquette: polite behaviour for one place."
+    },
+    {
+     "s": "Review: The owners’ <b>hospitality</b> was the best part of our trip: they knew our names before we arrived.",
+     "g": "Hospitality: the warm welcome from people."
+    },
+    {
+     "s": "Bow’s uncle works in <b>hospitality</b>: he runs two restaurants in Hua Hin.",
+     "g": "Hospitality: also the hotel and restaurant business."
+    },
+    {
+     "s": "Guide: The old wooden market at Sam Chuk is part of Suphanburi’s <b>heritage</b>.",
+     "g": "Heritage: old culture that people value and keep."
+    }
+   ]
+  },
+  "B2": {
+   "key": "Context decides it: rules for polite behaviour are etiquette, a host’s warm welcome or the hotel and restaurant industry is hospitality, and valued culture from the past is heritage.",
+   "body": [
+    "In notices, guides, ads and reviews, read the whole text and decide what the gap refers to: a code of behaviour, the way people are treated, a business sector, or culture inherited from the past. The examples around the gap are the proof, so ask what they have in common.",
+    "<strong>Etiquette</strong> is the word for a whole set of polite habits in one place or situation: <em>office etiquette</em>, <em>concert etiquette</em>. Every part of it concerns how to behave. Etiquette is social, not legal: breaking it makes you look rude, not guilty. The workplace version is <em>business etiquette</em>.",
+    "<strong>Hospitality</strong> in ads and reviews is the warm, generous welcome that hosts give, the thing that makes guests feel at home. It comes from people, unlike a place’s facilities. The word also names an industry: <em>work in hospitality</em>, <em>the hospitality industry</em>, <em>a hospitality degree</em>, covering hotels, restaurants and tourism.",
+    "<strong>Heritage</strong> in guides and notices refers to buildings, customs and crafts that a community has inherited and values: <em>part of the city’s heritage</em>, <em>preserve our heritage</em>, <em>a heritage trail</em>. It is defined by age and value, so it differs from modern facilities and from rules of behaviour.",
+    "Across the unit, keep four nouns apart: <strong>amenities</strong> (useful things in a place), <strong>hospitality</strong> (a warm welcome, or the industry), <strong>etiquette</strong> (rules for polite behaviour) and <strong>heritage</strong> (valued culture from the past)."
+   ],
+   "examples": [
+    {
+     "s": "In Bow’s mother’s office, kitchen <b>etiquette</b> is simple: everyone washes their own cup and keeps the microwave clean.",
+     "g": "The shared polite habits of one place."
+    },
+    {
+     "s": "Review: Staff learnt our names on the first day; that kind of <b>hospitality</b> is rare in a big city hotel.",
+     "g": "The welcome from people, not the facilities."
+    },
+    {
+     "s": "Bow’s cousin is studying for a degree in <b>hospitality</b> management.",
+     "g": "The industry sense: hotels, restaurants and tourism."
+    },
+    {
+     "s": "Leaflet: The Phi Ta Khon festival in Loei, with its bright masks and music, is part of the province’s living <b>heritage</b>.",
+     "g": "Inherited, valued culture."
+    }
+   ]
+  },
+  "C1": {
+   "key": "In functional texts the gap’s referent decides: a code of conduct is etiquette, hosts’ generosity or the sector built on it is hospitality, and valued, inherited culture is heritage.",
+   "body": [
+    "Notices, guides and reviews give dense evidence around the gap; generalise from it. A series of instructions about conduct, an account of how hosts treated a guest, a career, or a reference to what the past has handed down each points to a different noun.",
+    "<strong>Etiquette</strong> names a whole code: the many small conventions of conduct expected in one setting. It is a social code rather than a legal one, enforced by disapproval, not penalties. Domain compounds are productive: business, dining and social etiquette.",
+    "<strong>Hospitality</strong> has two senses that context separates cleanly. In reviews and homestay ads it is the warmth and generosity of hosts, a human quality that no building can supply. In discussions of careers it is the sector itself: <em>the hospitality industry</em>, <em>a career in hospitality</em>, spanning hotels, restaurants, events and tourism.",
+    "<strong>Heritage</strong> in tourism and conservation writing denotes what a community has inherited and judges worth keeping: <em>architectural heritage</em>, <em>intangible heritage</em> such as music and festivals, <em>heritage conservation</em>. Inheritance and value are both essential; age alone is not enough, and modern conveniences never qualify.",
+    "Because these items reuse the unit’s other nouns as distractors, a firm definition of each is the quickest filter: <strong>amenities</strong> are functional facilities, <strong>hospitality</strong> is people’s generosity or the sector, <strong>etiquette</strong> is a behavioural code, and <strong>heritage</strong> is valued inheritance."
+   ],
+   "examples": [
+    {
+     "s": "Gallery <b>etiquette</b> asks visitors to keep a respectful distance from the paintings and to lower their voices.",
+     "g": "A code of conduct, enforced by social pressure."
+    },
+    {
+     "s": "Review: Few hotels at this price offer such genuine <b>hospitality</b>: the night porter stayed up to help us call our bank.",
+     "g": "The human sense: warmth and generosity."
+    },
+    {
+     "s": "Praew’s sister left banking for a career in <b>hospitality</b>, managing events at a convention centre.",
+     "g": "The sector sense."
+    },
+    {
+     "s": "The northern dialect, kham mueang, is part of Lanna’s intangible <b>heritage</b>.",
+     "g": "Inherited culture valued enough to sustain."
+    }
+   ]
+  }
+ },
+ "u6v3s1": {
+  "B1": {
+   "key": "Four review words: live up to means be as good as people expected, a drawback is a disadvantage, sarcastic means mocking by saying the opposite, and ambivalent means having two opposite feelings.",
+   "body": [
+    "Some questions ask for the closest meaning. Others ask for the <strong>opposite</strong>. Read the instruction first. For an opposite, find the meaning first, then choose the word that means the reverse. Be careful: a word with the <em>same</em> meaning is often in the options too.",
+    "<strong>Live up to</strong> (phrasal verb) means to be <strong>as good as</strong> people expected or were promised. A close word is <strong>match</strong>. Something can live up to its name or its reputation (what people say about it). It can also live up to the hype (a lot of excited talk). The opposite is <strong>fall short of</strong>: not as good as people expected.",
+    "<strong>Drawback</strong> (countable noun) means a <strong>disadvantage</strong>: one bad point in something that is mostly good. The opposite is an <strong>advantage</strong> or a <strong>benefit</strong>. We often say <em>the only drawback</em> or <em>the main drawback</em>. A drawback is a feature of a thing or a plan.",
+    "<strong>Sarcastic</strong> (adjective) means <strong>mocking</strong> (making fun of someone or something in an unkind way). A sarcastic person says the opposite of what she means. She says ‘How lovely!’ about something terrible. It can sound funny, but the real point is to mock. The opposite of sarcastic is <strong>sincere</strong>: meaning exactly what you say. To spot sarcasm, compare the words with the facts.",
+    "<strong>Ambivalent</strong> (adjective) means having <strong>two opposite feelings</strong> at the same time, like happy and sad. A close phrase is <strong>in two minds</strong>, or <em>mixed feelings</em>. It is close to undecided. The opposite is <strong>certain</strong> or sure. Ambivalent is not the same as not caring. An ambivalent person cares a lot, in two directions."
+   ],
+   "examples": [
+    {
+     "s": "The school sports day <b>lived up to</b> everyone’s hopes.",
+     "g": "Phrasal verb: it was as good as people expected."
+    },
+    {
+     "s": "The second book in the series <b>fell short of</b> the first.",
+     "g": "The opposite of live up to: worse than expected."
+    },
+    {
+     "s": "One <b>drawback</b> of living far from school is getting up before sunrise.",
+     "g": "Countable noun: a disadvantage."
+    },
+    {
+     "s": "When the printer broke for the fourth time, Pim said, ‘Wonderful, my favourite machine.’ She was being <b>sarcastic</b>.",
+     "g": "Adjective: mocking; her words mean the opposite."
+    },
+    {
+     "s": "Bow feels <b>ambivalent</b> about her new haircut: she likes the style but misses her long hair.",
+     "g": "Adjective: two opposite feelings at once."
+    }
+   ]
+  },
+  "B2": {
+   "key": "Live up to means match expectations (opposite: fall short of), a drawback is a disadvantage, sarcastic means mocking (opposite: sincere), and ambivalent means in two minds (opposite: certain).",
+   "body": [
+    "Read the instruction before the options: some items ask for the closest meaning and some for the opposite. For an opposite, settle the meaning first, then look for its reverse; the options often include a synonym to catch students who stop too early.",
+    "<strong>Live up to</strong> (phrasal verb) means to reach the standard people expected, hoped for or were promised, so <strong>match</strong> and <strong>be as good as</strong> are close. Typical objects are expectations, a reputation, a name and the hype. The opposite is <strong>fall short of</strong>, and the negative <em>fail to live up to</em> is very common in reviews.",
+    "<strong>Drawback</strong> (countable noun) is a disadvantage: a feature that makes something less attractive or useful, usually something that is otherwise good. Its opposites are <strong>advantage</strong> and <strong>benefit</strong>; reviews often weigh benefits and drawbacks. Collocations: the main drawback, the only drawback, a major drawback.",
+    "<strong>Sarcastic</strong> (adjective) describes words that mean the opposite of what they say, used to mock or criticise, so <strong>mocking</strong> is the closest meaning. A sarcastic speaker praises something bad, and the facts show she does not mean it. Its opposite is <strong>sincere</strong>, meaning what you say. Sarcasm can be funny, but its core is mockery, not simple humour.",
+    "<strong>Ambivalent</strong> (adjective) means having mixed feelings, two opposite reactions at once, so <strong>in two minds</strong> is the best paraphrase; undecided and unsure are near it. The opposite is <strong>certain</strong> or sure. It is different from <em>indifferent</em> (not interested): an ambivalent person feels strongly, but in two directions."
+   ],
+   "examples": [
+    {
+     "s": "The science fair <b>lived up to</b> all the excitement in the school newsletter.",
+     "g": "It matched what people had expected."
+    },
+    {
+     "s": "Online shopping is quick, but one <b>drawback</b> is that you cannot try clothes on.",
+     "g": "A disadvantage of something that is otherwise convenient."
+    },
+    {
+     "s": "‘Oh, brilliant, another group project,’ Praew said, in a <b>sarcastic</b> tone.",
+     "g": "Positive words, unhappy meaning: mocking. The opposite is sincere."
+    },
+    {
+     "s": "Nam is <b>ambivalent</b> about joining the debate team: it sounds exciting, but it takes every Saturday.",
+     "g": "In two minds; the opposite is certain."
+    },
+    {
+     "s": "The band’s second album <b>fell short of</b> its first.",
+     "g": "The opposite of live up to."
+    }
+   ]
+  },
+  "C1": {
+   "key": "Live up to means meet an expected standard (antonym: fall short of), a drawback is a disadvantage of something otherwise good, sarcastic means mocking through inverted praise (antonym: sincere), and ambivalent means torn between opposing feelings (antonym: certain).",
+   "body": [
+    "Synonym and antonym items share a trap: a distractor that would be correct for the other task. For an antonym item, first fix the paraphrase, then reverse it; an option that merely restates the meaning is the classic wrong choice.",
+    "<strong>Live up to</strong> (three-part phrasal verb) means to meet the standard set by expectation, promise or reputation, so <strong>match</strong> is the tightest paraphrase. Its objects are standards: expectations, a reputation, a name, the hype. Its antonym is <strong>fall short of</strong>. Exceeding expectations is a different idea again, since live up to means equal, not surpass.",
+    "<strong>Drawback</strong> (countable noun) is a feature that reduces the appeal or usefulness of something, typically something otherwise attractive: hence <em>the only drawback</em>. It is a synonym of <strong>disadvantage</strong> and an antonym of <strong>advantage</strong> or <strong>benefit</strong>. It names a property of a thing or plan, not an event and not a person’s feeling.",
+    "<strong>Sarcastic</strong> (adjective) describes remarks whose literal meaning is the reverse of the intended one, used to mock or criticise; <strong>mocking</strong> is the standard paraphrase. The signal is a clash between approving words and a bad situation. Its antonym is <strong>sincere</strong>. Sarcasm may amuse, but humour is incidental; the defining element is hostility disguised as approval.",
+    "<strong>Ambivalent</strong> (adjective) describes being torn between contradictory feelings, attracted and repelled at once: <strong>in two minds</strong>. Its antonym is <strong>certain</strong>; <em>unsure</em> and <em>undecided</em> lie on the same side as ambivalent. Distinguish it from <em>indifferent</em>, which means lacking interest: the ambivalent person feels too much, not too little."
+   ],
+   "examples": [
+    {
+     "s": "The renovated planetarium <b>lived up to</b> the glowing preview articles.",
+     "g": "It met the standard they set; it did not necessarily surpass it."
+    },
+    {
+     "s": "The scholarship is generous; its one <b>drawback</b> is the bond of two years’ work in a rural school.",
+     "g": "A disadvantage within an attractive package."
+    },
+    {
+     "s": "Mai’s <b>sarcastic</b> ‘Thrilling!’ when the projector failed made even the speaker laugh.",
+     "g": "Approving word, disapproving intent; the antonym is sincere."
+    },
+    {
+     "s": "Pim remains <b>ambivalent</b> about her violin lessons: she loves performing but dreads practising.",
+     "g": "Torn between opposing feelings; not indifferent."
+    },
+    {
+     "s": "Her first novel <b>fell short of</b> the publisher’s bold claims.",
+     "g": "Antonym of live up to."
+    }
+   ]
+  }
+ },
+ "u6v3s2": {
+  "B1": {
+   "key": "Learn the forms: live up to always has both up and to; drawback is countable; sarcasm and ambivalence are the nouns, sarcastic and ambivalent the adjectives, and sarcastically and ambivalently the adverbs.",
+   "body": [
+    "First, find the <strong>part of speech</strong> the gap needs. After <em>her</em>, <em>my</em> or <em>the</em>, you need a noun. After a small word like <em>of</em> or <em>with</em>, you need a noun too. After a verb like <em>said</em> or <em>answered</em>, you often need an adverb. An adverb says how, and it usually ends in <em>-ly</em>. Before a noun, or after <em>is</em> or <em>was</em>, you need an adjective. Then check the meaning.",
+    "<strong>Live up to</strong> is a three-word verb. You need all three words: <em>live</em>, <em>up</em> and <em>to</em>. Only the first word changes: <em>lives up to</em>, <em>lived up to</em>, <em>living up to</em>. Do not drop <em>up</em> or <em>to</em>, and do not change them for other small words. <em>Fail to live up to</em> means it was not as good as expected.",
+    "<strong>Drawback</strong> is a countable noun: one drawback, two drawbacks. It is one word, not two. A drawback is a bad feature that something has: a weak point of a place, a thing or a plan. It stays with the thing; it is not something that happens once.",
+    "The <strong>sarcastic</strong> family: <em>sarcasm</em> is the noun. It is uncountable, so do not add <em>-s</em>. <em>Sarcastic</em> is the adjective: <em>a sarcastic comment</em>. <em>Sarcastically</em> is the adverb: <em>she answered sarcastically</em>. Check the slot first. Then check the meaning: is the speaker saying the opposite of what she means?",
+    "The <strong>ambivalent</strong> family: <em>ambivalence</em> is the noun (mixed feelings). <em>Ambivalent</em> is the adjective. <em>Ambivalently</em> is the adverb. Be careful with <em>ambiguity</em> and <em>ambiguous</em>. They look similar, but they mean having more than one possible meaning, like an unclear sentence. They are not about feelings. And a person who is clearly annoyed is not ambivalent: she has one strong feeling, not two."
+   ],
+   "examples": [
+    {
+     "s": "Did the new phone <b>live up to</b> your expectations?",
+     "g": "Three words: live, up, to."
+    },
+    {
+     "s": "The plan has two <b>drawbacks</b>: it costs a lot and it takes a long time.",
+     "g": "Countable noun, plural."
+    },
+    {
+     "s": "Bow uses <b>sarcasm</b> too often, and it sometimes hurts her friends.",
+     "g": "Noun, uncountable: no -s."
+    },
+    {
+     "s": "Pim’s brother writes his birthday cards <b>sarcastically</b>, so nobody knows if he means them.",
+     "g": "Adverb: it says how he writes."
+    },
+    {
+     "s": "Fah’s <b>ambivalence</b> about the new school bag was clear: she liked the colour but not the size.",
+     "g": "Noun: mixed feelings."
+    }
+   ]
+  },
+  "B2": {
+   "key": "Read the slot: live up to needs both particles, drawback is a countable noun, sarcasm and ambivalence are the nouns, and a verb of speaking takes an adverb such as sarcastically.",
+   "body": [
+    "Form questions are about the slot. A possessive or an article needs a noun; a verb of speaking such as <em>said</em> or <em>replied</em> is usually followed by an adverb of manner; a linking verb such as <em>was</em> or <em>felt</em> takes an adjective. Then check meaning: several options may fit the grammar but not the situation.",
+    "<strong>Live up to</strong> is a three-part phrasal verb, and both particles are fixed: <em>live up to the hype</em>, <em>fail to live up to expectations</em>. Only <em>live</em> changes form (lives, lived, living). Other combinations of <em>live</em> and a particle exist, but they mean different things, so they cannot replace it.",
+    "<strong>Drawback</strong> is countable (one drawback, several drawbacks) and names a disadvantage, a feature of something. It is a lasting feature of a product, place or plan, not an event, and it is written as one word.",
+    "<strong>Sarcasm</strong> (uncountable noun), <strong>sarcastic</strong> (adjective), <strong>sarcastically</strong> (adverb). Use the noun after prepositions and possessives (a note of sarcasm, heavy with sarcasm), the adjective before a noun or after <em>be</em>, and the adverb after a verb of speaking. Meaning check: the speaker uses positive words for a bad situation, and her tone or body language shows she means the opposite.",
+    "<strong>Ambivalence</strong> (noun), <strong>ambivalent</strong> (adjective) and <strong>ambivalently</strong> (adverb) all concern mixed feelings. The look-alike <em>ambiguity</em> (adjective <em>ambiguous</em>) means more than one possible meaning, a property of words, not of feelings. Also check the meaning against the scene: someone clearly annoyed or clearly delighted is not ambivalent."
+   ],
+   "examples": [
+    {
+     "s": "Few school trips <b>live up to</b> the excitement of the night before.",
+     "g": "Both particles stay; only live changes."
+    },
+    {
+     "s": "Pim compared two laptops and found one big <b>drawback</b> in the cheaper one: its dim screen.",
+     "g": "Countable: a drawback, two drawbacks."
+    },
+    {
+     "s": "The columnist is famous for her sharp <b>sarcasm</b>.",
+     "g": "Uncountable noun after a possessive and an adjective."
+    },
+    {
+     "s": "Bow’s cousin reviews films <b>sarcastically</b>, praising the worst ones most.",
+     "g": "Adverb: it says how she does it."
+    },
+    {
+     "s": "Praew’s <b>ambivalence</b> about the scholarship surprised her parents.",
+     "g": "Noun after a possessive: mixed feelings."
+    }
+   ]
+  },
+  "C1": {
+   "key": "Slot and meaning together: live up to keeps both particles, drawback is a countable noun naming a feature, sarcasm and ambivalence are the nouns, and verbs of speaking take manner adverbs such as sarcastically.",
+   "body": [
+    "Identify the word class the slot demands, then confirm sense: possessives and prepositions require nouns, verbs of saying favour manner adverbs, and linking verbs take adjectives. Distractors here are morphological siblings and look-alike compounds, so form and meaning must both agree.",
+    "<strong>Live up to</strong> is a phrasal-prepositional verb whose particles are frozen: <em>live up to</em> a reputation, the hype, one’s name. Only the lexical verb inflects. Other combinations of <em>live</em> and a particle carry unrelated meanings, so substituting either particle produces nonsense or a different verb.",
+    "<strong>Drawback</strong> is countable and denotes a disadvantageous feature. It names a standing weakness of a place, product or plan, a property rather than an incident, and it is a single closed compound.",
+    "The <strong>sarcasm</strong> family distributes cleanly: the uncountable noun after prepositions (a trace of sarcasm, dripping with sarcasm), the adjective attributively or after a linking verb, and the adverb modifying verbs of speaking. Semantically, the cue is incongruity: effusive words in a disappointing situation, often reinforced by tone or gesture.",
+    "<strong>Ambivalence</strong>, <strong>ambivalent</strong> and <strong>ambivalently</strong> concern conflicted feeling. They are distinct from <em>ambiguity</em> and <em>ambiguous</em>, which describe language open to more than one interpretation. And the sense must fit: an unmistakably irritated or delighted speaker is not ambivalent, whatever the grammar allows."
+   ],
+   "examples": [
+    {
+     "s": "Few second albums <b>live up to</b> the first ones that made the band famous.",
+     "g": "Frozen particles; only live inflects."
+    },
+    {
+     "s": "The plan’s chief <b>drawback</b> is its cost, not its timing.",
+     "g": "A standing weakness; countable."
+    },
+    {
+     "s": "<b>Sarcasm</b> rarely survives in emails, where nobody can hear your tone.",
+     "g": "Uncountable noun as a subject."
+    },
+    {
+     "s": "The critic summed up the musical <b>sarcastically</b> as a triumph of volume over talent.",
+     "g": "Manner adverb modifying the verb."
+    },
+    {
+     "s": "Her <b>ambivalence</b> towards the city never quite faded.",
+     "g": "Noun: conflicted feeling; not ambiguity, which concerns meaning."
+    }
+   ]
+  }
+ },
+ "u6v3s3": {
+  "B1": {
+   "key": "In reviews: did not live up to means worse than promised, a drawback is the bad point, sarcastic praise is really a complaint, and an ambivalent reviewer feels two ways.",
+   "body": [
+    "Reviews give good points and bad points. Read the whole review and decide: is the writer happy, unhappy, or both? Then check the facts. Sometimes the words sound happy, but the facts are bad.",
+    "<strong>Live up to</strong> compares a promise with the real thing. The promise can be photos, an ad, a description or what other people say. If the real thing was as good as the promise, it <em>lived up to</em> it. If it was worse, it <em>did not live up to</em> it. Then the writer is disappointed, because the promise was bigger than the real thing.",
+    "A <strong>drawback</strong> is the bad point in a review. Many reviews praise first, then say <em>the only drawback is</em> or <em>the biggest drawback is</em>. A drawback is a feature: a part of the place or thing that stays the same. It is not a sudden event. It is always a complaint, never praise.",
+    "<strong>Sarcastic</strong> words sound like praise, but they mean the opposite. Check the facts. If the soup was cold and salty and the writer says <em>What a wonderful dinner</em>, she is sarcastic. Real, sincere praise is <strong>complimentary</strong>. Sarcastic praise is really a complaint.",
+    "<strong>Ambivalent</strong> describes a reviewer with two opposite feelings: she loves one part and dislikes another, so she cannot decide. It is about a person’s <em>feelings</em>. A drawback is about a <em>thing</em>. So a person feels ambivalent, but a place has a drawback."
+   ],
+   "examples": [
+    {
+     "s": "Review: The dolphin tour did not <b>live up to</b> the guide’s promises. We saw only one dolphin, far away.",
+     "g": "Not as good as the promise."
+    },
+    {
+     "s": "Review: The <b>drawback</b> of this condo is its tiny kitchen.",
+     "g": "A bad feature of the place."
+    },
+    {
+     "s": "Review title: ‘Thanks for the free mosquitoes.’ The writer is being <b>sarcastic</b>.",
+     "g": "Polite words, unhappy meaning."
+    },
+    {
+     "s": "Bow felt <b>ambivalent</b> after her day at the water park: amazing slides, endless crowds.",
+     "g": "Two opposite feelings."
+    }
+   ]
+  },
+  "B2": {
+   "key": "Reviews test direction: failing to live up to a promise means disappointment, a drawback is a weak feature, sarcastic praise is criticism, and an ambivalent reviewer is pulled both ways.",
+   "body": [
+    "In reviews, separate words from facts. Decide the writer’s overall attitude, positive, negative or mixed, from what actually happened, then choose the word that names it. Praise words describing a bad experience are a warning sign.",
+    "<strong>Live up to</strong> compares reality with a promise or expectation: photos, an ad, a description, a reputation, other people’s reviews. The thing being judged is the subject; the promise is the object. <em>Did not live up to</em> means reality was worse; <em>lived up to</em> means it matched. In paraphrase questions, look for the sentence with the same direction, not just the same words.",
+    "A <strong>drawback</strong> is the weak feature in an otherwise positive review: <em>the one big drawback</em>, <em>the main drawback</em>. It is a lasting feature of the place or product, not a sudden event, and it is a complaint, never praise.",
+    "<strong>Sarcastic</strong> comments use positive words to mean something negative. The test is a clash: a disaster described as wonderful. Real praise is <strong>complimentary</strong> and sincere; sarcastic praise is mocking. Do not read sarcasm as positive just because the words are positive.",
+    "<strong>Ambivalent</strong> describes a person with mixed feelings, typically shown by a pair: love one thing, dislike another. It belongs to people, not places: a person is ambivalent (or feels ambivalence), whereas a place or product has a drawback."
+   ],
+   "examples": [
+    {
+     "s": "Review: The ‘quiet location’ was next to a nightclub; the flat did not <b>live up to</b> its listing.",
+     "g": "Reality was worse than the promise."
+    },
+    {
+     "s": "Review: Lovely exhibits, but there is nowhere to sit, and for tired legs it is a serious <b>drawback</b>.",
+     "g": "A lasting weak feature."
+    },
+    {
+     "s": "Review: ‘So kind of the shop to send my T-shirt in the wrong size,’ Bow wrote, in a <b>sarcastic</b> tone.",
+     "g": "Positive words, negative facts: mocking."
+    },
+    {
+     "s": "Hana sounded <b>ambivalent</b> about the camp: she adored the hikes but dreaded the insects.",
+     "g": "Mixed feelings belong to people."
+    }
+   ]
+  },
+  "C1": {
+   "key": "Review vocabulary turns on evaluative direction: live up to measures reality against a promise, drawback marks the weak feature, sarcastic inverts praise into criticism, and ambivalent records feelings pulling both ways.",
+   "body": [
+    "Review items reward reading for stance. Establish what the reviewer actually experienced, infer the attitude from those facts, and only then match it to a word; surface positivity is not evidence where the facts contradict it.",
+    "<strong>Live up to</strong> sets the judged item (subject) against a benchmark (object): its listing, its photographs, its reputation, earlier reviews. The affirmative means parity; the negative means disappointment. Paraphrase items therefore hinge on polarity and on a comparison of quality, so check that a candidate sentence says the same thing about how good the item was.",
+    "A <strong>drawback</strong> is a standing feature that weighs against an otherwise favourable assessment; it is a property, not an incident, and it is necessarily negative. Reviews often concede strengths before naming it: <em>the one big drawback</em>, <em>the main drawback</em>.",
+    "<strong>Sarcastic</strong> remarks invert polarity: approving words, disapproving intent. The cue is a clash between the language and the situation. Distinguish them from genuinely <strong>complimentary</strong> language, which is sincere praise.",
+    "<strong>Ambivalent</strong> attributes conflicted feeling to a person: delight in one aspect, dismay at another, with no settled verdict. It is a mental state, so it cannot describe a feature of a place; a venue has drawbacks, whereas its visitors may feel ambivalent."
+   ],
+   "examples": [
+    {
+     "s": "Review: Billed as ‘a hidden gem’, the restaurant failed to <b>live up to</b> its listing; the only hidden thing was the flavour.",
+     "g": "Negative polarity: disappointment against a benchmark."
+    },
+    {
+     "s": "Review: Fast connection, good coffee, no quiet room; that last point is a serious <b>drawback</b> in a co-working space.",
+     "g": "A standing feature counting against the place."
+    },
+    {
+     "s": "Review: One visitor called the car park that blocks the sea view ‘a thrilling extra’, which is clearly <b>sarcastic</b>.",
+     "g": "Approving words, disapproving intent."
+    },
+    {
+     "s": "Critics remain <b>ambivalent</b> about the new waterfront: lively by night, lifeless by day.",
+     "g": "Conflicted feeling attributed to people."
     }
    ]
   }

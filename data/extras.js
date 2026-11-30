@@ -2145,29 +2145,6 @@ window.EXTRAS = {
      "answer": 3
     },
     {
-     "id": "U6-CH-018",
-     "tag": "cp-form",
-     "level": "C1",
-     "why": "The wind did it to the owners' roofs: had + object + V3. 'Were blown off their roofs' means the owners flew off.",
-     "hint": "What happened to the roofs, and who or what caused it?",
-     "fb": [
-      "This makes the owners the doers.",
-      "Correct: a bad experience caused by the wind: have + object + V3.",
-      "Past perfect: the owners blew the roofs off themselves.",
-      "This says the owners themselves flew off their roofs."
-     ],
-     "lesson": 13,
-     "type": "cloze",
-     "stem": "Several stall owners at the night market ____ during the storm last night.",
-     "options": [
-      "blew their roofs off",
-      "had their roofs blown off",
-      "had blown off their roofs",
-      "were blown off their roofs"
-     ],
-     "answer": 1
-    },
-    {
      "id": "U6-SP-005",
      "tag": "reduced-relative",
      "level": "B2",

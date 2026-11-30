@@ -63,7 +63,7 @@ var U6C = {
               { s: 'You can <b>get your keys copied</b> while you wait.', g: 'get means the same as have, a little more informal.' },
               { s: 'They <b>had the invitations designed by a famous artist</b>.', g: 'by + the doer only when you need to say who.' }
             ] } },
-        { id: 'u6c1s3', name: 'Something bad happened to her thing: had her bag stolen', cefr: 'B1+', items: [],
+        { id: 'u6c1s3', name: 'Something bad happened to her thing: had her kite torn', cefr: 'B1+', items: [],
           theory: {
             key: 'The same pattern also reports a bad experience: have + her thing + V3 means something was done to her thing, and she did not want it.',
             body: [

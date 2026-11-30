@@ -1,0 +1,660 @@
+{
+ "_note": "Unit 6 v2 placement by item id (tools/build-u6v2.js). Vocab ids U6v2-NV-* are the 30 Nov 2026 portal items (Data/U6v2-portal-new-vocab.json).",
+ "modules": {
+  "u6x1s1": [
+   "U6v2-BKA-06",
+   "U6v2-BKA-36",
+   "U6v2-BKA-41",
+   "U6v2-BKB-13",
+   "U6v2-BKB-43",
+   "U6v2-BKB-46",
+   "U6v2-BKM-25",
+   "U6v2-VO-011",
+   "U6v2-VO-013",
+   "U6v2-VO-014",
+   "U6v2-VF-011",
+   "U6v2-VF-013",
+   "U6v2-VF-014",
+   "U6v2-VG-011"
+  ],
+  "u6x1s2": [
+   "U6v2-BKA-38",
+   "U6v2-BKB-18",
+   "U6v2-BKB-37",
+   "U6v2-BKB-40",
+   "U6v2-BKM-26",
+   "U6v2-VO-004",
+   "U6v2-VO-006",
+   "U6v2-VF-004",
+   "U6v2-VF-006"
+  ],
+  "u6x1s3": [
+   "U6v2-BKA-12",
+   "U6v2-BKA-46",
+   "U6v2-BKB-29",
+   "U6v2-BKM-10",
+   "U6v2-BKM-33",
+   "U6v2-VO-009",
+   "U6v2-VO-010",
+   "U6v2-VF-009",
+   "U6v2-VF-010"
+  ],
+  "u6v1s1": [
+   "U6v2-VO-001",
+   "U6v2-VO-002",
+   "U6v2-NV-01",
+   "U6v2-BKA-02",
+   "U6v2-BKA-14"
+  ],
+  "u6v1s2": [
+   "U6v2-VF-001",
+   "U6v2-VF-002",
+   "U6v2-NV-05",
+   "U6v2-NV-11",
+   "U6v2-NV-14",
+   "U6v2-NV-16"
+  ],
+  "u6v1s3": [
+   "U6v2-VG-001",
+   "U6v2-VG-002",
+   "U6v2-NV-08",
+   "U6v2-NV-12",
+   "U6v2-NV-18"
+  ],
+  "u6v2s1": [
+   "U6v2-VO-003",
+   "U6v2-VO-008",
+   "U6v2-VO-007",
+   "U6v2-BKA-10",
+   "U6v2-BKA-18"
+  ],
+  "u6v2s2": [
+   "U6v2-VF-003",
+   "U6v2-NV-20",
+   "U6v2-VF-007",
+   "U6v2-NV-15",
+   "U6v2-VF-008"
+  ],
+  "u6v2s3": [
+   "U6v2-NV-19",
+   "U6v2-VG-008",
+   "U6v2-VG-007",
+   "U6v2-VG-003",
+   "U6v2-NV-22"
+  ],
+  "u6v3s1": [
+   "U6v2-VO-015",
+   "U6v2-NV-27",
+   "U6v2-VO-005",
+   "U6v2-VO-012",
+   "U6v2-BKA-20",
+   "U6v2-BKB-15",
+   "U6v2-BKM-50"
+  ],
+  "u6v3s2": [
+   "U6v2-VF-015",
+   "U6v2-NV-29",
+   "U6v2-VF-005",
+   "U6v2-VF-012",
+   "U6v2-NV-36",
+   "U6v2-NV-35"
+  ],
+  "u6v3s3": [
+   "U6v2-VG-015",
+   "U6v2-NV-31",
+   "U6v2-VG-005",
+   "U6v2-VG-012",
+   "U6v2-CM-011"
+  ],
+  "u6c1s1": [
+   "U6v2-CH-004",
+   "U6v2-CH-012",
+   "U6v2-CH-020",
+   "U6v2-BKA-04",
+   "U6v2-NEW-N01"
+  ],
+  "u6c1s2": [
+   "U6v2-CH-002",
+   "U6v2-CH-003",
+   "U6v2-CH-010",
+   "U6v2-CH-024",
+   "U6v2-CP-008",
+   "U6v2-NEW-N26"
+  ],
+  "u6c1s3": [
+   "U6v2-NEW-N13",
+   "U6v2-NEW-N39",
+   "U6v2-TC-B2"
+  ],
+  "u6c2s1": [
+   "U6v2-BKA-43",
+   "U6v2-BKM-11",
+   "U6v2-NEW-N10",
+   "U6v2-CH-015"
+  ],
+  "u6c2s2": [
+   "U6v2-CH-006",
+   "U6v2-CH-016",
+   "U6v2-CV-001",
+   "U6v2-BKA-08",
+   "U6v2-NEW-N09"
+  ],
+  "u6c2s3": [
+   "U6v2-CH-009",
+   "U6v2-NEW-N11",
+   "U6v2-BKA-09",
+   "U6v2-NEW-N12"
+  ],
+  "u6c3s1": [
+   "U6v2-CH-021",
+   "U6v2-CH-023",
+   "U6v2-NEW-N22",
+   "U6v2-NEW-N03"
+  ],
+  "u6c3s2": [
+   "U6v2-NEW-N28",
+   "U6v2-NEW-N17",
+   "U6v2-NEW-N34",
+   "U6v2-BKA-40"
+  ],
+  "u6c3s3": [
+   "U6v2-CH-025",
+   "U6v2-CH-028",
+   "U6v2-NEW-N38"
+  ]
+ },
+ "checks": {
+  "u6c1": [
+   "U6v2-NEW-N31",
+   "U6v2-TC-A1",
+   "U6v2-NEW-N33",
+   "U6v2-BKA-11",
+   "U6v2-NEW-N35",
+   "U6v2-BKA-30"
+  ],
+  "u6c2": [
+   "U6v2-CH-026",
+   "U6v2-NEW-N07",
+   "U6v2-NEW-N41",
+   "U6v2-NEW-N23"
+  ],
+  "u6c3": [
+   "U6v2-BKA-33",
+   "U6v2-BKB-02",
+   "U6v2-BKB-16",
+   "U6v2-BKM-34"
+  ],
+  "u6x1": [
+   "U6v2-VG-013",
+   "U6v2-VG-014",
+   "U6v2-VG-004",
+   "U6v2-VG-006",
+   "U6v2-VG-009",
+   "U6v2-VG-010"
+  ],
+  "u6v1": [
+   "U6v2-BKB-25",
+   "U6v2-BKB-20",
+   "U6v2-NV-03",
+   "U6v2-NV-13",
+   "U6v2-BKM-12",
+   "U6v2-NV-04"
+  ],
+  "u6v2": [
+   "U6v2-BKB-45",
+   "U6v2-BKB-47",
+   "U6v2-BKB-26",
+   "U6v2-NV-17",
+   "U6v2-NV-21",
+   "U6v2-NV-25"
+  ],
+  "u6v3": [
+   "U6v2-BKB-01",
+   "U6v2-NV-33",
+   "U6v2-BKA-24",
+   "U6v2-BKA-05",
+   "U6v2-BKM-17",
+   "U6v2-BKB-19"
+  ]
+ },
+ "papers": {
+  "triage": [
+   "U6v2-NEW-N30",
+   "U6v2-NV-02",
+   "U6v2-EI-001",
+   "U6v2-NV-07",
+   "U6v2-BKA-32",
+   "U6v2-NV-09",
+   "U6v2-CH-014",
+   "U6v2-BKA-45",
+   "U6v2-NEW-N05",
+   "U6v2-NV-23",
+   "U6v2-EI-003",
+   "U6v2-NV-24",
+   "U6v2-NEW-N36",
+   "U6v2-NV-28",
+   "U6v2-NEW-N20",
+   "U6v2-NV-30",
+   "U6v2-NEW-N29",
+   "U6v2-NV-32"
+  ],
+  "check": {
+   "vocab": [
+    "U6v2-NV-10",
+    "U6v2-NV-06",
+    "U6v2-NV-26",
+    "U6v2-BKM-46",
+    "U6v2-NV-34"
+   ],
+   "cloze": [
+    "U6v2-CH-005",
+    "U6v2-CH-007",
+    "U6v2-CH-008",
+    "U6v2-CH-013",
+    "U6v2-CH-022"
+   ],
+   "errorid": [
+    "U6v2-BKA-15",
+    "U6v2-BKA-21",
+    "U6v2-EI-015",
+    "U6v2-BKA-28",
+    "U6v2-NEW-N15"
+   ],
+   "closest": [
+    "U6v2-CM-002",
+    "U6v2-CM-010",
+    "U6v2-NEW-N37",
+    "U6v2-CM-001",
+    "U6v2-NEW-N14"
+   ]
+  }
+ },
+ "examples": {
+  "u6v1s1": [
+   {
+    "s": "<b>amenities</b> (plural noun)",
+    "g": "useful things a place offers, such as a pool or Wi-Fi."
+   },
+   {
+    "s": "<b>complimentary</b> (adjective)",
+    "g": "free; provided by a business at no extra cost."
+   },
+   {
+    "s": "<b>eligible</b> (adjective)",
+    "g": "allowed to get or do something because you fit the rules."
+   }
+  ],
+  "u6v1s2": [
+   {
+    "s": "<b>amenities</b> (plural noun)",
+    "g": "useful things a place offers, such as a pool or Wi-Fi."
+   },
+   {
+    "s": "<b>complimentary</b> (adjective)",
+    "g": "free; provided by a business at no extra cost."
+   },
+   {
+    "s": "<b>eligible</b> (adjective)",
+    "g": "allowed to get or do something because you fit the rules."
+   }
+  ],
+  "u6v1s3": [
+   {
+    "s": "<b>amenities</b> (plural noun)",
+    "g": "useful things a place offers, such as a pool or Wi-Fi."
+   },
+   {
+    "s": "<b>complimentary</b> (adjective)",
+    "g": "free; provided by a business at no extra cost."
+   },
+   {
+    "s": "<b>eligible</b> (adjective)",
+    "g": "allowed to get or do something because you fit the rules."
+   }
+  ],
+  "u6v2s1": [
+   {
+    "s": "<b>hospitality</b> (uncountable noun)",
+    "g": "friendly, generous care for guests or visitors."
+   },
+   {
+    "s": "<b>etiquette</b> (uncountable noun)",
+    "g": "the accepted way to behave politely in a place or situation."
+   },
+   {
+    "s": "<b>heritage</b> (uncountable noun)",
+    "g": "old buildings, traditions and culture that a country keeps."
+   }
+  ],
+  "u6v2s2": [
+   {
+    "s": "<b>hospitality</b> (uncountable noun)",
+    "g": "friendly, generous care for guests or visitors."
+   },
+   {
+    "s": "<b>etiquette</b> (uncountable noun)",
+    "g": "the accepted way to behave politely in a place or situation."
+   },
+   {
+    "s": "<b>heritage</b> (uncountable noun)",
+    "g": "old buildings, traditions and culture that a country keeps."
+   }
+  ],
+  "u6v2s3": [
+   {
+    "s": "<b>hospitality</b> (uncountable noun)",
+    "g": "friendly, generous care for guests or visitors."
+   },
+   {
+    "s": "<b>etiquette</b> (uncountable noun)",
+    "g": "the accepted way to behave politely in a place or situation."
+   },
+   {
+    "s": "<b>heritage</b> (uncountable noun)",
+    "g": "old buildings, traditions and culture that a country keeps."
+   }
+  ],
+  "u6v3s1": [
+   {
+    "s": "<b>live up to</b> (phrasal verb)",
+    "g": "match what people expected or were promised."
+   },
+   {
+    "s": "<b>drawback</b> (countable noun)",
+    "g": "a disadvantage; a problem that makes something less good."
+   },
+   {
+    "s": "<b>sarcastic</b> (adjective)",
+    "g": "saying one thing but meaning the opposite, to mock someone."
+   },
+   {
+    "s": "<b>ambivalent</b> (adjective)",
+    "g": "having two opposite feelings about something at once."
+   }
+  ],
+  "u6v3s2": [
+   {
+    "s": "<b>live up to</b> (phrasal verb)",
+    "g": "match what people expected or were promised."
+   },
+   {
+    "s": "<b>drawback</b> (countable noun)",
+    "g": "a disadvantage; a problem that makes something less good."
+   },
+   {
+    "s": "<b>sarcastic</b> (adjective)",
+    "g": "saying one thing but meaning the opposite, to mock someone."
+   },
+   {
+    "s": "<b>ambivalent</b> (adjective)",
+    "g": "having two opposite feelings about something at once."
+   }
+  ],
+  "u6v3s3": [
+   {
+    "s": "<b>live up to</b> (phrasal verb)",
+    "g": "match what people expected or were promised."
+   },
+   {
+    "s": "<b>drawback</b> (countable noun)",
+    "g": "a disadvantage; a problem that makes something less good."
+   },
+   {
+    "s": "<b>sarcastic</b> (adjective)",
+    "g": "saying one thing but meaning the opposite, to mock someone."
+   },
+   {
+    "s": "<b>ambivalent</b> (adjective)",
+    "g": "having two opposite feelings about something at once."
+   }
+  ]
+ },
+ "theory": {
+  "u6x1s1": {
+   "key": "Practice only (not on the Unit 6 test): courteous, attire, cater to.",
+   "body": [
+    "<em>courteous</em> (adjective): polite and respectful, especially to customers or guests. Do not confuse it with courageous (brave). The noun is courtesy, and <em>courtesy of the hotel</em> means provided free by the hotel.",
+    "<em>attire</em> (uncountable noun, formal): clothes, especially for a formal or special occasion. Uncountable: no <em>an attire</em> or <em>attires</em>. It is a formal, written word found on signs, invitations and dress codes; in everyday talk say clothes. It is a noun, so <em>formal attire</em>, not <em>formally attire</em>.",
+    "<em>cater to</em> (phrasal verb): give a particular group what they want or need. Needs its preposition: cater to (or for) tourists, not <em>cater tourists</em> or <em>cater with tourists</em>. The subject is the business and the object is the customer group. It does not mean <em>care for</em> or <em>take care of</em> a person."
+   ],
+   "simple": [
+    "Say it. Give the meaning. Use it in one sentence."
+   ],
+   "examples": [
+    {
+     "s": "<b>courteous</b>",
+     "g": "The van driver was courteous and carried my grandmother's bag to the door."
+    },
+    {
+     "s": "<b>attire</b>",
+     "g": "Dress code: smart casual attire. Sleeveless tops are not permitted in the dining room."
+    },
+    {
+     "s": "<b>cater to</b>",
+     "g": "The new food court caters to Muslim visitors, with a halal kitchen and a prayer room."
+    }
+   ]
+  },
+  "u6x1s2": {
+   "key": "Practice only (not on the Unit 6 test): nostalgic, skeptical.",
+   "body": [
+    "<em>nostalgic</em> (adjective): happy and a little sad when remembering the past. Nostalgic means warm feelings about the past; it is not homesick (missing home now) and not old-fashioned (out of date). It describes a person’s feeling or the thing that causes it. The noun is nostalgia.",
+    "<em>skeptical</em> (adjective): doubting that something is true or will work. A skeptical reader doubts a claim. It is not critical (states faults), not suspicious (thinks someone has done wrong), not cynical (believes people act only for themselves). Spelling: the syllabus uses skeptical; British texts usually print sceptical. Both are correct."
+   ],
+   "simple": [
+    "Say it. Give the meaning. Use it in one sentence."
+   ],
+   "examples": [
+    {
+     "s": "<b>nostalgic</b>",
+     "g": "Customers feel nostalgic for the 1980s among the café's retro decor and old Thai film posters."
+    },
+    {
+     "s": "<b>skeptical</b>",
+     "g": "Pim was skeptical about the advert's promise of 'fluent English in thirty days'."
+    }
+   ]
+  },
+  "u6x1s3": {
+   "key": "Practice only (not on the Unit 6 test): bespoke, gig economy.",
+   "body": [
+    "<em>bespoke</em> (adjective): made to one customer's own order. It does not mean expensive or luxurious in itself; it means made to order. Opposites: ready-made, off-the-peg. Nothing to do with <em>be spoken</em>.",
+    "<em>gig economy</em> (noun, always with the): a job market of short, freelance jobs, often through apps. A gig can be a concert, but the gig economy is about work, not music. Always with the: <em>the gig economy</em>."
+   ],
+   "simple": [
+    "Say it. Give the meaning. Use it in one sentence."
+   ],
+   "examples": [
+    {
+     "s": "<b>bespoke</b>",
+     "g": "The agency designs bespoke honeymoon trips, so no two itineraries are the same."
+    },
+    {
+     "s": "<b>gig economy</b>",
+     "g": "My aunt joined the gig economy as a freelance tour guide and takes bookings through an app."
+    }
+   ]
+  }
+ },
+ "tags": {
+  "U6v2-CH-005": "cp-experience",
+  "U6v2-CH-007": "cp-tense",
+  "U6v2-CH-008": "cp-dosupport",
+  "U6v2-CH-013": "cp-ads",
+  "U6v2-CH-014": "cp-tense",
+  "U6v2-CH-022": "cp-vs-perfect",
+  "U6v2-CH-026": "cp-tense",
+  "U6v2-EI-001": "cp-form",
+  "U6v2-EI-003": "cp-dosupport",
+  "U6v2-EI-015": "cp-thing",
+  "U6v2-CM-001": "cp-who",
+  "U6v2-CM-002": "cp-experience",
+  "U6v2-CM-010": "cp-modal",
+  "U6v2-TC-A1": "cp-form",
+  "U6v2-BKA-11": "cp-form",
+  "U6v2-BKA-15": "cp-tense",
+  "U6v2-BKA-21": "cp-dosupport",
+  "U6v2-BKA-28": "cp-form",
+  "U6v2-BKA-30": "cp-form",
+  "U6v2-BKA-33": "cp-form",
+  "U6v2-BKB-02": "cp-form",
+  "U6v2-BKB-16": "cp-form",
+  "U6v2-BKM-34": "cp-form",
+  "U6v2-NEW-N05": "cp-modal",
+  "U6v2-NEW-N07": "cp-modal",
+  "U6v2-NEW-N23": "cp-modal",
+  "U6v2-NEW-N26": "cp-form",
+  "U6v2-NEW-N15": "cp-experience",
+  "U6v2-NEW-N19": "cp-form",
+  "U6v2-NEW-N30": "cp-who",
+  "U6v2-NEW-N31": "cp-who",
+  "U6v2-NEW-N33": "cp-who",
+  "U6v2-NEW-N35": "cp-who",
+  "U6v2-NEW-N36": "cp-vs-perfect",
+  "U6v2-NEW-N37": "cp-vs-perfect",
+  "U6v2-NEW-N41": "cp-dosupport",
+  "U6v2-CH-004": "cp-who",
+  "U6v2-CH-012": "cp-who",
+  "U6v2-CH-020": "cp-who",
+  "U6v2-BKA-04": "cp-who",
+  "U6v2-NEW-N01": "cp-who",
+  "U6v2-CH-002": "cp-form",
+  "U6v2-CH-003": "cp-form",
+  "U6v2-CH-010": "cp-form",
+  "U6v2-CH-024": "cp-form",
+  "U6v2-CP-008": "cp-form",
+  "U6v2-NEW-N13": "cp-experience",
+  "U6v2-NEW-N39": "cp-experience",
+  "U6v2-TC-B2": "cp-experience",
+  "U6v2-BKA-43": "cp-tense",
+  "U6v2-BKM-11": "cp-tense",
+  "U6v2-NEW-N10": "cp-tense",
+  "U6v2-CH-015": "cp-tense",
+  "U6v2-CH-006": "cp-modal",
+  "U6v2-CH-016": "cp-modal",
+  "U6v2-CV-001": "cp-modal",
+  "U6v2-BKA-08": "cp-modal",
+  "U6v2-NEW-N09": "cp-modal",
+  "U6v2-CH-009": "cp-dosupport",
+  "U6v2-NEW-N11": "cp-dosupport",
+  "U6v2-BKA-09": "cp-dosupport",
+  "U6v2-NEW-N12": "cp-dosupport",
+  "U6v2-CH-021": "cp-vs-perfect",
+  "U6v2-CH-023": "cp-vs-perfect",
+  "U6v2-NEW-N22": "cp-vs-perfect",
+  "U6v2-NEW-N03": "cp-vs-perfect",
+  "U6v2-NEW-N28": "cp-thing",
+  "U6v2-NEW-N17": "cp-thing",
+  "U6v2-NEW-N34": "cp-thing",
+  "U6v2-BKA-40": "cp-thing",
+  "U6v2-CH-025": "cp-ads",
+  "U6v2-CH-028": "cp-ads",
+  "U6v2-NEW-N38": "cp-ads",
+  "U6v2-NEW-N29": "cp-ads",
+  "U6v2-BKA-32": "cp-experience",
+  "U6v2-NEW-N20": "cp-thing",
+  "U6v2-NEW-N14": "cp-ads",
+  "U6v2-VO-001": "u6v-ad-meaning",
+  "U6v2-VO-002": "u6v-ad-meaning",
+  "U6v2-NV-01": "u6v-ad-meaning",
+  "U6v2-BKA-02": "u6v-ad-meaning",
+  "U6v2-BKA-14": "u6v-ad-meaning",
+  "U6v2-VF-001": "u6v-ad-family",
+  "U6v2-VF-002": "u6v-ad-family",
+  "U6v2-NV-05": "u6v-ad-family",
+  "U6v2-NV-11": "u6v-ad-family",
+  "U6v2-NV-14": "u6v-ad-family",
+  "U6v2-NV-16": "u6v-ad-family",
+  "U6v2-VG-001": "u6v-ad-context",
+  "U6v2-VG-002": "u6v-ad-context",
+  "U6v2-NV-08": "u6v-ad-context",
+  "U6v2-NV-12": "u6v-ad-context",
+  "U6v2-NV-18": "u6v-ad-context",
+  "U6v2-VO-003": "u6v-host-meaning",
+  "U6v2-VO-008": "u6v-host-meaning",
+  "U6v2-VO-007": "u6v-host-meaning",
+  "U6v2-BKA-10": "u6v-host-meaning",
+  "U6v2-BKA-18": "u6v-host-meaning",
+  "U6v2-VF-003": "u6v-host-family",
+  "U6v2-NV-20": "u6v-host-family",
+  "U6v2-VF-007": "u6v-host-family",
+  "U6v2-NV-15": "u6v-host-family",
+  "U6v2-VF-008": "u6v-host-family",
+  "U6v2-NV-19": "u6v-host-context",
+  "U6v2-VG-008": "u6v-host-context",
+  "U6v2-VG-007": "u6v-host-context",
+  "U6v2-VG-003": "u6v-host-context",
+  "U6v2-NV-22": "u6v-host-context",
+  "U6v2-VO-015": "u6v-review-meaning",
+  "U6v2-NV-27": "u6v-review-meaning",
+  "U6v2-VO-005": "u6v-review-meaning",
+  "U6v2-VO-012": "u6v-review-meaning",
+  "U6v2-BKA-20": "u6v-review-meaning",
+  "U6v2-BKB-15": "u6v-review-meaning",
+  "U6v2-BKM-50": "u6v-review-meaning",
+  "U6v2-VF-015": "u6v-review-family",
+  "U6v2-NV-29": "u6v-review-family",
+  "U6v2-VF-005": "u6v-review-family",
+  "U6v2-VF-012": "u6v-review-family",
+  "U6v2-NV-36": "u6v-review-family",
+  "U6v2-NV-35": "u6v-review-family",
+  "U6v2-VG-015": "u6v-review-context",
+  "U6v2-NV-31": "u6v-review-context",
+  "U6v2-VG-005": "u6v-review-context",
+  "U6v2-VG-012": "u6v-review-context",
+  "U6v2-CM-011": "u6v-review-context",
+  "U6v2-BKM-17": "u6v-review-meaning",
+  "U6v2-NV-13": "u6v-ad-context",
+  "U6v2-NV-26": "u6v-host-context",
+  "U6v2-NV-07": "u6v-ad-family",
+  "U6v2-BKB-25": "u6v-ad-meaning",
+  "U6v2-NV-33": "u6v-review-context",
+  "U6v2-NV-03": "u6v-ad-meaning",
+  "U6v2-BKB-19": "u6v-review-meaning",
+  "U6v2-NV-10": "u6v-ad-context",
+  "U6v2-NV-02": "u6v-ad-meaning",
+  "U6v2-NV-17": "u6v-host-family",
+  "U6v2-BKM-46": "u6v-host-meaning",
+  "U6v2-BKA-45": "u6v-host-meaning",
+  "U6v2-BKB-01": "u6v-review-meaning",
+  "U6v2-NV-23": "u6v-host-family",
+  "U6v2-NV-34": "u6v-review-context",
+  "U6v2-BKM-12": "u6v-ad-meaning",
+  "U6v2-NV-30": "u6v-review-family",
+  "U6v2-NV-28": "u6v-review-meaning",
+  "U6v2-BKA-24": "u6v-review-meaning",
+  "U6v2-NV-09": "u6v-ad-context",
+  "U6v2-NV-21": "u6v-host-context",
+  "U6v2-NV-24": "u6v-host-context",
+  "U6v2-BKB-47": "u6v-host-meaning",
+  "U6v2-NV-32": "u6v-review-context",
+  "U6v2-BKB-20": "u6v-ad-meaning",
+  "U6v2-NV-25": "u6v-host-family",
+  "U6v2-BKB-45": "u6v-host-meaning",
+  "U6v2-BKB-26": "u6v-host-meaning",
+  "U6v2-NV-04": "u6v-ad-meaning",
+  "U6v2-BKA-05": "u6v-review-meaning",
+  "U6v2-NV-06": "u6v-ad-family"
+ },
+ "_dropped": [
+  "U6v2-BKA-19",
+  "U6v2-BKA-39",
+  "U6v2-BKM-07",
+  "U6v2-CH-001",
+  "U6v2-CH-018",
+  "U6v2-EI-002",
+  "U6v2-EI-011",
+  "U6v2-NEW-N02",
+  "U6v2-NEW-N04",
+  "U6v2-NEW-N06",
+  "U6v2-NEW-N08",
+  "U6v2-NEW-N16",
+  "U6v2-NEW-N18",
+  "U6v2-NEW-N21",
+  "U6v2-NEW-N24",
+  "U6v2-NEW-N25",
+  "U6v2-NEW-N27",
+  "U6v2-NEW-N32",
+  "U6v2-NEW-N40"
+ ]
+}

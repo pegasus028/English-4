@@ -45,12 +45,17 @@
      item id answer "which topic, which level, which sub-topic?" */
   var BANK = {}, SUBS = {}, LEVELS = {}, TOPIC_OF = {}, LEVEL_OF = {}, MOCK_OF = {};
   var ALL_LEVELS = [];
+  /* A stage marked extra:true (Unit 6 extra, 30 Nov 2026) is indexed so its
+     modules play, but it is out of scope: it never counts towards readiness,
+     checks, ranks or awards, and the drills do not pull from it. */
+  var EXTRA_TOPIC = {};
 
   C.TOPICS.forEach(function (t) {
+    if (t.extra) EXTRA_TOPIC[t.id] = 1;
     t.levels.forEach(function (lv) {
       lv.topicId = t.id;
       LEVELS[lv.id] = lv;
-      ALL_LEVELS.push(lv);
+      if (!t.extra) ALL_LEVELS.push(lv);
       lv.subs.forEach(function (s) {
         s.levelId = lv.id; s.topicId = t.id;
         SUBS[s.id] = s;
@@ -87,6 +92,7 @@
     var count = {};
     C.TOPICS.forEach(function (t) {
       t.levels.forEach(function (lv) {
+        if (t.extra) return;
         lv.subs.forEach(function (sb) {
           sb.items.forEach(function (it) {
             if (!it.tag) return;
@@ -123,9 +129,12 @@
      count of distinct rules they have answered at least one question about.
      With a day and a half left this is the number that matters, far more than
      any score \u2014 a rule never met is a rule that cannot be recognised. */
+  var SCOPE_TAGS = {};
+  Object.keys(BANK).forEach(function (id) { if (!EXTRA_TOPIC[TOPIC_OF[id]] && BANK[id].tag) SCOPE_TAGS[BANK[id].tag] = 1; });
   function tagsCovered(p) {
     var seen = 0, total = 0;
     Object.keys(C.REMEDIATION).forEach(function (tag) {
+      if (!SCOPE_TAGS[tag]) return;
       total++;
       var st = p.stats && p.stats.byTag && p.stats.byTag[tag];
       /* Answered correctly at least once. Merely meeting a rule and getting
@@ -143,7 +152,7 @@
     var byTag = (p.stats && p.stats.byTag) || {};
     var fresh = [], shaky = [], rest = [];
     Object.keys(BANK).forEach(function (id) {
-      if (MOCK_OF[id]) return;
+      if (MOCK_OF[id] || EXTRA_TOPIC[TOPIC_OF[id]]) return;
       var it = BANK[id], st = byTag[it.tag];
       if (!st || !st.a) fresh.push(id);
       else if (st.c / st.a < 0.7) shaky.push(id);
@@ -180,13 +189,13 @@
       });
     }
 
-    take(Progress.dueReview(p));
+    take(Progress.dueReview(p).filter(function (id) { return !EXTRA_TOPIC[TOPIC_OF[id]]; }));
 
     var weak = Progress.weakTags(p, 6).map(function (w) { return w.tag; });
     if (picked.length < n && weak.length) {
       var byWeak = [];
       Object.keys(BANK).forEach(function (id) {
-        if (MOCK_OF[id]) return;
+        if (MOCK_OF[id] || EXTRA_TOPIC[TOPIC_OF[id]]) return;
         if (weak.indexOf(BANK[id].tag) >= 0) byWeak.push(id);
       });
       take(byWeak);
@@ -207,7 +216,7 @@
     }
 
     if (picked.length < n) {
-      var rest = Object.keys(BANK).filter(function (id) { return !MOCK_OF[id]; });
+      var rest = Object.keys(BANK).filter(function (id) { return !MOCK_OF[id] && !EXTRA_TOPIC[TOPIC_OF[id]]; });
       take(rest);
     }
 
@@ -1075,7 +1084,7 @@
   }
   /* Which of the eight stages is costing this student the most? */
   function systemScores(p) {
-    return C.TOPICS.map(function (t) {
+    return C.TOPICS.filter(function (t) { return !t.extra; }).map(function (t) {
       return { id: t.id, code: t.code, name: t.name, pct: topicPct(p, t) };
     });
   }
@@ -1087,7 +1096,9 @@
     recordAttempt: recordAttempt, finishSub: finishSub, finishCheck: finishCheck,
     scoreMock: scoreMock, finishMock: finishMock,
     touchDay: touchDay, checkBadges: checkBadges,
-    dueReview: dueReview, laterReview: laterReview, tagsCovered: tagsCovered, weakTags: weakTags, strongTags: strongTags, systemScores: systemScores
+    dueReview: dueReview, laterReview: laterReview, tagsCovered: tagsCovered, weakTags: weakTags, strongTags: strongTags, systemScores: systemScores,
+    isExtra: function (topicId) { return !!EXTRA_TOPIC[topicId]; },
+    inScopeTag: function (tag) { return !!SCOPE_TAGS[tag]; }
   };
 
   global.Engine = {

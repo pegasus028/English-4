@@ -1044,11 +1044,11 @@ MOCKS.push({
  ]
 });
 MOCKS.push({
- "id": "u6-triage",
+ "id": "u6v2-triage",
  "name": "Unit 6 Triage",
- "blurb": "Twenty questions on causatives, verb patterns and the tone of reviews. What you miss becomes your checklist.",
- "minutes": 20,
- "total": 20,
+ "blurb": "One question for each Unit 6 module: the ten words and the causative passive. What you miss becomes your checklist.",
+ "minutes": 18,
+ "total": 18,
  "sections": [
   {
    "code": "T",
@@ -1058,493 +1058,451 @@ MOCKS.push({
    "instructions": "One question per module. Answer every one; a guess you get wrong still tells the app where to send you.",
    "items": [
     {
-     "id": "U6-CH-018",
-     "tag": "causative-have",
-     "level": "C1",
-     "why": "The wind did it to the owners' roofs: had + object + V3. 'Were blown off their roofs' means the owners flew off.",
-     "hint": "What happened to the roofs, and who or what caused it?",
-     "fb": [
-      "This makes the owners the doers.",
-      "Correct: a bad experience caused by the wind: have + object + V3.",
-      "Past perfect: the owners blew the roofs off themselves.",
-      "This says the owners themselves flew off their roofs."
-     ],
-     "lesson": 13,
-     "type": "cloze",
-     "stem": "Several stall owners at the night market ____ during the storm last night.",
-     "options": [
-      "blew their roofs off",
-      "had their roofs blown off",
-      "had blown off their roofs",
-      "were blown off their roofs"
-     ],
-     "answer": 1
-    },
-    {
-     "id": "U6-CH-019",
-     "tag": "causative-have",
+     "id": "U6v2-NEW-N30",
+     "tag": "cp-who",
      "level": "B1",
-     "why": "An optician does the test: have + object + V3, with the object in the middle.",
-     "hint": "Who does an eye test?",
+     "why": "'Herself' shows Fah does the work, and 'always' needs the present simple: cuts her sister's hair. 'Has her sister's hair cut' would mean someone else cuts it.",
+     "hint": "Fah is a hairdresser. Who holds the scissors?",
      "fb": [
-      "An eye test is done by someone else.",
-      "After have + object, use V3: tested.",
-      "Correct: a regular service: have + object + V3.",
-      "The object goes before the V3: have your eyes tested."
+      "Correct: 'herself' and 'always' show Fah does the cutting: present simple active.",
+      "'Is cut' is passive and cannot take an object here.",
+      "This means someone else cuts it, but 'herself' says Fah does.",
+      "Past perfect does not fit 'always' (a habit now)."
      ],
-     "err": "E13",
-     "lesson": 11,
+     "lesson": 2,
      "type": "cloze",
-     "stem": "How often do you ____? Doctors say once a year is enough.",
+     "stem": "Fah is a trained hairdresser, so she always ____ herself.",
      "options": [
-      "test your eyes",
-      "have your eyes test",
-      "have your eyes tested",
-      "have tested your eyes"
-     ],
-     "answer": 2
-    },
-    {
-     "id": "U6-CH-020",
-     "tag": "causative-have",
-     "level": "B1",
-     "why": "A thing that receives the action takes a plain passive: will be redecorated. The causative needs a person.",
-     "hint": "The subject is the rooms. Do they do the work?",
-     "fb": [
-      "This makes the rooms the decorators.",
-      "Correct: the rooms receive the action: future plain passive.",
-      "This makes the rooms the decorators.",
-      "Rooms cannot arrange a job."
-     ],
-     "lesson": 10,
-     "type": "cloze",
-     "stem": "All the guest rooms ____ before the high season starts in November.",
-     "options": [
-      "will redecorate",
-      "will be redecorated",
-      "will have redecorated",
-      "will have them redecorated"
-     ],
-     "answer": 1
-    },
-    {
-     "id": "U6-CP-010",
-     "tag": "causative-person",
-     "level": "B1",
-     "why": "Active make + person + base verb: made everyone feel tired.",
-     "hint": "The sentence is active. Is there 'to' after make + person?",
-     "fb": [
-      "Make + person takes the base verb.",
-      "Correct: make + person + base verb.",
-      "Make + person takes the base verb.",
-      "Active make + person takes no to."
-     ],
-     "lesson": 11,
-     "type": "cloze",
-     "stem": "The two-hour queue at immigration made everyone ____ tired and grumpy.",
-     "options": [
-      "felt",
-      "feel",
-      "feeling",
-      "to feel"
-     ],
-     "answer": 1
-    },
-    {
-     "id": "U6-CP-011",
-     "tag": "causative-person",
-     "level": "B1",
-     "why": "Be made + to-infinitive: the guests were made to wait.",
-     "hint": "This is the passive of make. What does it need before the verb?",
-     "fb": [
-      "In the passive, make needs to.",
-      "Be made + to-infinitive.",
-      "Be made + to-infinitive.",
-      "Correct: passive make: be made + to-infinitive."
-     ],
-     "lesson": 11,
-     "type": "cloze",
-     "stem": "The guests were made ____ for over an hour before their rooms were ready.",
-     "options": [
-      "wait",
-      "waited",
-      "waiting",
-      "to wait"
-     ],
-     "answer": 3
-    },
-    {
-     "id": "U6-CP-012",
-     "tag": "causative-person",
-     "level": "B1",
-     "why": "Let + person + base verb: let us use our phones.",
-     "hint": "Is there 'to' after let + person?",
-     "fb": [
-      "Correct: let + person + base verb.",
-      "Let + person takes the base verb.",
-      "Let + person takes the base verb.",
-      "Let + person takes the base verb, no to."
-     ],
-     "lesson": 11,
-     "type": "cloze",
-     "stem": "Our teacher let us ____ our phones for the treasure hunt in the old town.",
-     "options": [
-      "use",
-      "used",
-      "using",
-      "to use"
+      "cuts her sister's hair",
+      "is cut her sister's hair",
+      "has her sister's hair cut",
+      "had cut her sister's hair"
      ],
      "answer": 0
     },
     {
-     "id": "U6-OP-006",
-     "tag": "object-pattern",
+     "id": "U6v2-NV-02",
+     "tag": "u6v-ad-meaning",
      "level": "B1",
-     "why": "Ban sb from doing becomes be banned from doing: are banned from touching the coral.",
-     "hint": "What follows 'be banned'?",
+     "why": "Eligible = qualified to get something because you meet the conditions, here wearing school uniform.",
+     "hint": "Who can get in free, and why?",
      "fb": [
-      "Ban takes from + -ing.",
-      "Ban takes from + -ing.",
-      "Ban takes from + -ing.",
-      "Correct: passive: be banned + from + -ing."
+      "Being famous has nothing to do with a uniform rule.",
+      "Grateful means thankful; the sentence is about who can get in free.",
+      "Correct: eligible = qualified, because they meet the rule (school uniform).",
+      "Responsible for means it is your job; free entry is not a job."
      ],
-     "lesson": 12,
-     "type": "cloze",
-     "stem": "Divers are banned ____ the coral in the national park.",
-     "options": [
-      "touch",
-      "touching",
-      "to touch",
-      "from touching"
-     ],
-     "answer": 3
-    },
-    {
-     "id": "U6-OP-007",
-     "tag": "object-pattern",
-     "level": "B1",
-     "why": "Need + -ing means the same as need to be + V3: the tap needs fixing (= needs to be fixed).",
-     "hint": "Can a tap fix something? Which form gives a passive meaning after need?",
-     "fb": [
-      "After need, use -ing or to be + V3.",
-      "'Needs fixed' is not standard English; say needs fixing.",
-      "Correct: need + -ing has a passive meaning (= needs to be fixed).",
-      "'The tap needs to fix' makes the tap the fixer."
-     ],
-     "lesson": 12,
-     "type": "cloze",
-     "stem": "The bathroom tap is leaking again. It really needs ____.",
-     "options": [
-      "fix",
-      "fixed",
-      "fixing",
-      "to fix"
-     ],
-     "answer": 2
-    },
-    {
-     "id": "U6-TW-010",
-     "tag": "tone-words",
-     "level": "B1",
-     "why": "'I miss' a happy past time: nostalgic.",
-     "hint": "Is the writer talking about now or about the past?",
-     "fb": [
-      "The writer finds no faults.",
-      "The writer means exactly what she says.",
-      "The writer doubts nothing.",
-      "Correct: the writer misses a happy time in the past."
-     ],
-     "lesson": 11,
+     "lesson": 10,
      "type": "choose",
-     "stem": "\"Every Songkran I miss the water fights in my old village, where everyone knew everyone and the street became one big family.\" The tone of this comment is best described as ____.",
+     "stem": "At the aquarium, visitors who arrive in school uniform are [eligible] for free entry on weekdays. Closest meaning:",
      "options": [
-      "critical",
-      "sarcastic",
-      "skeptical",
-      "nostalgic"
+      "famous",
+      "grateful",
+      "qualified",
+      "responsible"
      ],
-     "answer": 3,
-     "word": "nostalgic",
+     "answer": 2,
+     "word": "eligible",
+     "kind": "meaning"
+    },
+    {
+     "id": "U6v2-EI-001",
+     "tag": "cp-form",
+     "level": "B1",
+     "why": "Both verbs after have + object need V3: had her hair cut and dyed.",
+     "hint": "Check every verb after 'had her hair'.",
+     "fb": [
+      "This part is correct. Look again at the other underlined parts.",
+      "This part is correct. Look again at the other underlined parts.",
+      "Correct: this part is wrong. It should be 'dyed'.",
+      "This part is correct. Look again at the other underlined parts."
+     ],
+     "err": "E13",
+     "lesson": 10,
+     "type": "spot",
+     "stem": "(1) Last weekend, Ploy had her hair (2) cut and (3) dye at a salon (4) near the BTS station.",
+     "words": [
+      "Last weekend",
+      "cut",
+      "dye",
+      "near the BTS station"
+     ],
+     "answer": 2,
+     "fix": "dyed"
+    },
+    {
+     "id": "U6v2-NV-07",
+     "tag": "u6v-ad-family",
+     "level": "B2",
+     "why": "Eligible to + verb (eligible to receive); eligible for + noun (eligible for a discount).",
+     "hint": "Look at the word after the gap: is it a noun or a verb?",
+     "fb": [
+      "Correct: eligible to + verb (receive).",
+      "Eligible for needs a noun; here a verb (receive) follows.",
+      "We do not say 'eligible with'.",
+      "We do not say 'eligible about'."
+     ],
+     "lesson": 10,
+     "type": "choose",
+     "stem": "Customers who return a faulty item within 30 days are eligible ____ receive a replacement.",
+     "options": [
+      "to",
+      "for",
+      "with",
+      "about"
+     ],
+     "answer": 0,
+     "word": "eligible",
+     "kind": "family"
+    },
+    {
+     "id": "U6v2-BKA-32",
+     "tag": "cp-experience",
+     "level": "B2",
+     "why": "Bad experience: had + object + V3.",
+     "hint": "Look at the words around the gap. Who does the action, and what pattern follows the verb?",
+     "fb": [
+      "Close, but not quite. Bad experience: had + object + V3.",
+      "Correct: Bad experience: had + object + V3.",
+      "Not this one. Bad experience: had + object + V3.",
+      "Not this one. Bad experience: had + object + V3."
+     ],
+     "lesson": 10,
+     "type": "cloze",
+     "stem": "Pim ____ her phone stolen on the night bus.",
+     "options": [
+      "was",
+      "had",
+      "did",
+      "been"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "U6v2-NV-09",
+     "tag": "u6v-ad-context",
+     "level": "B2+",
+     "why": "Eligible to + verb = allowed by the rules. Don't mix it up with legible (easy to read).",
+     "hint": "This is a list of rules. Which word means 'allowed by the rules'?",
+     "fb": [
+      "We say capable of entering, not capable to enter, and the point is a rule, not ability.",
+      "Legible means clear enough to read; it describes writing, not people.",
+      "Correct: not eligible to enter = not allowed to enter under the rules.",
+      "Hospitable means friendly to guests; it has nothing to do with contest rules."
+     ],
+     "lesson": 10,
+     "type": "choose",
+     "stem": "Songkran Photo Contest rules: entrants must be 15 to 19 years old and live in Thailand. People who work for the organiser are not ____ to enter.",
+     "options": [
+      "capable",
+      "legible",
+      "eligible",
+      "hospitable"
+     ],
+     "answer": 2,
+     "word": "eligible",
      "kind": "context"
     },
     {
-     "id": "U6-BKB-18",
-     "tag": "u6-words-a",
+     "id": "U6v2-CH-014",
+     "tag": "cp-tense",
      "level": "B2",
-     "why": "Old songs bring back the past: nostalgic.",
-     "hint": "Look at the words around the gap. Who does the action, and what pattern follows the verb?",
+     "why": "The work is happening now and an outside company does it: present continuous causative, are having it cleaned.",
+     "hint": "Is the job finished? Who is doing it?",
      "fb": [
-      "Not this one. Old songs bring back the past: nostalgic.",
-      "Close, but not quite. Old songs bring back the past: nostalgic.",
-      "Correct: Old songs bring back the past: nostalgic.",
-      "Not this one. Old songs bring back the past: nostalgic."
+      "This says the staff are cleaning it, but a company is.",
+      "This says the staff finished the job themselves, but the pool is still closed and a company is doing it.",
+      "Keep the object in the middle: having + it + V3, not having + V3 + it.",
+      "Correct: an arrangement in progress: are having + it + V3."
      ],
+     "err": "order",
      "lesson": 10,
      "type": "cloze",
-     "stem": "Old Thai pop songs make Grandma feel ___.",
+     "stem": "Sorry, the pool is closed this week. We ____ by a company from Pattaya.",
      "options": [
-      "skeptical",
-      "sarcastic",
-      "nostalgic",
-      "ambivalent"
+      "are cleaning it",
+      "have cleaned it",
+      "are having cleaned it",
+      "are having it cleaned"
      ],
-     "answer": 2
+     "answer": 3
     },
     {
-     "id": "U6-VF-009",
-     "tag": "u6-words-b",
-     "level": "C1",
-     "why": "A gig worker is a person; the gig economy is the system; gig work is the activity.",
-     "hint": "After 'my cousin is a', do we need a person or a system?",
-     "fb": [
-      "Gigging is an activity, usually playing music.",
-      "Gig work is the activity (uncountable), not a person.",
-      "Correct: a gig worker = a person who works in the gig economy.",
-      "The gig economy is the system, not a person."
-     ],
-     "lesson": 12,
-     "type": "choose",
-     "stem": "My cousin is a ____ who drives for two delivery apps and teaches English online at night.",
-     "options": [
-      "gigging",
-      "gig work",
-      "gig worker",
-      "gig economy"
-     ],
-     "answer": 2,
-     "word": "gig economy",
-     "kind": "family"
-    },
-    {
-     "id": "U6-VF-015",
-     "tag": "u6-words-c",
-     "level": "B1",
-     "why": "Live up to expectations = be as good as people expected.",
-     "hint": "Which particle completes the phrasal verb meaning 'be as good as expected'?",
-     "fb": [
-      "Correct: the phrasal verb is live up to.",
-      "Live on means have money or food to survive.",
-      "Live for means think something is the most important thing in life.",
-      "Live with means accept something unpleasant."
-     ],
-     "lesson": 13,
-     "type": "choose",
-     "stem": "The new hotel failed to live up ____ the high expectations created by its advertising.",
-     "options": [
-      "to",
-      "on",
-      "for",
-      "with"
-     ],
-     "answer": 0,
-     "word": "live up to",
-     "kind": "family"
-    },
-    {
-     "id": "U6-BKB-25",
-     "tag": "u6-words-a",
+     "id": "U6v2-BKA-45",
+     "tag": "u6v-host-meaning",
      "level": "B2",
-     "why": "Amenities = facilities.",
+     "why": "Heritage = traditions passed down.",
      "hint": "Which word could replace the word in brackets without changing the meaning?",
      "fb": [
-      "Close, but not quite. Amenities = facilities.",
-      "Not this one. Amenities = facilities.",
-      "Correct: Amenities = facilities.",
-      "Not this one. Amenities = facilities."
+      "Close, but not quite. Heritage = traditions passed down.",
+      "Not this one. Heritage = traditions passed down.",
+      "Not this one. Heritage = traditions passed down.",
+      "Correct: Heritage = traditions passed down."
      ],
-     "lesson": 13,
+     "lesson": 10,
      "type": "choose",
-     "stem": "Same: The hostel's [amenities] include free Wi-Fi and lockers.",
+     "stem": "Same: We must protect our cultural [heritage].",
      "options": [
-      "rules",
-      "prices",
-      "facilities",
-      "staff"
-     ],
-     "answer": 2,
-     "word": "amenities",
-     "kind": "meaning"
-    },
-    {
-     "id": "U6-BKB-29",
-     "tag": "u6-words-b",
-     "level": "B2",
-     "why": "Bespoke = made to order; opposite ready-made.",
-     "hint": "Which word means the opposite of the word in brackets?",
-     "fb": [
-      "Close, but not quite. Bespoke = made to order; opposite ready-made.",
-      "Correct: Bespoke = made to order; opposite ready-made.",
-      "Not this one. Bespoke = made to order; opposite ready-made.",
-      "Not this one. Bespoke = made to order; opposite ready-made."
-     ],
-     "lesson": 13,
-     "type": "choose",
-     "stem": "Opposite: Dad's new suit is [bespoke].",
-     "options": [
-      "tailor-made",
-      "ready-made",
-      "colourful",
-      "expensive"
-     ],
-     "answer": 1,
-     "word": "bespoke",
-     "kind": "meaning"
-    },
-    {
-     "id": "U6-BKB-13",
-     "tag": "u6-words-c",
-     "level": "B2",
-     "why": "Attire = clothes.",
-     "hint": "Which word could replace the word in brackets without changing the meaning?",
-     "fb": [
-      "Close, but not quite. Attire = clothes.",
-      "Not this one. Attire = clothes.",
-      "Not this one. Attire = clothes.",
-      "Correct: Attire = clothes."
-     ],
-     "lesson": 13,
-     "type": "choose",
-     "stem": "Same: Please wear smart [attire] to the dinner.",
-     "options": [
-      "shoes",
-      "make-up",
-      "manners",
-      "clothes"
+      "tourism",
+      "roads",
+      "economy",
+      "traditions"
      ],
      "answer": 3,
-     "word": "attire",
+     "word": "heritage",
      "kind": "meaning"
     },
     {
-     "id": "U6-BKB-45",
-     "tag": "u6-words-a",
+     "id": "U6v2-NEW-N05",
+     "tag": "cp-modal",
      "level": "B2",
-     "why": "Hospitality = friendly welcome.",
-     "hint": "Which word could replace the word in brackets without changing the meaning?",
+     "why": "The mechanic will do it, so use have + object + V3 after the modal: should have them checked. 'Should have checked them' is a past regret and has the wrong order.",
+     "hint": "Who will check the brakes? Then put the modal on 'have'.",
      "fb": [
-      "Not this one. Hospitality = friendly welcome.",
-      "Correct: Hospitality = friendly welcome.",
-      "Not this one. Hospitality = friendly welcome.",
-      "Close, but not quite. Hospitality = friendly welcome."
+      "'By the mechanic' shows someone else checks them.",
+      "After have + object, use V3: checked.",
+      "Should have checked = a past mistake, and the object goes before the V3.",
+      "Correct: should + have + object + V3; the mechanic does the job."
      ],
-     "lesson": 13,
-     "type": "choose",
-     "stem": "Same: Thai [hospitality] is famous around the world.",
+     "lesson": 2,
+     "type": "cloze",
+     "stem": "Guest: The brakes on this rental scooter feel a bit soft.\nReceptionist: You're right. You really should ____ by the mechanic next door before you ride up the mountain.",
      "options": [
-      "weather",
-      "friendliness",
-      "shopping",
-      "cooking"
+      "check them",
+      "have them check",
+      "have checked them",
+      "have them checked"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "U6v2-NV-23",
+     "tag": "u6v-host-family",
+     "level": "B2",
+     "why": "We preserve (or protect) heritage. Reserve, deserve and serve look similar but mean something else.",
+     "hint": "Which verb means 'keep safe for the future'?",
+     "fb": [
+      "Serve means work for someone or give food; it does not go with heritage.",
+      "Deserve means earn something by your actions.",
+      "Reserve means book something for later.",
+      "Correct: preserve our heritage = keep it safe for the future."
+     ],
+     "lesson": 10,
+     "type": "choose",
+     "stem": "The village museum was opened to ____ local heritage: old fishing tools, family photographs and recordings of traditional songs.",
+     "options": [
+      "serve",
+      "deserve",
+      "reserve",
+      "preserve"
+     ],
+     "answer": 3,
+     "word": "heritage",
+     "kind": "family"
+    },
+    {
+     "id": "U6v2-EI-003",
+     "tag": "cp-dosupport",
+     "level": "B2",
+     "why": "Questions with causative have use do/does: Does your sister have her nails done…? 'Has your sister her nails done' is not possible.",
+     "hint": "How do you make a question when 'have' is the main verb?",
+     "fb": [
+      "Correct: this part is wrong. It should be 'Does your sister have'.",
+      "This part is correct. Look again at the other underlined parts.",
+      "This part is correct. Look again at the other underlined parts.",
+      "This part is correct. Look again at the other underlined parts."
+     ],
+     "err": "do-support",
+     "lesson": 10,
+     "type": "spot",
+     "stem": "(1) Has your sister her nails (2) done at the salon (3) near school every (4) month?",
+     "words": [
+      "Has your sister",
+      "done",
+      "near school",
+      "month"
+     ],
+     "answer": 0,
+     "fix": "Does your sister have"
+    },
+    {
+     "id": "U6v2-NV-24",
+     "tag": "u6v-host-context",
+     "level": "B2+",
+     "why": "Heritage = the history, buildings and traditions a place keeps from the past.",
+     "hint": "A 200-year-old shrine and a five-generation family come from where: the past or the present?",
+     "fb": [
+      "A skyline is the shape of tall buildings against the sky.",
+      "Correct: an old shrine and a traditional shop are the area's heritage.",
+      "A shrine and a shop are places, not polite rules.",
+      "Nothing in the tour is about bars or evening entertainment."
+     ],
+     "lesson": 10,
+     "type": "choose",
+     "stem": "Talat Noi Walking Tour (3 hours, 650 baht): discover the neighbourhood's ____ with a guide whose family has lived here for five generations, from a 200-year-old Chinese shrine to a shop that still repairs old engines by hand.",
+     "options": [
+      "skyline",
+      "heritage",
+      "etiquette",
+      "nightlife"
      ],
      "answer": 1,
-     "word": "hospitality",
-     "kind": "meaning"
+     "word": "heritage",
+     "kind": "context"
     },
     {
-     "id": "U6-BKB-37",
-     "tag": "u6-words-b",
+     "id": "U6v2-NEW-N36",
+     "tag": "cp-vs-perfect",
      "level": "B2",
-     "why": "Skeptical = doubtful.",
-     "hint": "Which word could replace the word in brackets without changing the meaning?",
+     "why": "'All by herself' means Mint did it, earlier than the party: past perfect had made it. 'Had it made' would mean a bakery made it for her.",
+     "hint": "'All by herself': who did the baking? And when?",
      "fb": [
-      "Correct: Skeptical = doubtful.",
-      "Not this one. Skeptical = doubtful.",
-      "Close, but not quite. Skeptical = doubtful.",
-      "Not this one. Skeptical = doubtful."
+      "This means someone else made it, but 'all by herself' says Mint did.",
+      "Correct: past perfect; Mint made it herself before the party.",
+      "Present perfect does not fit a past story with 'the night before'.",
+      "'Was made' cannot take 'it' as an object."
      ],
-     "lesson": 13,
-     "type": "choose",
-     "stem": "Same: Locals are [skeptical] about the new airport plan.",
+     "lesson": 2,
+     "type": "cloze",
+     "stem": "Mint was proud of the cake at the party: she ____ all by herself the night before.",
      "options": [
-      "doubtful",
-      "unaware",
-      "excited",
-      "angry"
+      "had it made",
+      "had made it",
+      "has made it",
+      "was made it"
      ],
-     "answer": 0,
-     "word": "skeptical",
+     "answer": 1
+    },
+    {
+     "id": "U6v2-NV-28",
+     "tag": "u6v-review-meaning",
+     "level": "B1+",
+     "why": "Drawback = downside or disadvantage. Upside and highlight are good points.",
+     "hint": "Is 40°C heat a good or a bad point of the trip?",
+     "fb": [
+      "An upside is a good point, the opposite.",
+      "An insight is a new understanding of something.",
+      "Correct: drawback = downside, a bad point.",
+      "A highlight is the best part, the opposite."
+     ],
+     "lesson": 10,
+     "type": "choose",
+     "stem": "For many visitors, the biggest [drawback] of a trip to Thailand in April is the heat: it can reach 40°C in Bangkok. Closest meaning:",
+     "options": [
+      "upside",
+      "insight",
+      "downside",
+      "highlight"
+     ],
+     "answer": 2,
+     "word": "drawback",
      "kind": "meaning"
     },
     {
-     "id": "U6-BKB-15",
-     "tag": "u6-words-c",
-     "level": "C1",
-     "why": "Ambivalent = in two minds; opposite certain.",
-     "hint": "Which word means the opposite of the word in brackets?",
+     "id": "U6v2-NEW-N20",
+     "tag": "cp-thing",
+     "level": "B2",
+     "why": "The amenities received the action, so they need the passive: had been tested (or were tested). 'Had tested' says the amenities tested something.",
+     "hint": "The amenities are things. Did they test something, or were they tested?",
      "fb": [
-      "Correct: Ambivalent = in two minds; opposite certain.",
-      "Not this one. Ambivalent = in two minds; opposite certain.",
-      "Not this one. Ambivalent = in two minds; opposite certain.",
-      "Close, but not quite. Ambivalent = in two minds; opposite certain."
+      "This part is correct. Look again at the other underlined parts.",
+      "Correct: this part is wrong. It should be 'had been tested'.",
+      "This part is correct. Look again at the other underlined parts.",
+      "This part is correct. Look again at the other underlined parts."
      ],
-     "lesson": 13,
+     "lesson": 2,
+     "type": "spot",
+     "stem": "(1) Luckily, all the amenities in our room (2) had tested carefully (3) before we arrived, so (4) everything worked perfectly.",
+     "words": [
+      "Luckily",
+      "had tested",
+      "before we arrived",
+      "everything worked"
+     ],
+     "answer": 1,
+     "fix": "had been tested"
+    },
+    {
+     "id": "U6v2-NV-30",
+     "tag": "u6v-review-family",
+     "level": "B1",
+     "why": "Drawback is one word and a noun meaning a disadvantage.",
+     "hint": "'Except for one ____' introduces a problem. Which draw- word means a disadvantage?",
+     "fb": [
+      "A drawer is a box that slides in and out of a desk.",
+      "A drawing is a picture.",
+      "Correct: drawback (one word, a noun) = a disadvantage.",
+      "A drawbridge is a bridge that lifts up, as at an old castle."
+     ],
+     "lesson": 10,
      "type": "choose",
-     "stem": "Opposite: Mai is [ambivalent] about studying abroad.",
+     "stem": "Pim's room was perfect except for one ____: an air conditioner that rattled all night.",
      "options": [
-      "certain",
-      "afraid",
-      "proud",
-      "unsure"
+      "drawer",
+      "drawing",
+      "drawback",
+      "drawbridge"
      ],
-     "answer": 0,
-     "word": "ambivalent",
-     "kind": "meaning"
+     "answer": 2,
+     "word": "drawback",
+     "kind": "family"
     },
     {
-     "id": "U6-CH-021",
-     "tag": "causative-have",
-     "level": "B1",
-     "why": "A seller took the photo for Hana: had her photo taken. The past perfect would mean she took it herself.",
-     "hint": "Look at the end of the sentence: who held the camera?",
+     "id": "U6v2-NEW-N29",
+     "tag": "cp-ads",
+     "level": "B2",
+     "why": "Something bad happened to the passengers' suitcases: had our suitcases damaged. The sarcastic 'Brilliant airline!' shows the airline is to blame.",
+     "hint": "The passenger is being sarcastic. Who really damaged the suitcases?",
      "fb": [
-      "Correct: someone else took it: have + object + V3.",
-      "Past perfect: Hana took the photo herself.",
-      "This says Hana was taking it.",
-      "This says Hana took a selfie, but the seller took the photo."
+      "This says the passengers damaged their own suitcases.",
+      "Correct: a bad experience: have + object + V3 (the airline did it).",
+      "Past perfect: the passengers did the damage.",
+      "'Were damaged' cannot take 'our suitcases' as an object."
      ],
-     "lesson": 10,
+     "lesson": 2,
      "type": "cloze",
-     "stem": "At the floating market, Hana ____ by a boat seller in a straw hat.",
+     "stem": "\"Brilliant airline! We only ____ twice in one week,\" wrote one sarcastic passenger.",
      "options": [
-      "had her photo taken",
-      "had taken her photo",
-      "was taking her photo",
-      "took a photo of herself"
+      "damaged our suitcases",
+      "had our suitcases damaged",
+      "had damaged our suitcases",
+      "were damaged our suitcases"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
-     "id": "U6-CH-023",
-     "tag": "causative-have",
-     "level": "B1",
-     "why": "A dentist did it, so had + object + V3: I had my teeth cleaned.",
-     "hint": "Who cleans your teeth at a dental clinic?",
+     "id": "U6v2-NV-32",
+     "tag": "u6v-review-context",
+     "level": "B2+",
+     "why": "'But ... makes up for it' signals a disadvantage: the cold is the drawback.",
+     "hint": "'Makes up for it' means the view balances something bad. What is the bad thing?",
      "fb": [
-      "Correct: the dentist did it: have + object + V3.",
-      "Past perfect: you cleaned them yourself.",
-      "This says you were cleaning them yourself.",
-      "No 'to' after have + object: had my teeth cleaned."
+      "A fine is money you pay for breaking a rule.",
+      "The view 'makes up for it', so the cold is a bad point, not a useful service.",
+      "Correct: 'but ... makes up for it' shows the cold is a disadvantage.",
+      "The view 'makes up for it', so the cold is not the best part."
      ],
-     "err": "E13",
      "lesson": 10,
-     "type": "cloze",
-     "stem": "I ____ at the dental clinic on Sukhumvit Road last week. It only took twenty minutes.",
+     "type": "choose",
+     "stem": "Doi Inthanon Sunrise Tour, 1,200 baht. A note from our guides: the main ____ is the cold at the top (bring a jacket), but the view makes up for it.",
      "options": [
-      "had my teeth cleaned",
-      "had cleaned my teeth",
-      "was cleaning my teeth",
-      "had my teeth to clean"
+      "fine",
+      "amenity",
+      "drawback",
+      "highlight"
      ],
-     "answer": 0
+     "answer": 2,
+     "word": "drawback",
+     "kind": "context"
     }
    ]
   }
  ]
 });
 MOCKS.push({
- "id": "u6-check",
+ "id": "u6v2-check",
  "name": "Unit 6 Unit Check",
- "blurb": "Test format: 5 vocabulary, 5 cloze, 5 error identification, 5 closest in meaning, in hotel ads, reviews and etiquette notices.",
+ "blurb": "Test format: 5 vocabulary, 5 cloze, 5 error identification, 5 closest in meaning. Twenty minutes, like the real paper.",
  "minutes": 20,
  "total": 20,
  "sections": [
@@ -1556,128 +1514,128 @@ MOCKS.push({
    "instructions": "Choose the best answer.",
    "items": [
     {
-     "id": "U6-TW-011",
-     "tag": "tone-words",
-     "level": "B1",
-     "why": "Exclamation marks, 'book this now' and 'I can't wait' show strong excitement: enthusiastic.",
-     "hint": "How excited is the writer?",
-     "fb": [
-      "The praise is sincere.",
-      "The writer doubts nothing.",
-      "There are no mixed feelings.",
-      "Correct: the writer is excited and recommends it strongly."
-     ],
-     "lesson": 11,
-     "type": "choose",
-     "stem": "\"Book this cooking class now! I learnt to make green curry from scratch, and I can't wait to go back for the dessert course!\" The tone of this review is best described as ____.",
-     "options": [
-      "sarcastic",
-      "skeptical",
-      "ambivalent",
-      "enthusiastic"
-     ],
-     "answer": 3,
-     "word": "enthusiastic",
-     "kind": "context"
-    },
-    {
-     "id": "U6-TW-012",
-     "tag": "tone-words",
-     "level": "B2",
-     "why": "'Truly sorry' and 'we understand how frustrating' show understanding of the guest's feelings: sympathetic.",
-     "hint": "Does the manager take the guest's feelings seriously?",
-     "fb": [
-      "The apology is sincere.",
-      "There are no memories of the past.",
-      "The manager takes the complaint seriously.",
-      "Correct: the manager understands and shares the guest's feelings."
-     ],
-     "lesson": 11,
-     "type": "choose",
-     "stem": "Manager's reply: \"We are truly sorry that the noise spoilt your stay. We understand how frustrating a sleepless night can be.\" The tone of this reply is best described as ____.",
-     "options": [
-      "sarcastic",
-      "nostalgic",
-      "dismissive",
-      "sympathetic"
-     ],
-     "answer": 3,
-     "word": "sympathetic",
-     "kind": "context"
-    },
-    {
-     "id": "U6-TW-013",
-     "tag": "tone-words",
+     "id": "U6v2-NV-10",
+     "tag": "u6v-ad-context",
      "level": "C1",
-     "why": "The manager rejects the complaint without apology: dismissive.",
-     "hint": "Does the manager take the complaint seriously?",
+     "why": "The rule says no refunds, but sick passengers are the exception, so they are eligible for one.",
+     "hint": "'However' and 'still' tell you these passengers are an exception. Can they get the refund or not?",
      "fb": [
-      "There are no memories of the past.",
-      "Correct: the manager treats the complaint as unimportant.",
-      "The reply is flat, not excited.",
-      "There is no apology or understanding."
+      "Correct: 'However ... still' shows an exception: these passengers can get the refund.",
+      "Illegible means impossible to read, such as bad handwriting.",
+      "'However ... still' shows that these passengers CAN get the refund, so ineligible is the wrong way round.",
+      "Responsible for a refund would mean they have to pay it."
      ],
-     "lesson": 11,
+     "lesson": 10,
      "type": "choose",
-     "stem": "Manager's reply: \"Most of our guests enjoy the lively bar, so we do not plan to change anything.\" The tone of this reply is best described as ____.",
+     "stem": "Tickets cannot be refunded. However, passengers who cancel because of illness are still ____ for a full refund if they show a doctor's note.",
      "options": [
-      "nostalgic",
-      "dismissive",
-      "enthusiastic",
-      "sympathetic"
+      "eligible",
+      "illegible",
+      "ineligible",
+      "responsible"
+     ],
+     "answer": 0,
+     "word": "eligible",
+     "kind": "context"
+    },
+    {
+     "id": "U6v2-NV-06",
+     "tag": "u6v-ad-family",
+     "level": "B2+",
+     "why": "Eligibility is the noun from eligible: check your eligibility for a price or offer.",
+     "hint": "Which noun means 'whether you are allowed'? Watch the spelling.",
+     "fb": [
+      "Legibility means how easy writing is to read.",
+      "Hospitality is a host's warm welcome; you cannot check it for a price.",
+      "Correct: check your eligibility = check whether you meet the rules.",
+      "A responsibility is a duty; the rule is about who may get the price."
+     ],
+     "lesson": 10,
+     "type": "choose",
+     "stem": "Before you book, please check your ____ for the early-bird price: it is only open to members who joined before June.",
+     "options": [
+      "legibility",
+      "hospitality",
+      "eligibility",
+      "responsibility"
+     ],
+     "answer": 2,
+     "word": "eligible",
+     "kind": "family"
+    },
+    {
+     "id": "U6v2-NV-26",
+     "tag": "u6v-host-context",
+     "level": "C1",
+     "why": "Heritage = what a place keeps from its past. Keeping old features 'alive' preserves its heritage.",
+     "hint": "What do the beams, the scales and the museum have in common?",
+     "fb": [
+      "The mill is now a hotel; the examples are about history, not money.",
+      "Correct: the beams, scales and museum are the mill's heritage from the past.",
+      "Old beams and scales are not about working quickly.",
+      "Hospitality is the staff's welcome; the examples are old objects."
+     ],
+     "lesson": 10,
+     "type": "choose",
+     "stem": "Guest review, 5 stars: \"The hotel is a restored 1920s rice mill, and the owners have kept its ____ alive: the original wooden beams, the old weighing scales and a small museum about the mill.\"",
+     "options": [
+      "economy",
+      "heritage",
+      "efficiency",
+      "hospitality"
      ],
      "answer": 1,
-     "word": "dismissive",
+     "word": "heritage",
      "kind": "context"
     },
     {
-     "id": "U6-TW-014",
-     "tag": "tone-words",
+     "id": "U6v2-BKM-46",
+     "tag": "u6v-host-meaning",
      "level": "C1",
-     "why": "'Part of me loved… another part of me feels guilty' shows two opposite feelings: ambivalent.",
-     "hint": "How many feelings does the writer describe, and do they agree?",
+     "why": "Hospitality = warm welcome; opposite hostility.",
+     "hint": "Which word means the opposite of the word in brackets?",
      "fb": [
-      "The writer means what she says.",
-      "The writer does not doubt a claim; she has mixed feelings.",
-      "The writer has strong feelings, not none.",
-      "Correct: the writer has two opposite feelings at once."
+      "Close, but not quite. Hospitality = warm welcome; opposite hostility.",
+      "Not this one. Hospitality = warm welcome; opposite hostility.",
+      "Not this one. Hospitality = warm welcome; opposite hostility.",
+      "Correct: Hospitality = warm welcome; opposite hostility."
      ],
-     "lesson": 11,
+     "lesson": 14,
      "type": "choose",
-     "stem": "\"Part of me loved our bespoke tour of the old city; another part of me still feels guilty about spending so much on it.\" The tone of this review is best described as ____.",
+     "stem": "Opposite: The villagers greeted us with great [hospitality].",
      "options": [
-      "sarcastic",
-      "skeptical",
-      "indifferent",
-      "ambivalent"
+      "warmth",
+      "surprise",
+      "curiosity",
+      "hostility"
      ],
      "answer": 3,
-     "word": "ambivalent",
-     "kind": "context"
+     "word": "hospitality",
+     "kind": "meaning"
     },
     {
-     "id": "U6-TW-015",
-     "tag": "tone-words",
-     "level": "B2",
-     "why": "'I'm sure it will be the best way… by next year' shows hope for the future: optimistic.",
-     "hint": "Does the writer look forward with hope or with doubt?",
+     "id": "U6v2-NV-34",
+     "tag": "u6v-review-context",
+     "level": "C1",
+     "why": "Ambivalent = pulled both ways at once and unable to decide. Indifferent = not caring at all.",
+     "hint": "Does Praew have one feeling about the train, no feelings, or two opposite feelings?",
      "fb": [
-      "The writer means what she says.",
-      "The writer mentions problems but does not doubt the ferry's future.",
-      "The writer looks forward, not back.",
-      "Correct: the writer expects things to get better."
+      "She means what she says; there is no mocking opposite meaning.",
+      "Correct: she loved one part, disliked another and cannot decide: mixed feelings.",
+      "Indifferent means not caring; Praew has strong feelings both ways.",
+      "She is not fully positive: she hardly slept and cannot decide."
      ],
-     "lesson": 11,
+     "lesson": 10,
      "type": "choose",
-     "stem": "\"The new river ferry still has a few problems, but I'm sure it will be the best way to see Bangkok by next year.\" The tone of this review is best described as ____.",
+     "stem": "Praew's review of the sleeper train to Lampang is ____: \"Waking up to misty mountains was magical, but I hardly slept. Would I take it again? I honestly can't decide.\"",
      "options": [
       "sarcastic",
-      "skeptical",
-      "nostalgic",
-      "optimistic"
+      "ambivalent",
+      "indifferent",
+      "enthusiastic"
      ],
-     "answer": 3,
-     "word": "optimistic",
+     "answer": 1,
+     "word": "ambivalent",
      "kind": "context"
     }
    ]
@@ -1690,121 +1648,121 @@ MOCKS.push({
    "instructions": "Choose the best answer.",
    "items": [
     {
-     "id": "U6-CH-024",
-     "tag": "causative-have",
-     "level": "B1",
-     "why": "Have + object + V3 for a service someone else does: have her hair styled.",
-     "hint": "Her aunt does the job. What form follows 'have her hair'?",
+     "id": "U6v2-CH-005",
+     "tag": "cp-experience",
+     "level": "B2",
+     "why": "Have + object + V3 also describes a bad experience that someone else caused: she had her wallet stolen.",
+     "hint": "Did Mrs Clarke do the stealing, or did it happen to her?",
      "fb": [
-      "After have + object (service), use V3: styled.",
-      "Correct: have + object + V3.",
-      "For a service, use V3: styled.",
-      "No 'to' after have + object."
+      "This makes Mrs Clarke a thief.",
+      "Correct: a bad experience: have + object + V3.",
+      "The past perfect means she stole her own wallet.",
+      "This makes Mrs Clarke the thief."
      ],
-     "err": "E13",
      "lesson": 10,
      "type": "cloze",
-     "stem": "Before the photo shoot, the bride wanted to have her hair ____ by her aunt, a stylist.",
+     "stem": "Mrs Clarke ____ on the night train to Chiang Mai, so she had to call her bank at 3 a.m.",
      "options": [
-      "style",
-      "styled",
-      "styling",
-      "to style"
+      "stole a wallet herself",
+      "had her wallet stolen",
+      "had stolen her wallet",
+      "was stealing her wallet"
      ],
      "answer": 1
     },
     {
-     "id": "U6-CH-026",
-     "tag": "causative-have",
-     "level": "C1",
-     "why": "The museum arranged the job, which is now finished: present perfect causative, has had its signs translated.",
-     "hint": "Is the job finished? Where does the object go?",
+     "id": "U6v2-CH-007",
+     "tag": "cp-tense",
+     "level": "B2",
+     "why": "A shop did it, and the result is now: present perfect causative, have had + object + V3.",
+     "hint": "Who did the repair? Is it finished?",
      "fb": [
-      "The job is finished after the complaints: use the present perfect.",
-      "Correct: the museum arranged it: has had + object + V3.",
-      "The object goes before the V3.",
-      "A passive cannot have 'its signs' after it."
+      "Past perfect, and it says you did it yourself.",
+      "This says you did it yourself, but you couldn't fix it.",
+      "The repair is finished, so use the present perfect.",
+      "Correct: present perfect of the causative: have had + object + V3."
      ],
-     "lesson": 12,
+     "lesson": 10,
      "type": "cloze",
-     "stem": "After visitors complained, the museum ____ into English, Chinese and Japanese.",
+     "stem": "I couldn't fix my phone myself, so I took it to a shop. Now it works like new because I ____.",
      "options": [
-      "has its signs translated",
-      "has had its signs translated",
-      "has had translated its signs",
-      "has been translated its signs"
-     ],
-     "answer": 1
-    },
-    {
-     "id": "U6-CH-027",
-     "tag": "causative-have",
-     "level": "C1",
-     "why": "Something unwelcome happened to the travellers: had + object + V3. 'Had cancelled' would mean they chose to cancel.",
-     "hint": "Did the travellers cancel it, or did it happen to them?",
-     "fb": [
-      "After have + object, use V3: cancelled.",
-      "Correct: a bad experience: had + object + V3.",
-      "Past perfect: you cancelled it yourselves, then waited for no reason.",
-      "People cannot be 'cancelled our flight'."
-     ],
-     "err": "E13",
-     "lesson": 13,
-     "type": "cloze",
-     "stem": "We ____ at the airport, so we had to wait four hours for the next flight.",
-     "options": [
-      "had our flight cancel",
-      "had our flight cancelled",
-      "had cancelled our flight",
-      "were cancelled our flight"
-     ],
-     "answer": 1
-    },
-    {
-     "id": "U6-CP-016",
-     "tag": "causative-person",
-     "level": "B1",
-     "why": "Let has no passive, so the rule is written: Visitors are not allowed to take photos.",
-     "hint": "Visitors receive the rule. Which verb can be passive?",
-     "fb": [
-      "Let has no passive.",
-      "Let has no passive.",
-      "Visitors receive the rule: are not allowed to.",
-      "Correct: the passive of let is be allowed to."
-     ],
-     "lesson": 11,
-     "type": "cloze",
-     "stem": "Visitors ____ take photos inside the palace throne hall.",
-     "options": [
-      "are not let",
-      "are not let to",
-      "do not allow to",
-      "are not allowed to"
+      "had replaced the screen",
+      "have replaced the screen",
+      "have the screen replaced",
+      "have had the screen replaced"
      ],
      "answer": 3
     },
     {
-     "id": "U6-CP-018",
-     "tag": "causative-person",
-     "level": "B1",
-     "why": "Have + person + base verb: have someone meet you.",
-     "hint": "The doer ('someone') is named after have. Which form follows?",
+     "id": "U6v2-CH-008",
+     "tag": "cp-dosupport",
+     "level": "B2",
+     "why": "Causative have behaves like an ordinary verb: Did you have it made…? Never 'Had you it made?'",
+     "hint": "How do we make a question with an ordinary verb in the past?",
      "fb": [
-      "Have + person takes the base verb.",
-      "Correct: have + person + base verb.",
-      "Have + person takes the base verb.",
-      "Have + person takes no to."
+      "Causative have needs did in a question: Did you have…?",
+      "'Have you it made' is not English; use do/did.",
+      "After did, use the base form: have.",
+      "Correct: questions with causative have use do/did."
      ],
      "lesson": 11,
      "type": "cloze",
-     "stem": "Did the hotel have someone ____ you at the airport?",
+     "stem": "Emma: Your suit looks amazing! ____ it made in Bangkok or in Hong Kong?",
      "options": [
-      "met",
-      "meet",
-      "meeting",
-      "to meet"
+      "Had you",
+      "Have you",
+      "Did you had",
+      "Did you have"
+     ],
+     "answer": 3
+    },
+    {
+     "id": "U6v2-CH-013",
+     "tag": "cp-ads",
+     "level": "B2",
+     "why": "The owners arranged the work and an architect did it: had + object + V3. The agent can follow with by.",
+     "hint": "Look at the end of the sentence: who did the work?",
+     "fb": [
+      "After have + object, use V3: converted.",
+      "Correct: they arranged it; the architect did it.",
+      "Past perfect: the owners did it themselves, which clashes with 'by an architect'.",
+      "A passive subject cannot be followed by this object."
+     ],
+     "err": "E13",
+     "lesson": 12,
+     "type": "cloze",
+     "stem": "The owners of Baan Suan Homestay ____ into a café by a young architect from Chiang Mai.",
+     "options": [
+      "had the old rice barn convert",
+      "had the old rice barn converted",
+      "had converted the old rice barn",
+      "were converted the old rice barn"
      ],
      "answer": 1
+    },
+    {
+     "id": "U6v2-CH-022",
+     "tag": "cp-vs-perfect",
+     "level": "B2",
+     "why": "A florist did the work, so had + object + V3. 'Had decorated every table' would mean we did it.",
+     "hint": "Who did the decorating, according to the first part of the sentence?",
+     "fb": [
+      "Correct: have + object + V3; the florist did it.",
+      "This makes 'had decorated' a past perfect: we did it ourselves.",
+      "For a finished job, use V3: decorated.",
+      "No 'to' in this causative."
+     ],
+     "err": "E13",
+     "lesson": 12,
+     "type": "cloze",
+     "stem": "The school hired a florist for the welcome dinner, so we had ____ before the Korean guests arrived.",
+     "options": [
+      "every table decorated with orchids",
+      "decorated every table with orchids",
+      "every table decorating with orchids",
+      "every table to decorate with orchids"
+     ],
+     "answer": 0
     }
    ]
   },
@@ -1816,129 +1774,125 @@ MOCKS.push({
    "instructions": "One part of each sentence is wrong. Find it.",
    "items": [
     {
-     "id": "U6-EI-001",
-     "tag": "causative-have",
-     "level": "B1",
-     "why": "Both verbs after have + object need V3: had her hair cut and dyed.",
-     "hint": "Check every verb after 'had her hair'.",
+     "id": "U6v2-BKA-15",
+     "tag": "cp-tense",
+     "level": "B2",
+     "why": "Last Friday is past: had.",
+     "hint": "Which part breaks a grammar rule? Check the form after have/get + object, and where the tense goes.",
      "fb": [
-      "This part is correct. Look again at the other underlined parts.",
-      "This part is correct. Look again at the other underlined parts.",
-      "This part is correct. Look again at the other underlined parts.",
-      "Correct: this part is wrong. It should be 'dyed'."
+      "Correct: Last Friday is past: had.",
+      "Not this one. Last Friday is past: had.",
+      "Not this one. Last Friday is past: had.",
+      "Close, but not quite. Last Friday is past: had."
      ],
-     "err": "E13",
      "lesson": 10,
      "type": "spot",
-     "stem": "(1) Last weekend, Ploy (2) had her hair (3) cut and (4) dye at a salon near the BTS station.",
+     "stem": "Error: Last Friday Pim has her teeth cleaned at the dentist.",
      "words": [
-      "Last weekend",
-      "had her hair",
-      "cut and",
-      "dye"
+      "has",
+      "Pim",
+      "her teeth",
+      "cleaned"
      ],
-     "answer": 3,
-     "fix": "dyed"
+     "answer": 0,
+     "fix": "Correct: Last Friday is past: had."
     },
     {
-     "id": "U6-EI-002",
-     "tag": "causative-have",
-     "level": "B1",
-     "why": "Have + object + V3 for a job someone else does: had the swimming pool refilled.",
-     "hint": "Who filled the pool? Check the verb after the object.",
+     "id": "U6v2-BKA-21",
+     "tag": "cp-dosupport",
+     "level": "B2",
+     "why": "Questions need did: Did you have…?",
+     "hint": "Which part breaks a grammar rule? Check the form after have/get + object, and where the tense goes.",
      "fb": [
-      "Correct: this part is wrong. It should be 'refilled'.",
-      "This part is correct. Look again at the other underlined parts.",
-      "This part is correct. Look again at the other underlined parts.",
-      "This part is correct. Look again at the other underlined parts."
+      "Not this one. Questions need did: Did you have…?",
+      "Correct: Questions need did: Did you have…?",
+      "Not this one. Questions need did: Did you have…?",
+      "Close, but not quite. Questions need did: Did you have…?"
      ],
-     "err": "E13",
      "lesson": 10,
      "type": "spot",
-     "stem": "The owners had the swimming pool (1) refill (2) before the first guests (3) arrived (4) this morning.",
+     "stem": "Error: Had you your bike repaired before the race?",
      "words": [
-      "refill",
-      "before",
-      "arrived",
-      "this"
+      "your bike",
+      "Had you",
+      "the race",
+      "repaired"
      ],
-     "answer": 0,
-     "fix": "refilled"
+     "answer": 1,
+     "fix": "Correct: Questions need did: Did you have…?"
     },
     {
-     "id": "U6-EI-004",
-     "tag": "causative-person",
-     "level": "B1",
-     "why": "Active make + person + base verb, without to: made us wait.",
-     "hint": "Check the verb after 'made us'.",
+     "id": "U6v2-EI-015",
+     "tag": "cp-thing",
+     "level": "B2",
+     "why": "A cake receives the action: plain passive, was made. 'Had made' makes the cake the baker.",
+     "hint": "The subject is the cake. Can a cake make something?",
      "fb": [
-      "Correct: this part is wrong. It should be 'wait'.",
+      "Correct: this part is wrong. It should be 'was made'.",
       "This part is correct. Look again at the other underlined parts.",
       "This part is correct. Look again at the other underlined parts.",
       "This part is correct. Look again at the other underlined parts."
      ],
-     "err": "bare-inf",
-     "lesson": 11,
+     "err": "active",
+     "lesson": 13,
      "type": "spot",
-     "stem": "The tour guide made us (1) to wait (2) outside the museum (3) while she (4) bought the tickets.",
+     "stem": "The wedding cake (1) had made by a famous baker (2) who had once (3) trained for years (4) in Paris.",
      "words": [
-      "to wait",
-      "outside",
-      "while",
-      "bought"
+      "had made",
+      "who",
+      "trained",
+      "in Paris"
      ],
      "answer": 0,
-     "fix": "wait"
+     "fix": "was made"
     },
     {
-     "id": "U6-EI-006",
-     "tag": "causative-person",
+     "id": "U6v2-BKA-28",
+     "tag": "cp-form",
      "level": "B1",
-     "why": "Get + person + to-infinitive: got her brother to carry the bags.",
-     "hint": "Which pattern follows get + person?",
+     "why": "have + object + V3: repaired.",
+     "hint": "Which part breaks a grammar rule? Check the form after have/get + object, and where the tense goes.",
      "fb": [
-      "This part is correct. Look again at the other underlined parts.",
-      "This part is correct. Look again at the other underlined parts.",
-      "Correct: this part is wrong. It should be 'to carry'.",
-      "This part is correct. Look again at the other underlined parts."
+      "Not this one. After have + object, use V3: repaired.",
+      "Not this one. have + object + V3: repaired.",
+      "Correct: have + object + V3: repaired.",
+      "Not this one. have + object + V3: repaired."
      ],
-     "err": "to-inf",
-     "lesson": 11,
+     "lesson": 10,
      "type": "spot",
-     "stem": "(1) Last week, Fah (2) finally got her brother (3) carry the shopping bags (4) because they were so heavy.",
+     "stem": "Error: Ann had her laptop repair at a shop near school.",
      "words": [
-      "Last week",
-      "finally",
-      "carry",
-      "because"
+      "Ann",
+      "near school",
+      "repair",
+      "her laptop"
      ],
      "answer": 2,
-     "fix": "to carry"
+     "fix": "Correct: have + object + V3: repaired."
     },
     {
-     "id": "U6-EI-007",
-     "tag": "object-pattern",
+     "id": "U6v2-NEW-N15",
+     "tag": "cp-experience",
      "level": "B1",
-     "why": "Prevent + person + from + -ing: prevents visitors from bringing food.",
-     "hint": "Which pattern follows prevent + person?",
+     "why": "A bad experience uses have + object + V3: had her handbag snatched. The base form 'snatch' is wrong after the object.",
+     "hint": "Check the verb that comes after 'had her handbag…'.",
      "fb": [
-      "Correct: this part is wrong. It should be 'from bringing'.",
       "This part is correct. Look again at the other underlined parts.",
       "This part is correct. Look again at the other underlined parts.",
+      "Correct: this part is wrong. It should be 'snatched'.",
       "This part is correct. Look again at the other underlined parts."
      ],
-     "err": "pattern-from",
-     "lesson": 12,
+     "lesson": 2,
      "type": "spot",
-     "stem": "The new rule prevents visitors (1) to bring food (2) into the galleries (3) or the (4) gift shop.",
+     "stem": "(1) On our last night, my cousin had her (2) handbag with her passport inside (3) snatch by a man (4) on a motorbike.",
      "words": [
-      "to bring",
-      "into",
-      "or",
-      "gift shop"
+      "On our last night",
+      "handbag",
+      "snatch",
+      "on a motorbike"
      ],
-     "answer": 0,
-     "fix": "from bringing"
+     "answer": 2,
+     "fix": "snatched"
     }
    ]
   },
@@ -1950,8 +1904,80 @@ MOCKS.push({
    "instructions": "Choose the best answer.",
    "items": [
     {
-     "id": "U6-CM-001",
-     "tag": "causative-have",
+     "id": "U6v2-CM-002",
+     "tag": "cp-experience",
+     "level": "B2",
+     "why": "The theft happened to Hana: she had her bag stolen while she was on the train.",
+     "hint": "Who stole what, and when?",
+     "fb": [
+      "This changes when it happened.",
+      "Past perfect: Hana stole a bag.",
+      "Correct: a bad experience: have + object + V3.",
+      "This makes Hana the thief."
+     ],
+     "lesson": 10,
+     "type": "equiv",
+     "given": "Someone stole Hana's bag while she was on the train.",
+     "stem": "Which sentence is closest in meaning?",
+     "options": [
+      "Hana's bag was stolen after she got off the train.",
+      "Hana had stolen a bag before she got on the train.",
+      "Hana had her bag stolen while she was on the train.",
+      "Hana stole someone's bag while she was on the train."
+     ],
+     "answer": 2
+    },
+    {
+     "id": "U6v2-CM-010",
+     "tag": "cp-modal",
+     "level": "B2",
+     "why": "The museum arranges and pays; a company does it: the museum is going to have its signs translated.",
+     "hint": "Who will do the translating, who arranges it, and when?",
+     "fb": [
+      "Correct: the museum arranges it and a company does it: get (= have) + object + V3.",
+      "This makes the museum the translator of another company's signs.",
+      "This says it has already happened.",
+      "This reverses who pays whom."
+     ],
+     "lesson": 13,
+     "type": "equiv",
+     "given": "The museum is going to pay a company to translate its signs.",
+     "stem": "Which sentence is closest in meaning?",
+     "options": [
+      "The museum is going to get its signs translated.",
+      "The museum is going to translate a company's signs.",
+      "The museum has had its signs translated by a company.",
+      "A company is going to pay the museum to translate its signs."
+     ],
+     "answer": 0
+    },
+    {
+     "id": "U6v2-NEW-N37",
+     "tag": "cp-vs-perfect",
+     "level": "B2",
+     "why": "'Had cooked the whole dinner herself' is the past perfect: Khun Noi did the work before the guests came. 'Had the whole dinner cooked' would mean someone else cooked it.",
+     "hint": "'Had cooked … herself': who held the pan?",
+     "fb": [
+      "This is causative (someone else cooks) and present.",
+      "Correct: had cooked (past perfect) = she did it, earlier.",
+      "This swaps the roles.",
+      "Causative: someone else cooked it for her."
+     ],
+     "lesson": 2,
+     "type": "equiv",
+     "given": "Before the guests arrived, Khun Noi had cooked the whole dinner herself.",
+     "stem": "Which sentence is closest in meaning?",
+     "options": [
+      "Khun Noi is having the whole dinner cooked for the guests.",
+      "Khun Noi did all the cooking herself before the guests arrived.",
+      "The guests had cooked the whole dinner before Khun Noi arrived.",
+      "Khun Noi had the whole dinner cooked before the guests arrived."
+     ],
+     "answer": 1
+    },
+    {
+     "id": "U6v2-CM-001",
+     "tag": "cp-who",
      "level": "B1",
      "why": "Someone did a job for Mai: Mai had her dress made (by a tailor).",
      "hint": "Who did the sewing, and who was it for?",
@@ -1963,111 +1989,39 @@ MOCKS.push({
      ],
      "lesson": 10,
      "type": "equiv",
-     "given": "A tailor made Mai's dress for her.",
+     "given": "A local tailor made Mai's school uniform for her.",
      "stem": "Which sentence is closest in meaning?",
      "options": [
-      "Mai made a dress for her tailor.",
-      "Mai had her dress made by a tailor.",
-      "Mai had made her dress for a tailor.",
-      "Mai was making her dress with a tailor."
+      "Mai made a school uniform for her tailor.",
+      "Mai had her school uniform made by a local tailor.",
+      "Mai had made her school uniform for a local tailor.",
+      "Mai was making her school uniform with a local tailor."
      ],
      "answer": 1
     },
     {
-     "id": "U6-CM-003",
-     "tag": "causative-person",
-     "level": "B1",
-     "why": "Make sb do becomes be made to do: the students were made to rewrite their reviews.",
-     "hint": "Was rewriting a choice or an order? Who gave the order?",
-     "fb": [
-      "This says there was no obligation.",
-      "Correct: passive make: be made + to-infinitive.",
-      "'Allowed' is permission; 'made' is force.",
-      "This reverses who forced whom."
-     ],
-     "lesson": 11,
-     "type": "equiv",
-     "given": "The teacher made the students rewrite their reviews.",
-     "stem": "Which sentence is closest in meaning?",
-     "options": [
-      "The students didn't have to rewrite their reviews.",
-      "The students were made to rewrite their reviews.",
-      "The students were allowed to rewrite their reviews.",
-      "The students made the teacher rewrite their reviews."
-     ],
-     "answer": 1
-    },
-    {
-     "id": "U6-CM-004",
-     "tag": "causative-person",
-     "level": "B1",
-     "why": "Let sb do in the passive is be allowed to do: we were allowed to use their bicycles.",
-     "hint": "Who gave permission, and whose bicycles were they?",
-     "fb": [
-      "This reverses who owns the bikes and who gives permission.",
-      "'Made' means forced, not permitted.",
-      "Correct: let has no passive; use be allowed to.",
-      "This reverses the people and makes it negative."
-     ],
-     "lesson": 11,
-     "type": "equiv",
-     "given": "Our host family let us use their bicycles.",
-     "stem": "Which sentence is closest in meaning?",
-     "options": [
-      "We let our host family use our bicycles.",
-      "We were made to use our host family's bicycles.",
-      "We were allowed to use our host family's bicycles.",
-      "Our host family wasn't allowed to use our bicycles."
-     ],
-     "answer": 2
-    },
-    {
-     "id": "U6-CM-006",
-     "tag": "object-pattern",
-     "level": "B1",
-     "why": "Must not = a prohibition = be not allowed to.",
-     "hint": "Is taking photos forbidden, unnecessary or welcome?",
-     "fb": [
-      "This says photos are requested.",
-      "'Don't have to' means it is not necessary, not forbidden.",
-      "This says photos are welcome.",
-      "Correct: must not = are not allowed to."
-     ],
-     "lesson": 12,
-     "type": "equiv",
-     "given": "Visitors must not take photos inside the main hall.",
-     "stem": "Which sentence is closest in meaning?",
-     "options": [
-      "Visitors are asked to take photos inside the main hall.",
-      "Visitors don't have to take photos inside the main hall.",
-      "Visitors are encouraged to take photos inside the main hall.",
-      "Visitors are not allowed to take photos inside the main hall."
-     ],
-     "answer": 3
-    },
-    {
-     "id": "U6-CM-007",
-     "tag": "object-pattern",
+     "id": "U6v2-NEW-N14",
+     "tag": "cp-ads",
      "level": "B2",
-     "why": "Need + -ing has the same passive meaning as need to be + V3: the room needs cleaning.",
-     "hint": "Who or what receives the cleaning, and when?",
+     "why": "Something bad happened to Nam, caused by the wind: had her sun hat blown into the river. 'Had blown her sun hat' means Nam did it.",
+     "hint": "Did Nam do it, or did it happen to her?",
      "fb": [
-      "This changes the time and says it already happened.",
-      "This makes the guests the cleaners.",
-      "Correct: need + -ing = need to be + V3.",
-      "This makes the room the cleaner."
+      "This says Nam did it.",
+      "Correct: a bad experience: have + object + V3.",
+      "Past perfect: Nam did it herself, and the time is wrong.",
+      "The original is a past event, not a prediction."
      ],
-     "lesson": 12,
+     "lesson": 2,
      "type": "equiv",
-     "given": "The hotel room needs to be cleaned before the next guests arrive.",
+     "given": "On the boat tour, the wind blew Nam's sun hat into the river.",
      "stem": "Which sentence is closest in meaning?",
      "options": [
-      "The hotel room was cleaned after the next guests arrived.",
-      "The next guests need to clean the room before they arrive.",
-      "The hotel room needs cleaning before the next guests arrive.",
-      "The hotel room needs to clean itself before the guests arrive."
+      "On the boat tour, Nam blew her sun hat into the river.",
+      "On the boat tour, Nam had her sun hat blown into the river.",
+      "Nam had blown her sun hat into the river before the boat tour.",
+      "On the next boat tour, Nam's sun hat will be blown into the river."
      ],
-     "answer": 2
+     "answer": 1
     }
    ]
   }

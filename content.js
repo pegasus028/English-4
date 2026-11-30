@@ -10,7 +10,8 @@
    item bank by tools/build-content.js and loaded after this one:
 
      data/topic-u5.js   Unit 5  When the Water Came      (Grammar Ladder + Words in Action)
-     data/topic-u6.js   Unit 6  Thailand Welcomes the World
+     data/topic-u6.js   Unit 6  Thailand Welcomes the World (v2, 30 Nov 2026: tools/build-u6v2.js)
+     data/topic-u6x.js  Unit 6 extra: out-of-scope stages, extra:true (never counted)
      data/topic-u7.js   Unit 7  Schools of Tomorrow        (Phase 2)
      data/topic-u8.js   Unit 8  "A New Study Finds…"       (Phase 2)
      data/tests.js      one triage + one unit check per unit (MOCKS)
@@ -197,12 +198,67 @@ var REMEDIATION = {
     activities: ['Two meanings: students write one sentence per meaning of <em>relief</em> and <em>inundate</em>.', 'No-passive wall: <em>subside</em> joins <em>happen</em> and <em>rise</em>.']
   },
 
-  /* ================================ UNIT 6 · causatives and verb patterns */
-  'causative-have': {
-    name: 'have / get something done: someone else does it for you',
-    principle: '<em>Have</em> + object + V3 means someone else does the job: <em>The hotel had the pool cleaned</em> (service) or <em>Guests had their bags stolen</em> (bad experience). <em>Get</em> + object + V3 means the same, less formally. The doer is not named. Compare the plain passive: <em>The pool was cleaned</em> — same job, no "arranged it" meaning.',
-    reteach: 'The student confuses <em>I had my hair cut</em> with the past perfect <em>I\'d cut my hair</em>, or writes <em>have it to clean</em>. Put the three slots up — have/get · object · V3 — and contrast "I did it" with "I arranged it". Questions and negatives use <em>do</em>: <em>Did you have it fixed?</em> Fixed when the student can turn a plain passive into a causative and say who did the work.',
-    activities: ['Concierge Desk: guests ask for things to be done; the concierge reports back with <em>had / got … done</em>.', 'Who did it? Sort: past perfect vs causative pairs.']
+  /* ======================= UNIT 6 v2 (30 Nov 2026) · Who really did it? The causative passive */
+  'cp-who': {
+    name: 'Who really did it? Active, be + V3, or have + thing + V3',
+    principle: 'Ask who really did the action. She did it herself: active (<em>Ploy cleaned the room</em>). A thing received it: be + V3, the Unit 5 passive (<em>The room was cleaned</em>). A person arranged it: have + thing + V3 (<em>Ploy had the room cleaned</em>). A thing that received the action never takes <em>had</em> + V3: <s>the gate had locked</s>, <em>the gate was locked</em>.',
+    reteach: 'Draw the tree "Who really did it?" and run five sentences through it aloud. Clues for "herself": <em>herself, by herself, she loves sewing, she is a hairdresser</em>. A thing cannot arrange a job; ask whether it did the action or received it. Fixed when the student names the branch before choosing the form.',
+    activities: ['Who did it? Sort: twelve hotel sentences into active / passive / causative passive.', 'Tree race: pairs say the branch, then the form.']
+  },
+  'cp-form': {
+    name: 'have / get + thing + V3: the form',
+    principle: 'A person arranged a job on her thing: <em>have</em> + the thing + V3 (<em>had her bike repaired</em>). The thing comes before the V3, and the last slot is always V3 (<s>had it repair</s>). <em>Get</em> + thing + V3 means the same, less formally. Add <em>by</em> + the doer only when you need to say who.',
+    reteach: 'Three slots on the board: have/get · thing · V3. The student writes <em>had it repair</em> or <em>had repaired it</em>: point at the slot order. Fixed when the student can turn "A locksmith copied Hana\'s key for her" into "Hana had her key copied".',
+    activities: ['Hotel services menu: guests can have their … + V3.', 'Slot cards: build ten sentences from have / thing / V3 cards.']
+  },
+  'cp-experience': {
+    name: 'A bad experience: had her bag stolen',
+    principle: 'The same pattern reports something unwanted done to a person\'s thing: <em>Pim had her phone stolen</em> (she did not arrange it). The person is the subject; the time goes on <em>have</em>. With the thing as subject use be + V3: <em>Her phone was stolen</em>.',
+    reteach: 'Contrast an arrangement (<em>had her hair cut</em>) with bad luck (<em>had her bag stolen</em>): same form, different meaning from the context. Fixed when the student can rewrite "Someone stole Hana\'s bag" as "Hana had her bag stolen".',
+    activities: ['Bad-luck reviews: rewrite five complaints with had + thing + V3.', 'Same form, two stories: arrangement or bad luck?']
+  },
+  'cp-tense': {
+    name: 'The time goes on have: is having · had · has had',
+    principle: 'Only <em>have</em> changes for the time, as <em>be</em> does in the passive: <em>are having it repaired</em> (now), <em>had it repaired</em> (finished past), <em>has had it repaired</em> (result now). The thing and the V3 never change.',
+    reteach: 'A time line with the Unit 5 shells: put the same thing + V3 after each form of <em>have</em>. The student writes <em>has</em> with <em>last Saturday</em>, or <em>repairing</em> after <em>having</em>: underline the time words first. Fixed when the student chooses the form of have from the time words alone.',
+    activities: ['Time machine: one job, six times (now, yesterday, since, tomorrow, should, need to).', 'Fine print: rewrite hotel promises with will have / can have.']
+  },
+  'cp-modal': {
+    name: 'Plans, offers and needs: going to have · can have · should have · need to have · after having',
+    principle: 'After <em>will, can, should</em> and <em>going to</em> use plain <em>have</em>: <em>we can have it cleaned</em>. After <em>need</em>, and after adjectives such as <em>eligible</em>, use <em>to have</em>: <em>you need to have it renewed</em>. After <em>after</em> or <em>before</em> use <em>having</em>: <em>after having it checked</em>. The thing and the V3 never change.',
+    reteach: 'One job on the board, five frames: going to have · can have · should have · need to have · after having. The student writes <em>need have</em> or <em>after have</em>: point at the word before the gap. Fixed when the student fills all five frames correctly.',
+    activities: ['Fine print: rewrite hotel promises with will have / can have.', 'Advice clinic: you should have it … / you need to have it …']
+  },
+  'cp-thing': {
+    name: 'The thing received it: be + V3, not had + V3',
+    principle: 'When a thing is the subject and it received the action, use <em>be</em> + V3 (<em>the sheets were changed</em>), or <em>had been</em> + V3 for an earlier past (<em>the bikes had been checked</em>). <em>Had</em> + V3 alone is active: it says the subject did the action, so <s>the bikes had checked</s> is wrong. A thing can be a doer (<em>the storm damaged the roof</em>); then the verb is active.',
+    reteach: 'Ask of every subject: did it do the action or receive it? Underline the subject first. Fixed when the student corrects five <s>had + V3</s> errors after things.',
+    activities: ['Review editor: correct the had + V3 errors in a guest review.', 'Doer or receiver? Sort ten subjects.']
+  },
+  'cp-ads': {
+    name: 'Services and bad luck in ads and reviews',
+    principle: 'Adverts sell services with have + thing + V3 (<em>guests can have their bags delivered</em>); reviews report bad luck with the same pattern (<em>we had our tent flooded</em>). A habit takes the present simple (<em>she gets her shoes polished every Friday</em>). Read the whole text before choosing.',
+    reteach: 'Give one advert and one review; find every have + thing + V3 and say whether it is a service or bad luck. Fixed when the student can rewrite a bad-luck sentence with the person as subject.',
+    activities: ['Write a hotel advert with three services.', 'Sarcastic review: the grammar still reports what was done to their things.']
+  },
+  'cp-dosupport': {
+    name: 'Questions and negatives with do: Did you have it fixed?',
+    principle: 'In the causative passive <em>have</em> is an ordinary verb, so questions and negatives use do / does / did: <em>Did you have it fixed?</em> <em>She didn\'t have it fixed.</em> Never <s>Had you it fixed?</s> After did / didn\'t, use plain <em>have</em>.',
+    reteach: 'Contrast with the past perfect, where <em>had</em> is the helper (<em>Had you finished?</em>). Here <em>have</em> is the main verb, so it needs <em>do</em>. Fixed when the student turns five statements into questions and negatives without moving <em>had</em>.',
+    activities: ['Front desk questions: guests ask Did you have … ? Staff answer No, we didn\'t have … .', 'Spot the wrong question: Had you / Did you have.']
+  },
+  'cp-vs-perfect': {
+    name: 'had it made ≠ had made it',
+    principle: '<em>had + thing + V3</em> = someone else did it (<em>She had a dress made</em>: a tailor made it). <em>had + V3 + thing</em> = the past perfect: she did it herself, before another past moment (<em>She had made a dress</em>). The order of the words decides who did the work.',
+    reteach: 'Two cards, same words, two orders. Ask "who did the work?" and look for the clue: can\'t sew / went to a salon (someone else) vs herself / by the time (she did it, earlier). Fixed when the student explains the difference in one sentence.',
+    activities: ['Pair cards: match had it made / had made it to the right picture.', 'Clue hunt: underline the words that tell you who did it.']
+  },
+  /* ============================ UNIT 6 extra (out of scope since 30 Nov 2026) */
+  'u6x-words': {
+    name: 'Unit 6 extra words: courteous, attire, cater to, nostalgic, skeptical, bespoke, gig economy',
+    principle: '<em>Courteous</em> = polite and respectful (noun <em>courtesy</em>); <em>attire</em> = clothes for an occasion (formal, uncountable); <em>cater to</em> a group = give them what they want; <em>nostalgic</em> = happy and a little sad about the past; <em>skeptical</em> = doubting a claim; <em>bespoke</em> = made to one customer\'s order; <em>the gig economy</em> = short freelance jobs, often through apps. Not on the Unit 6 test.',
+    reteach: 'Practice only. Teach with hotel notices and reviews, as for the ten unit words.',
+    activities: ['Word match: each word with a sign, an ad or a review line.']
   },
   'causative-person': {
     name: 'have sb do / get sb to do / make sb do / be made to do',
@@ -221,26 +277,39 @@ var REMEDIATION = {
     principle: 'A reviewer\'s tone is in the word choice, not the facts. <em>Nostalgic</em> looks back warmly; <em>sarcastic</em> says the opposite of what it means to mock; <em>skeptical</em> doubts the claims; <em>ambivalent</em> has mixed feelings. Read for signals: praise that is too strong, hedges, "used to", "I\'m not convinced".',
     reteach: 'The student reads a sarcastic review as praise and an ambivalent one as negative. Teach the signal words for each tone and have students write the same hotel in four tones, as in Review Remix. Fixed when the student can name the tone from two sentences and point to the signal.',
     activities: ['One hotel, four tones: rewrite the same facts in each voice.', 'Tone detector: ten short reviews, name the tone and the giveaway word.']
-  },
-  'u6-words-a': {
-    name: 'Unit 6 words 1–5: amenities, complimentary, hospitality, nostalgic, sarcastic',
-    principle: '<em>Amenities</em> are the facilities a place offers; <em>complimentary</em> = free, not "complementary"; <em>hospitality</em> is the welcome given to guests (and the industry); <em>nostalgic</em> and <em>sarcastic</em> are tones, not facts.',
-    reteach: 'Watch <em>complimentary / complementary</em> and <em>hospitality</em> for the industry sense. Teach with hotel ads and reviews, as the midterm does.',
-    activities: ['Ad rewrite: students add three amenities and one complimentary item to a hotel ad.', 'Tone tag: label review sentences nostalgic or sarcastic.']
-  },
-  'u6-words-b': {
-    name: 'Unit 6 words 6–10: skeptical, heritage, etiquette, gig economy, bespoke',
-    principle: '<em>Skeptical</em> doubts; <em>heritage</em> is what a culture inherits (sites, food, crafts); <em>etiquette</em> is the rules of polite behaviour; the <em>gig economy</em> is short jobs through apps; <em>bespoke</em> = made to order for one customer.',
-    reteach: 'Etiquette vs manners, heritage as uncountable, bespoke as an adjective before the noun. Use etiquette notices and tour descriptions.',
-    activities: ['Etiquette box: five rules for a temple visit using the word.', 'Gig economy debate: tuk-tuk apps and delivery riders in two sentences each.']
-  },
-  'u6-words-c': {
-    name: 'Unit 6 words 11–15: cater to, ambivalent, courteous, attire, live up to',
-    principle: '<em>Cater to</em> a group = provide what they want; <em>ambivalent</em> = mixed feelings; <em>courteous</em> = politely respectful; <em>attire</em> = clothing for an occasion (formal word); <em>live up to</em> expectations = be as good as promised.',
-    reteach: 'The phrasal verbs need their particles: <em>cater to</em>, <em>live up to</em>. <em>Attire</em> appears in dress-code notices; <em>courteous</em> in reviews of staff.',
-    activities: ['Review Remix sentence bank: one sentence per word in a review.', 'Dress code notice: rewrite a sign with <em>attire</em> and <em>are required to</em>.']
   }
 };
+
+/* Unit 6 v2 words: one tag per module (group x kind), so a missed triage or
+   unit-check question sends the student to the exact module that teaches it. */
+(function () {
+  var G = {
+    ad: {
+    name: 'Unit 6 words · What the ad promises: amenities, complimentary, eligible',
+    principle: '<em>Amenities</em> (plural noun) are the useful things a place offers (pool, gym, Wi-Fi). <em>Complimentary</em> = free, given by a business (with <em>i</em>; <em>complementary</em> with <em>e</em> = going well together). <em>Eligible</em> = allowed because you meet the rules: <em>eligible for</em> + noun, <em>eligible to</em> + verb; the opposite is <em>ineligible</em>; do not confuse with <em>illegible</em> (cannot be read).',
+    reteach: 'Read a hotel ad and its fine print: circle the amenities, the free things and who is eligible. Watch complimentary / complementary and eligible / illegible. Fixed when the student can explain what a guest gets and who gets it.',
+    activities: ['Ad rewrite: add three amenities, one complimentary item and one eligibility rule.', 'Fine-print detective: who is eligible, and for what?']
+  },
+    host: {
+    name: 'Unit 6 words · How a good host behaves: hospitality, etiquette, heritage',
+    principle: '<em>Hospitality</em> (uncountable) = a friendly, generous welcome for guests, and the hotel industry; the adjective is <em>hospitable</em>. <em>Etiquette</em> (uncountable) = the accepted rules of polite behaviour in a place (temple etiquette, table etiquette). <em>Heritage</em> (uncountable) = the buildings, traditions and culture a country keeps (a World Heritage Site); not <em>inheritance</em>.',
+    reteach: 'Three uncountable nouns: no <em>-s</em>. Hospitable before a noun. Etiquette is a group\'s rules; manners are a person\'s behaviour. Fixed when the student can use each in a sentence about visiting Ayutthaya.',
+    activities: ['Etiquette notice: five rules for a temple visit.', 'Heritage tour: describe one site with all three words.']
+  },
+    review: {
+    name: 'Unit 6 words · What the reviewer thinks: live up to, drawback, sarcastic, ambivalent',
+    principle: '<em>Live up to</em> (expectations, the photos, its reputation) = be as good as promised; both particles. A <em>drawback</em> (countable noun) = a disadvantage. <em>Sarcastic</em> = saying the opposite of what you mean, to mock (praise words + a bad fact); the noun is <em>sarcasm</em>. <em>Ambivalent</em> = having two opposite feelings at once (not <em>indifferent</em> = no feelings); the noun is <em>ambivalence</em>.',
+    reteach: 'Read three short reviews: did the place live up to the ad? What is the drawback? Is the writer sarcastic or ambivalent? Point to the signal words. Fixed when the student names the attitude and the evidence.',
+    activities: ['Review sorter: positive, sarcastic or ambivalent, and the giveaway words.', 'One hotel, three reviews: write them.']
+  },
+  };
+  var K = { meaning: 'meaning', family: 'family and collocation', context: 'in ads, notices and reviews' };
+  Object.keys(G).forEach(function (g) {
+    Object.keys(K).forEach(function (k) {
+      REMEDIATION['u6v-' + g + '-' + k] = { name: G[g].name + ' · ' + K[k], principle: G[g].principle, reteach: G[g].reteach, activities: G[g].activities };
+    });
+  });
+})();
 
 /* The unit files push onto these; data/tests.js pushes onto MOCKS. The first
    MOCK is the diagnostic the route screen opens with (Unit 5 Triage). */

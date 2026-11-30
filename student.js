@@ -253,7 +253,7 @@
   }
 
   /* --------------------------------------------------------------- views */
-  var VIEWS = ['plan', 'map', 'play', 'review', 'write', 'revise', 'vids', 'pods', 'faults', 'record', 'settings'];
+  var VIEWS = ['plan', 'map', 'extra', 'play', 'review', 'write', 'revise', 'vids', 'pods', 'faults', 'record', 'settings'];
   function show(v) {
     /* An award card left open would sit on top of whatever comes next and
        swallow every click, so changing view clears it — and cancels any award
@@ -268,7 +268,11 @@
     });
     /* Keep the address bar in step, so whatever is on screen can be linked to. */
     try { if (location.hash.replace('#', '') !== v) history.replaceState(null, '', '#' + v); } catch (e) {}
+    /* Where a finished module returns to: the tab it was opened from. Any
+       other tab resets it, so a Fault-list run never lands on Unit 6 extra. */
+    if (v !== 'map' && v !== 'extra' && v !== 'play' && v !== 'review') S.stageView = 'map';
     if (v === 'map') paintMap();
+    if (v === 'extra') paintExtra();
     if (v === 'plan') paintPlan();
     if (v === 'write' && window.WriteRoom) window.WriteRoom.paint();
     if (v === 'revise') paintRevise();
@@ -401,7 +405,7 @@
 
     /* Then each stage, in order, with the theory key of every module and
        the principle behind every rule it tests. */
-    C.TOPICS.forEach(function (t, ti) {
+    C.TOPICS.filter(function (t) { return !t.extra; }).forEach(function (t, ti) {
       var mine = {};
       html += '<section class="rvsec"><h3 class="rvh"><span class="rvh-n">' +
         String(ti + 1) + '</span>' + esc(t.name) + '</h3>';
@@ -453,7 +457,7 @@
      ===================================================================== */
   function paintVids() {
     var p = S.p;
-    var withVideo = C.TOPICS.filter(function (t) { return t.video; });
+    var withVideo = C.TOPICS.filter(function (t) { return t.video && !t.extra; });
     var html = '<div class="sect-h"><div><h2>Videos</h2>' +
       '<p style="color:var(--ink-2);font-size:.92rem;margin-top:4px">' +
       (withVideo.length
@@ -530,7 +534,7 @@
     /* A stage may carry several episodes: the stage's own `podcast` plus the
        `more` list in media.js (5a, 5b, 5c). All are listened-to under the
        stage's media record. */
-    C.TOPICS.forEach(function (t) {
+    C.TOPICS.filter(function (t) { return !t.extra; }).forEach(function (t) {
       var st = (typeof MEDIA !== 'undefined' && MEDIA[t.id]) || {};
       var more = (st.more || []).filter(function (x) { return x.podcast; });
       /* The stage's own episode is usually also the first `more` entry (5a):
@@ -852,7 +856,8 @@
     return hit;
   }
   function classCard(p) {
-    var exits = EX.exits || [], spirals = EX.spirals || [];
+    var exits = (EX.exits || []).filter(function (x) { return !x.extra; }),
+        spirals = (EX.spirals || []).filter(function (x) { return !x.extra; });
     if (!exits.length && !spirals.length) return '';
     var today = lessonToday();
     var pe = p.exits || {}, ps = p.sprints || {};
@@ -874,10 +879,15 @@
       '<div class="sect-h" style="margin-bottom:2px"><div><h2 style="font-size:1.15rem">In class</h2>' +
       '<p style="color:var(--ink-2);font-size:.88rem;margin-top:3px">' +
       (todays.length ? 'Today\'s exit ticket' + (todays.length > 1 ? ' and spiral' : '') + '. Your teacher opens them in the lesson.'
-                     : 'No lesson today. Earlier tickets and spirals stay open for revision.') + '</p></div>' +
+                     : 'No exit ticket today. Earlier tickets and spirals stay open for revision.') + '</p></div>' +
       (others.length ? '<button class="btn sm" id="class-more">' + (S.classAll ? 'Hide earlier' : 'Earlier ' + (others.length)) + '</button>' : '') + '</div>' +
       '<div class="ckstack">' + todays.join('') + (S.classAll ? others.join('') : '') + '</div></div>';
     return html;
+  }
+  /* An October lesson set opened from the Unit 6 extra tab returns there. */
+  function extraSet(r) {
+    if (!r || (r.kind !== 'sprint' && r.kind !== 'exit')) return false;
+    return (EX.exits || []).concat(EX.spirals || []).some(function (x) { return x.id === r.sprintKey && x.extra; });
   }
   function startExit(id) {
     var x = (EX.exits || []).filter(function (e) { return e.id === id; })[0];
@@ -1206,6 +1216,7 @@
     }
     for (var i = 0; i < C.TOPICS.length; i++) {
       var t = C.TOPICS[i];
+      if (t.extra) continue;
       for (var j = 0; j < t.levels.length; j++) {
         var lv = t.levels[j];
         for (var k = 0; k < lv.subs.length; k++) {
@@ -1230,19 +1241,30 @@
     return null;
   }
 
-  function paintMap() {
+  /* The Stages tab and the Unit 6 extra tab are drawn by the same code: the
+     Stages tab shows the in-scope stages, the extra tab the stages marked
+     extra:true (out of scope since 30 Nov 2026). */
+  function paintMap() { S.stageView = 'map'; paintStages(); }
+  function paintExtra() { S.stageView = 'extra'; paintStages(); }
+  function repaintStages() { if (S.stageView === 'extra') paintExtra(); else paintMap(); }
+  function paintStages() {
     var p = S.p;
-    var next = nextAction(p);
+    var isExtra = S.stageView === 'extra';
+    var host = $('#view-' + (isExtra ? 'extra' : 'map'));
+    var topics = C.TOPICS.filter(function (t) { return isExtra ? t.extra : !t.extra; });
+    var next = isExtra ? null : nextAction(p);
     /* On the very first paint the map opens itself at the system the student
        should work on next. Only the first: after that a closed system stays
        closed, or the "Complete modules" button could never fold one away. */
-    if (!S.mapPainted) {
+    if (!S.mapPainted && !isExtra) {
       S.mapPainted = true;
       if (S.sysOpen === null && next && next.t) { S.sysOpen = next.t.id; S.lvlOpen = next.lv.id; }
     }
 
     var html = '';
-    if (next) {
+    if (isExtra) {
+      html += extraIntro();
+    } else if (next) {
       html += '<button class="resume" id="resume">' +
         (next.t ? E.artBand(next.t.art, 'resume-art') : E.artBand('sim', 'resume-art')) +
         '<span class="resume-t">' +
@@ -1261,13 +1283,13 @@
         '</span></div>';
     }
 
-    html += '<div class="sect-h"><div><h2>Units and stages</h2>' +
+    if (!isExtra) html += '<div class="sect-h"><div><h2>Units and stages</h2>' +
       '<p style="color:var(--ink-2);font-size:.92rem;margin-top:4px">' + esc(P.rank(p).note) + '</p></div>' +
       '<span class="pill on">' + P.checksCleared(p) + ' of ' + E.Bank.allLevels().length + ' checks cleared</span></div>';
 
     html += '<div class="systems">';
 
-    C.TOPICS.forEach(function (t) {
+    topics.forEach(function (t) {
       var tp = P.topicPct(p, t);
       var allGreen = t.levels.every(function (lv) {
         var c = p.checks[lv.check.id]; return c && c.best >= E.PASS_CHECK;
@@ -1367,7 +1389,8 @@
     });
 
     html += '</div>';
-    $('#view-map').innerHTML = html;
+    if (isExtra) html += extraMedia(p);
+    host.innerHTML = html;
 
     var res = $('#resume');
     if (res) res.addEventListener('click', function () {
@@ -1378,27 +1401,142 @@
       else if (next.kind === 'sim') confirmSim(next.id);
       else if (next.kind === 'set') show('record');
     });
-    wireResources();
-    $('#view-map').querySelectorAll('[data-sys]').forEach(function (b) {
+    wireResources(host);
+    host.querySelectorAll('[data-sys]').forEach(function (b) {
       b.addEventListener('click', function () {
         S.sysOpen = S.sysOpen === b.dataset.sys ? null : b.dataset.sys;
-        paintMap();
+        repaintStages();
       });
     });
-    $('#view-map').querySelectorAll('[data-lvl]').forEach(function (b) {
+    host.querySelectorAll('[data-lvl]').forEach(function (b) {
       b.addEventListener('click', function () {
         S.lvlOpen = S.lvlOpen === b.dataset.lvl ? null : b.dataset.lvl;
-        paintMap();
+        repaintStages();
       });
     });
-    $('#view-map').querySelectorAll('[data-sub]').forEach(function (b) {
+    host.querySelectorAll('[data-sub]').forEach(function (b) {
       b.addEventListener('click', function () { openSub(b.dataset.sub); });
     });
-    $('#view-map').querySelectorAll('[data-check]').forEach(function (b) {
+    host.querySelectorAll('[data-check]').forEach(function (b) {
       b.addEventListener('click', function () { startCheck(b.dataset.check); });
     });
-    $('#view-map').querySelectorAll('[data-sim]').forEach(function (b) {
+    host.querySelectorAll('[data-sim]').forEach(function (b) {
       b.addEventListener('click', function () { confirmSim(b.dataset.sim); });
+    });
+    if (isExtra) wireExtraMedia(host);
+  }
+
+  /* ------------------------------------------------------- Unit 6 extra
+     Out of scope since 30 Nov 2026 (10 words, causative passive only), kept
+     for students who want more: the October grammar levels, seven dropped
+     words, the earlier podcasts and videos, and the October lesson sets. */
+  function extraIntro() {
+    return '<div class="card" style="padding:16px 18px;margin-bottom:14px">' +
+      '<h2 style="font-size:1.25rem">Unit 6 extra</h2>' +
+      '<p style="color:var(--ink-2);font-size:.92rem;margin-top:6px">Extra practice that is <strong>not on the Unit 6 test</strong>: ' +
+      'naming the doer (<em>have someone do</em>, <em>be made to</em>), verb patterns, seven more words, and the earlier podcasts and videos. ' +
+      'Nothing here counts towards your checks or rank. For the test, work in the Stages tab.</p></div>';
+  }
+  function extraEpisodes() {
+    var eps = [];
+    C.TOPICS.filter(function (t) { return t.extra; }).forEach(function (t) {
+      var st = (typeof MEDIA !== 'undefined' && MEDIA[t.id]) || {};
+      if (st.podcast) eps.push({ topic: t.id, title: st.podTitle || t.name, podcast: st.podcast, duration: st.duration, transcript: st.transcript });
+      (st.more || []).forEach(function (x) {
+        if (x.podcast && x.podcast !== st.podcast) eps.push({ topic: t.id, title: x.title, podcast: x.podcast, duration: x.duration, transcript: x.transcript });
+      });
+    });
+    return eps;
+  }
+  function extraVideos() {
+    var out = [];
+    C.TOPICS.filter(function (t) { return t.extra; }).forEach(function (t) {
+      var st = (typeof MEDIA !== 'undefined' && MEDIA[t.id]) || {};
+      if (st.video) out.push({ topic: t.id, title: st.vidTitle || t.name, video: st.video });
+      (st.moreVideos || []).forEach(function (v) { out.push({ topic: t.id, title: v.title, video: v.video }); });
+    });
+    return out;
+  }
+  function extraMedia(p) {
+    var html = '';
+    var vids = extraVideos();
+    if (vids.length) {
+      html += '<div class="sect-h" style="margin-top:26px"><div><h2>Earlier Unit 6 videos</h2>' +
+        '<p style="color:var(--ink-2);font-size:.92rem;margin-top:4px">From the October plan. The new Unit 6 videos are in the Videos tab.</p></div></div><div class="vidlist">';
+      vids.forEach(function (v) {
+        var id = ytId(v.video);
+        html += '<div class="vidrow"><h3>' + esc(v.title) + '</h3>' +
+          (id ? '<div class="ytbox"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/' + esc(id) + '?rel=0" title="' + esc(v.title) +
+            '" frameborder="0" allowfullscreen allow="accelerometer; encrypted-media; picture-in-picture" data-vid-topic="' + v.topic + '"></iframe></div>'
+            : '<p class="tiny">This video could not be read.</p>') + '</div>';
+      });
+      html += '</div>';
+    }
+    var eps = extraEpisodes();
+    if (eps.length) {
+      html += '<div class="sect-h" style="margin-top:26px"><div><h2>Earlier Unit 6 podcasts</h2>' +
+        '<p style="color:var(--ink-2);font-size:.92rem;margin-top:4px">From the October plan. The new Unit 6 episodes are in the Podcasts tab.</p></div></div><div class="podlist">';
+      eps.forEach(function (ep) {
+        html += '<div class="podrow"><h3>' + esc(ep.title) + (ep.duration ? ' <span style="color:var(--ink-3);font-weight:400;font-size:.85em">· ' + esc(ep.duration) + '</span>' : '') + '</h3>' +
+          '<audio class="pod-a" controls preload="none" data-pod-topic="' + ep.topic + '" src="' + esc(ep.podcast) + '"></audio>' +
+          '<p class="podrow-miss">This episode has not been recorded yet</p>' +
+          (ep.transcript ? '<details class="pod-tx" data-tx="' + esc(ep.transcript) + '"><summary style="cursor:pointer;color:var(--ink-2);font-size:.9rem">Read the transcript</summary>' +
+            '<div class="pod-tx-body" style="margin-top:8px;max-height:320px;overflow-y:auto;font-size:.92rem;color:var(--ink-2)"></div></details>' : '') + '</div>';
+      });
+      html += '</div>';
+    }
+    var sets = (EX.exits || []).filter(function (x) { return x.extra && x.items.length; }).map(function (x) { return ['exit', x]; })
+      .concat((EX.spirals || []).filter(function (x) { return x.extra && x.items.length; }).map(function (x) { return ['spiral', x]; }));
+    if (sets.length) {
+      var pe = p.exits || {}, ps = p.sprints || {};
+      html += '<div class="sect-h" style="margin-top:26px"><div><h2>October lesson sets</h2>' +
+        '<p style="color:var(--ink-2);font-size:.92rem;margin-top:4px">Short quizzes from the earlier Unit 6 plan. Some questions go beyond the new Unit 6.</p></div></div><div class="ckstack">';
+      sets.forEach(function (k) {
+        var x = k[1], rec = k[0] === 'exit' ? pe[x.id] : ps[x.id];
+        html += '<button class="ckrow' + (rec ? ' done' : '') + '" data-x' + k[0] + '="' + x.id + '">' +
+          '<span class="ck-box">' + (rec ? '\u2713' : '') + '</span>' +
+          '<span class="ck-txt"><span class="ck-name">' + esc(x.name) + '</span>' +
+          '<span class="ck-sub">' + x.items.length + ' questions</span></span>' +
+          '<span class="ck-go">' + (rec ? pct(rec.score != null ? rec.score : rec.last) + '%' : 'Open \u2192') + '</span></button>';
+      });
+      html += '</div>';
+    }
+    return html;
+  }
+  function wireExtraMedia(host) {
+    host.querySelectorAll('audio[data-pod-topic]').forEach(function (a) { wirePodAudio(a, a.dataset.podTopic); });
+    host.querySelectorAll('details.pod-tx').forEach(function (d) {
+      d.addEventListener('toggle', function () {
+        if (!d.open || d.dataset.loaded) return;
+        d.dataset.loaded = '1';
+        var body = d.querySelector('.pod-tx-body');
+        body.textContent = 'Loading\u2026';
+        fetch(d.dataset.tx).then(function (r) { return r.ok ? r.text() : Promise.reject(); })
+          .then(function (t) {
+            body.innerHTML = t.split(/\n+/).filter(function (l) { return l.trim(); })
+              .map(function (l) { return '<p style="margin:0 0 6px">' + esc(l) + '</p>'; }).join('');
+          })
+          .catch(function () { body.textContent = 'The transcript could not be loaded.'; body.dataset.loaded = ''; });
+      });
+    });
+    host.querySelectorAll('iframe[data-vid-topic]').forEach(function (f) {
+      var once = false;
+      function mark() {
+        if (once) return;
+        once = true;
+        var r = mediaRec(f.dataset.vidTopic);
+        r.videoOpens = (r.videoOpens || 0) + 1;
+        r.last = new Date().toISOString();
+        syncSoon();
+      }
+      f.addEventListener('mouseenter', mark);
+      f.addEventListener('touchstart', mark, { passive: true });
+    });
+    host.querySelectorAll('[data-xexit]').forEach(function (b) {
+      b.addEventListener('click', function () { startExit(b.dataset.xexit); S.planReturn = false; });
+    });
+    host.querySelectorAll('[data-xspiral]').forEach(function (b) {
+      b.addEventListener('click', function () { startSpiral(b.dataset.xspiral); S.planReturn = false; });
     });
   }
 
@@ -1445,8 +1583,8 @@
       '<button class="btn ghost wide" data-close>Close</button>');
   }
 
-  function wireResources() {
-    $('#view-map').querySelectorAll('.res[data-act]').forEach(function (btn) {
+  function wireResources(host) {
+    (host || $('#view-map')).querySelectorAll('.res[data-act]').forEach(function (btn) {
       var tid = btn.dataset.topic, act = btn.dataset.act;
       var t = E.Bank.topic(tid);
       if (!t) return;
@@ -1454,7 +1592,7 @@
       if (act === 'open') {
         btn.addEventListener('click', function (ev) {
           ev.stopPropagation();
-          if (S.sysOpen === tid) { S.sysOpen = null; paintMap(); return; }
+          if (S.sysOpen === tid) { S.sysOpen = null; repaintStages(); return; }
           S.sysOpen = tid;
           /* Open the level this student should actually work on next, so the
              button lands them somewhere rather than on a list of three boxes. */
@@ -1469,7 +1607,7 @@
             if (unfinished || !ck || ck.best < E.PASS_CHECK) { target = lv; break; }
           }
           S.lvlOpen = target.id;
-          paintMap();
+          repaintStages();
           var el = document.querySelector('[data-lvl="' + target.id + '"]');
           if (el) el.scrollIntoView({ block: 'center', behavior: 'smooth' });
         });
@@ -1600,7 +1738,7 @@
     var lvl = explainLevel(), tx = lessonText(s, lvl);
     var th = s.theory;
     var html = '<div class="play">' +
-      '<div class="play-top"><button class="btn ghost sm" id="p-back">← Stages</button>' +
+      '<div class="play-top"><button class="btn ghost sm" id="p-back">' + (S.stageView === 'extra' && !S.planReturn ? '← Unit 6 extra' : '← Stages') + '</button>' +
       '<span style="flex:1"></span><span class="qcount">' + esc(t.code) + ' · Level ' + lv.n + '</span></div>' +
       '<div class="card theory">' +
       E.artBand(t.art) +
@@ -1619,7 +1757,7 @@
     $('#view-play').innerHTML = html;
     show('play');
     var card = $('#view-play .theory');
-    $('#p-back').addEventListener('click', function () { if (window.Reader) Reader.stop(); show(S.planReturn ? 'plan' : 'map'); });
+    $('#p-back').addEventListener('click', function () { if (window.Reader) Reader.stop(); show(S.planReturn ? 'plan' : (S.stageView === 'extra' ? 'extra' : 'map')); });
     Array.prototype.forEach.call(document.querySelectorAll('#view-play [data-xlvl]'), function (b) {
       b.addEventListener('click', function () {
         var y = window.scrollY; setExplainLevel(b.getAttribute('data-xlvl')); openSub(subId);
@@ -1762,7 +1900,7 @@
       if (r.results.length && !confirm('Leave now? This attempt will not be saved.')) return;
       stopTimer(); S.run = null;
       if (S.sprintClock) { clearInterval(S.sprintClock); S.sprintClock = null; }
-      if (S.planReturn) { S.planReturn = false; show('plan'); } else show('map');
+      if (S.planReturn) { S.planReturn = false; show('plan'); } else show(S.stageView === 'extra' ? 'extra' : 'map');
     });
 
     var hintBtn = $('#p-hint');
@@ -1911,7 +2049,7 @@
     }
     html += '<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">' +
       '<button class="btn primary" id="r-map">' +
-        (r.kind === 'sprint' || r.kind === 'exit' || r.kind === 'speed' ? 'Back to your route' : S.planReturn ? 'Back to the checklist' : 'Back to the stages') +
+        (extraSet(r) ? 'Back to Unit 6 extra' : r.kind === 'sprint' || r.kind === 'exit' || r.kind === 'speed' ? 'Back to your route' : S.planReturn ? 'Back to the checklist' : 'Back to the stages') +
       '</button>' +
       (r.kind === 'module' || r.kind === 'check' ? '<button class="btn" id="r-again">Try again</button>' : '') +
       (r.kind === 'speed' ? '<button class="btn primary" id="r-speed">Another twenty</button>' : '') +
@@ -1930,8 +2068,9 @@
     $('#r-map').addEventListener('click', function () {
       var wasSpeed = r.kind === 'speed';
       S.run = null;
+      if (extraSet(r)) { S.planReturn = false; show('extra'); return; }
       if (r.kind === 'sprint' || r.kind === 'exit' || wasSpeed) { S.planReturn = false; show('plan'); return; }
-      if (S.planReturn) { S.planReturn = false; show('plan'); } else show('map');
+      if (S.planReturn) { S.planReturn = false; show('plan'); } else show(S.stageView === 'extra' ? 'extra' : 'map');
     });
     var again = $('#r-again');
     if (again) again.addEventListener('click', function () {
@@ -2147,7 +2286,7 @@
     var blank = [];
     x.answers.forEach(function (a, i) { if (a == null) blank.push(i + 1); });
     modal('<p class="kicker">Before you submit</p>' +
-      '<h3 style="font-size:1.2rem">' + (blank.length ? blank.length + ' unanswered' : 'All 20 answered') + '</h3>' +
+      '<h3 style="font-size:1.2rem">' + (blank.length ? blank.length + ' unanswered' : 'All ' + x.answers.length + ' answered') + '</h3>' +
       '<p style="color:var(--ink-2);font-size:.92rem">' +
       (blank.length ? 'Questions ' + blank.slice(0, 14).join(', ') + (blank.length > 14 ? '…' : '') +
         ' are still blank. There is no penalty for a guess here, and a guess you get wrong still tells the app where to send you.'

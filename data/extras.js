@@ -1044,128 +1044,8 @@ window.EXTRAS = {
    "unit": 6,
    "lesson": 10,
    "name": "L10 · Passive vs causative",
-   "items": [
-    {
-     "id": "U6-CH-002",
-     "tag": "causative-have",
-     "level": "B1",
-     "why": "The owners arranged it and painters did it: had + it + V3. 'Last month' needs the past simple of have.",
-     "hint": "'Last month' is past. Who held the brushes?",
-     "fb": [
-      "After have + object, use V3: repainted.",
-      "Correct: past causative: had + it + V3.",
-      "The past perfect needs an earlier past time, and it says the owners painted it themselves.",
-      "'Last month' is past, so use had."
-     ],
-     "err": "E13",
-     "lesson": 10,
-     "type": "cloze",
-     "stem": "The hotel lobby looks much brighter now because the owners ____ last month.",
-     "options": [
-      "had it repaint",
-      "had it repainted",
-      "had repainted it",
-      "have it repainted"
-     ],
-     "answer": 1
-    },
-    {
-     "id": "U6-CH-005",
-     "tag": "causative-have",
-     "level": "B2",
-     "why": "Have + object + V3 also describes a bad experience that someone else caused: she had her wallet stolen.",
-     "hint": "Did Mrs Clarke do the stealing, or did it happen to her?",
-     "fb": [
-      "This makes Mrs Clarke a thief.",
-      "Correct: a bad experience: have + object + V3.",
-      "The past perfect means she stole her own wallet.",
-      "This makes Mrs Clarke the thief."
-     ],
-     "lesson": 10,
-     "type": "cloze",
-     "stem": "Mrs Clarke ____ on the night train to Chiang Mai, so she had to call her bank at 3 a.m.",
-     "options": [
-      "stole a wallet herself",
-      "had her wallet stolen",
-      "had stolen her wallet",
-      "was stealing her wallet"
-     ],
-     "answer": 1
-    },
-    {
-     "id": "U6-CH-012",
-     "tag": "causative-have",
-     "level": "B1",
-     "why": "A thing that receives the action takes a plain passive: was rebuilt. Only a person can 'have something rebuilt'.",
-     "hint": "The subject is a roof. Does it build, or is it built?",
-     "fb": [
-      "This makes the roof the builder.",
-      "Correct: the roof receives the action: plain passive.",
-      "This makes the roof the builder.",
-      "A roof cannot arrange a job."
-     ],
-     "lesson": 10,
-     "type": "cloze",
-     "stem": "The temple's old wooden roof ____ in 2019 after a storm damaged it.",
-     "options": [
-      "rebuilt",
-      "was rebuilt",
-      "had rebuilt",
-      "had it rebuilt"
-     ],
-     "answer": 1
-    },
-    {
-     "id": "U6-EI-001",
-     "tag": "causative-have",
-     "level": "B1",
-     "why": "Both verbs after have + object need V3: had her hair cut and dyed.",
-     "hint": "Check every verb after 'had her hair'.",
-     "fb": [
-      "This part is correct. Look again at the other underlined parts.",
-      "This part is correct. Look again at the other underlined parts.",
-      "This part is correct. Look again at the other underlined parts.",
-      "Correct: this part is wrong. It should be 'dyed'."
-     ],
-     "err": "E13",
-     "lesson": 10,
-     "type": "spot",
-     "stem": "(1) Last weekend, Ploy (2) had her hair (3) cut and (4) dye at a salon near the BTS station.",
-     "words": [
-      "Last weekend",
-      "had her hair",
-      "cut and",
-      "dye"
-     ],
-     "answer": 3,
-     "fix": "dyed"
-    },
-    {
-     "id": "U6-VO-002",
-     "tag": "u6-words-a",
-     "level": "B1",
-     "why": "Complimentary (for things a hotel gives) = free. 'Flattering' is the other meaning, used for remarks.",
-     "hint": "Do guests pay extra for the water?",
-     "fb": [
-      "Correct: complimentary = given free.",
-      "Complimentary can mean praising (a complimentary remark), but bottles of water cannot praise anyone.",
-      "Imported = brought from another country.",
-      "Expensive is close to the opposite."
-     ],
-     "lesson": 10,
-     "type": "choose",
-     "stem": "All guests receive [complimentary] bottles of water and fresh fruit. Closest meaning:",
-     "options": [
-      "free",
-      "flattering",
-      "imported",
-      "expensive"
-     ],
-     "answer": 0,
-     "word": "complimentary",
-     "kind": "meaning"
-    }
-   ]
+   "items": [],
+   "extra": true
   },
   {
    "id": "u6-x11",
@@ -1292,7 +1172,8 @@ window.EXTRAS = {
      "word": "sarcastic",
      "kind": "context"
     }
-   ]
+   ],
+   "extra": true
   },
   {
    "id": "u6-x12",
@@ -1393,33 +1274,9 @@ window.EXTRAS = {
      ],
      "answer": 0,
      "fix": "from bringing"
-    },
-    {
-     "id": "U6-VG-010",
-     "tag": "u6-words-b",
-     "level": "B2",
-     "why": "Bespoke = made specially for one customer, so every ring is different.",
-     "hint": "How could a jeweller make sure that no two rings ever match?",
-     "fb": [
-      "Correct: made for each customer.",
-      "Nostalgic describes a feeling about the past; it does not explain why no two rings are the same.",
-      "Skeptical describes people who doubt something; a ring cannot doubt anything.",
-      "Complimentary means free; being free does not make every ring different."
-     ],
-     "lesson": 12,
-     "type": "choose",
-     "stem": "The jeweller in the old town makes ____ rings, so no two are ever the same.",
-     "options": [
-      "bespoke",
-      "nostalgic",
-      "skeptical",
-      "complimentary"
-     ],
-     "answer": 0,
-     "word": "bespoke",
-     "kind": "context"
     }
-   ]
+   ],
+   "extra": true
   },
   {
    "id": "u6-x13",
@@ -1475,7 +1332,7 @@ window.EXTRAS = {
     },
     {
      "id": "U6-CH-027",
-     "tag": "causative-have",
+     "tag": "cp-form",
      "level": "C1",
      "why": "Something unwelcome happened to the travellers: had + object + V3. 'Had cancelled' would mean they chose to cancel.",
      "hint": "Did the travellers cancel it, or did it happen to them?",
@@ -1496,58 +1353,9 @@ window.EXTRAS = {
       "were cancelled our flight"
      ],
      "answer": 1
-    },
-    {
-     "id": "U6-EI-015",
-     "tag": "causative-have",
-     "level": "B2",
-     "why": "A cake receives the action: plain passive, was made. 'Had made' makes the cake the baker.",
-     "hint": "The subject is the cake. Can a cake make something?",
-     "fb": [
-      "Correct: this part is wrong. It should be 'was made'.",
-      "This part is correct. Look again at the other underlined parts.",
-      "This part is correct. Look again at the other underlined parts.",
-      "This part is correct. Look again at the other underlined parts."
-     ],
-     "err": "active",
-     "lesson": 13,
-     "type": "spot",
-     "stem": "The wedding cake (1) had made by a famous baker (2) who (3) had trained (4) in Paris.",
-     "words": [
-      "had made",
-      "who",
-      "had trained",
-      "in Paris"
-     ],
-     "answer": 0,
-     "fix": "was made"
-    },
-    {
-     "id": "U6-VG-013",
-     "tag": "u6-words-c",
-     "level": "B1",
-     "why": "Courteous = polite and respectful, even with rude guests.",
-     "hint": "Which word goes with 'patient' to describe good behaviour?",
-     "fb": [
-      "Sarcastic is mocking; 'patient' shows she stayed polite.",
-      "Nothing here is about the past.",
-      "Correct: polite and respectful.",
-      "Ambivalent describes mixed feelings, not behaviour."
-     ],
-     "lesson": 13,
-     "type": "choose",
-     "stem": "The receptionist stayed ____ and patient, even with the guest who shouted at her.",
-     "options": [
-      "sarcastic",
-      "nostalgic",
-      "courteous",
-      "ambivalent"
-     ],
-     "answer": 2,
-     "word": "courteous",
-     "kind": "context"
     }
-   ]
+   ],
+   "extra": true
   }
  ],
  "spirals": [
@@ -2173,54 +1981,6 @@ window.EXTRAS = {
    "minutes": 5,
    "items": [
     {
-     "id": "U6-CH-010",
-     "tag": "causative-have",
-     "level": "B1",
-     "why": "Get + object + V3 means the same as have + object + V3 and is less formal: get it fixed.",
-     "hint": "Who fixes the zip: you or someone at the market?",
-     "fb": [
-      "Correct: get + object + V3 = have it done (less formal).",
-      "The object goes before the V3: get it fixed.",
-      "After get + object, use V3 for a service: fixed.",
-      "No 'to' here: get it fixed."
-     ],
-     "err": "E13",
-     "lesson": 10,
-     "type": "cloze",
-     "stem": "Don't worry about the broken zip on your bag. We can ____ at the market for 50 baht.",
-     "options": [
-      "get it fixed",
-      "get fixed it",
-      "get it fixing",
-      "get it to fix"
-     ],
-     "answer": 0
-    },
-    {
-     "id": "U6-CH-023",
-     "tag": "causative-have",
-     "level": "B1",
-     "why": "A dentist did it, so had + object + V3: I had my teeth cleaned.",
-     "hint": "Who cleans your teeth at a dental clinic?",
-     "fb": [
-      "Correct: the dentist did it: have + object + V3.",
-      "Past perfect: you cleaned them yourself.",
-      "This says you were cleaning them yourself.",
-      "No 'to' after have + object: had my teeth cleaned."
-     ],
-     "err": "E13",
-     "lesson": 10,
-     "type": "cloze",
-     "stem": "I ____ at the dental clinic on Sukhumvit Road last week. It only took twenty minutes.",
-     "options": [
-      "had my teeth cleaned",
-      "had cleaned my teeth",
-      "was cleaning my teeth",
-      "had my teeth to clean"
-     ],
-     "answer": 0
-    },
-    {
      "id": "U6-SP-001",
      "tag": "form-tense",
      "level": "B1",
@@ -2267,58 +2027,9 @@ window.EXTRAS = {
       "have been occurred"
      ],
      "answer": 0
-    },
-    {
-     "id": "U6-VO-007",
-     "tag": "u6-words-b",
-     "level": "B1",
-     "why": "Heritage = traditions, buildings and culture passed down from earlier generations.",
-     "hint": "Ayutthaya was the old capital. What does it keep from the past?",
-     "fb": [
-      "Cultural heritage is made by people, not nature.",
-      "Tourism may grow because of heritage, but it is not the meaning.",
-      "Heritage comes from the past.",
-      "Correct: heritage = buildings, customs and traditions passed down from the past."
-     ],
-     "lesson": 10,
-     "type": "choose",
-     "stem": "Ayutthaya is protected because of its rich cultural [heritage]. Closest meaning:",
-     "options": [
-      "natural beauty",
-      "tourist industry",
-      "modern buildings",
-      "traditions from the past"
-     ],
-     "answer": 3,
-     "word": "heritage",
-     "kind": "meaning"
-    },
-    {
-     "id": "U6-CV-001",
-     "tag": "causative-have",
-     "level": "B1",
-     "why": "'That's perfect… I need it for a meeting tomorrow' shows the receptionist offered a quick service: have it cleaned and returned by tonight.",
-     "hint": "Read the guest's next line first. What does she need, and by when?",
-     "fb": [
-      "The shirt was stained this morning, and the guest thanks her.",
-      "Correct: it offers the service in time for tomorrow.",
-      "Next month is too late for tomorrow's meeting.",
-      "Three days is too late for tomorrow's meeting."
-     ],
-     "lesson": 10,
-     "type": "cloze",
-     "passage": "Situation: At a hotel reception\n\nGuest: Hi. I spilt coffee on my white shirt this morning. Is there a laundry service?\n\nReceptionist: Yes, of course. ___(1)___\n\nGuest: That's perfect, thank you. I need it for a meeting tomorrow.",
-     "blank": "(1)",
-     "stem": "Choose the best answer for (1).",
-     "options": [
-      "I'm afraid we had it cleaned yesterday.",
-      "We can have it cleaned and returned by tonight.",
-      "We can clean it for you if you bring it next month.",
-      "You'll need to have it cleaned at a shop across town; it takes three days."
-     ],
-     "answer": 1
     }
-   ]
+   ],
+   "extra": true
   },
   {
    "id": "u6-sp12",
@@ -2327,54 +2038,6 @@ window.EXTRAS = {
    "name": "Monday spiral · 7 Dec",
    "minutes": 5,
    "items": [
-    {
-     "id": "U6-CH-013",
-     "tag": "causative-have",
-     "level": "B2",
-     "why": "The owners arranged the work and an architect did it: had + object + V3. The agent can follow with by.",
-     "hint": "Look at the end of the sentence: who did the work?",
-     "fb": [
-      "After have + object, use V3: converted.",
-      "Correct: they arranged it; the architect did it.",
-      "Past perfect: the owners did it themselves, which clashes with 'by an architect'.",
-      "A passive subject cannot be followed by this object."
-     ],
-     "err": "E13",
-     "lesson": 12,
-     "type": "cloze",
-     "stem": "The owners of Baan Suan Homestay ____ into a café by a young architect from Chiang Mai.",
-     "options": [
-      "had the old rice barn convert",
-      "had the old rice barn converted",
-      "had converted the old rice barn",
-      "were converted the old rice barn"
-     ],
-     "answer": 1
-    },
-    {
-     "id": "U6-CH-022",
-     "tag": "causative-have",
-     "level": "B2",
-     "why": "A florist did the work, so had + object + V3. 'Had decorated every table' would mean we did it.",
-     "hint": "Who did the decorating, according to the first part of the sentence?",
-     "fb": [
-      "Correct: have + object + V3; the florist did it.",
-      "This makes 'had decorated' a past perfect: we did it ourselves.",
-      "For a finished job, use V3: decorated.",
-      "No 'to' in this causative."
-     ],
-     "err": "E13",
-     "lesson": 12,
-     "type": "cloze",
-     "stem": "The school hired a florist for the welcome dinner, so we had ____ before the Korean guests arrived.",
-     "options": [
-      "every table decorated with orchids",
-      "decorated every table with orchids",
-      "every table decorating with orchids",
-      "every table to decorate with orchids"
-     ],
-     "answer": 0
-    },
     {
      "id": "U6-SP-003",
      "tag": "modal-passive",
@@ -2424,31 +2087,6 @@ window.EXTRAS = {
      "answer": 1
     },
     {
-     "id": "U6-VG-007",
-     "tag": "u6-words-b",
-     "level": "B1",
-     "why": "Heritage = culture and buildings from the past that we keep for the future.",
-     "hint": "What do we protect for future generations?",
-     "fb": [
-      "Correct: heritage = buildings and culture passed down.",
-      "Etiquette is polite rules.",
-      "A temple is not a facility like a gym.",
-      "The gig economy is a kind of work, not something from the past."
-     ],
-     "lesson": 12,
-     "type": "choose",
-     "stem": "Wat Arun is an important part of Bangkok's ____, so it must be protected for future generations.",
-     "options": [
-      "heritage",
-      "etiquette",
-      "amenities",
-      "gig economy"
-     ],
-     "answer": 0,
-     "word": "heritage",
-     "kind": "context"
-    },
-    {
      "id": "U6-CV-002",
      "tag": "object-pattern",
      "level": "B2",
@@ -2473,7 +2111,8 @@ window.EXTRAS = {
      ],
      "answer": 3
     }
-   ]
+   ],
+   "extra": true
   },
   {
    "id": "u6-sp13",
@@ -2507,7 +2146,7 @@ window.EXTRAS = {
     },
     {
      "id": "U6-CH-018",
-     "tag": "causative-have",
+     "tag": "cp-form",
      "level": "C1",
      "why": "The wind did it to the owners' roofs: had + object + V3. 'Were blown off their roofs' means the owners flew off.",
      "hint": "What happened to the roofs, and who or what caused it?",
@@ -2576,31 +2215,6 @@ window.EXTRAS = {
      "answer": 2
     },
     {
-     "id": "U6-VF-011",
-     "tag": "u6-words-c",
-     "level": "B2",
-     "why": "A caterer provides food for events; catering is the service; cater (to/for) is the verb.",
-     "hint": "After 'hired a', do we need a person or an activity?",
-     "fb": [
-      "Cater is the verb.",
-      "Correct: a caterer = a person or company that provides food for events.",
-      "Catered is a verb form.",
-      "Catering is the activity or service, not the person."
-     ],
-     "lesson": 13,
-     "type": "choose",
-     "stem": "The school hired a ____ to provide the food for the international fair.",
-     "options": [
-      "cater",
-      "caterer",
-      "catered",
-      "catering"
-     ],
-     "answer": 1,
-     "word": "cater to",
-     "kind": "family"
-    },
-    {
      "id": "U6-CV-003",
      "tag": "causative-person",
      "level": "B2",
@@ -2625,7 +2239,8 @@ window.EXTRAS = {
      ],
      "answer": 3
     }
-   ]
+   ],
+   "extra": true
   }
  ]
 };

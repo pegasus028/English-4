@@ -5,7 +5,7 @@
 var fs = require('fs'), path = require('path'), vm = require('vm');
 var ROOT = path.join(__dirname, '..');
 var ctx = { window: {}, console: console }; ctx.window = ctx; vm.createContext(ctx);
-['content.js', 'data/topic-u5.js', 'data/topic-u6.js', 'media.js', 'data/tests.js', 'data/extras.js', 'content-export.js'].forEach(function (f) {
+['content.js', 'data/topic-u5.js', 'data/topic-u6.js', 'data/topic-u6x.js', 'media.js', 'data/tests.js', 'data/extras.js', 'content-export.js'].forEach(function (f) {
   var p = path.join(ROOT, f); if (fs.existsSync(p)) vm.runInContext(fs.readFileSync(p, 'utf8'), ctx, { filename: f });
 });
 var C = ctx.CONTENT, EX = ctx.EXTRAS || { exits: [], spirals: [] };

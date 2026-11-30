@@ -207,7 +207,7 @@
     var rows = Object.keys(agg).map(function (t) {
       var x = agg[t];
       return { tag: t, attempts: x.a, rate: x.a ? 1 - x.c / x.a : 0, name: (C.REMEDIATION[t] || {}).name || t };
-    }).filter(function (r) { return r.attempts >= 3; });
+    }).filter(function (r) { return r.attempts >= 3 && (!P.inScopeTag || P.inScopeTag(r.tag)); });   /* Unit 6 extra and retired tags stay out */
     rows.sort(function (a, b) { return b.rate - a.rate; });
     rows = rows.slice(0, 8);
     if (!rows.length) { $('#heat').innerHTML = '<p class="tiny">Not enough answers yet to show a pattern.</p>'; return; }
@@ -227,7 +227,7 @@
       C.TOPICS.forEach(function (t) { sums[t.id] += P.topicPct(p, t); });
     });
     var n = T.roster.length;
-    var rows = C.TOPICS.map(function (t) {
+    var rows = C.TOPICS.filter(function (t) { return !t.extra; }).map(function (t) {
       return { code: t.code, name: t.name, pct: Math.round(sums[t.id] / n) };
     }).sort(function (a, b) { return a.pct - b.pct; });
     $('#sysbars').innerHTML = rows.map(function (r) {

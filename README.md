@@ -18,6 +18,8 @@ node tools/build-u6v2.js "<Unit 6>/Data/U6v2-bank.json" "<Unit 6>/Data/U6v2-port
 
 It writes `data/topic-u6.js` (Unit 6: u6c grammar, u6v words), `data/topic-u6x.js` (Unit 6 extra) and the Unit 6 papers in `data/tests.js`. Stages marked `extra: true` show only in the **Unit 6 extra** tab (October grammar on naming the doer and verb patterns, seven dropped words, the October podcasts, videos and lesson sets) and never count towards readiness, checks, ranks, drills or the rules-covered figure. Do not run `build-content.js` for Unit 6 any more.
 
+**Hidden since 11 Dec 2026 (Chris may revive it next year).** The tab and its content are still in the code and data; `index.html` sets `window.SHOW_UNIT6_EXTRA = false`, which hides the nav button and sends `#extra` to the Stages tab (`student.js`, `EXTRA_ON`). To bring it back, set it to `true` and bump `?v=` on `student.js`.
+
 ## Putting it online
 
 Static site. Push the folder to the `English-4` repo, Settings → Pages → Deploy from a branch → `main` / (root), and it is live at `https://pegasus028.github.io/English-4/`. No build step.

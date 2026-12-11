@@ -254,7 +254,14 @@
 
   /* --------------------------------------------------------------- views */
   var VIEWS = ['plan', 'map', 'extra', 'play', 'review', 'write', 'revise', 'vids', 'pods', 'faults', 'record', 'settings'];
+  /* Unit 6 extra tab switch (Chris, 11 Dec 2026: hidden for now, may come back
+     next year). Set window.SHOW_UNIT6_EXTRA = true in index.html to bring the
+     tab back; its stages, podcasts and videos (extra: true in data/topic-u6x.js
+     and data/extras.js) were left in place. */
+  var EXTRA_ON = window.SHOW_UNIT6_EXTRA === true;
+  (function () { var b = document.getElementById('nav-extra'); if (b && !EXTRA_ON) b.style.display = 'none'; })();
   function show(v) {
+    if (v === 'extra' && !EXTRA_ON) v = 'map';
     /* An award card left open would sit on top of whatever comes next and
        swallow every click, so changing view clears it — and cancels any award
        still queued behind it. */

@@ -343,7 +343,7 @@ window.EXTRAS = {
      "id": "U5-EI-005",
      "tag": "form-tense",
      "level": "B1",
-     "why": "After 'was' we need the past participle. 'Build' is irregular: build – built – built, so: was built.",
+     "why": "After 'was' we need the past participle. 'Write' is irregular: write – wrote – written, so: was written.",
      "hint": "Check every past participle.",
      "fb": [
       "Correct: this part is wrong. It should be 'was built'.",
@@ -354,15 +354,15 @@ window.EXTRAS = {
      "err": "E4",
      "lesson": 3,
      "type": "spot",
-     "stem": "The bridge (1) was build in 1995 and (2) has been repaired (3) twice since the floods of (4) 2011.",
+     "stem": "The class newsletter (1) was wrote by three students last week and (2) has already been read (3) by most parents, (4) according to the teacher.",
      "words": [
-      "was build",
-      "has been repaired",
-      "twice",
-      "2011"
+      "was wrote",
+      "has already been read",
+      "by most parents",
+      "according to the teacher"
      ],
      "answer": 0,
-     "fix": "was built"
+     "fix": "was written"
     },
     {
      "id": "U5-VG-008",
@@ -425,18 +425,18 @@ window.EXTRAS = {
      "id": "U5-PI-001",
      "tag": "passive-infinitive",
      "level": "B1",
-     "why": "'Be expected' is followed by a to-infinitive. The roads receive the action, so passive infinitive: to be repaired.",
+     "why": "'Need' is followed by a to-infinitive here. The roads receive the action, so passive infinitive: to be repaired.",
      "hint": "Can roads do this action themselves?",
      "fb": [
       "The roads do not repair anything; they are repaired.",
       "After 'to', use be + V3: to be repaired.",
-      "'Be expected' takes a to-infinitive.",
-      "Correct: be expected + to be + V3."
+      "After 'need' use a to-infinitive (or need repairing), not 'being repaired'.",
+      "Correct: need + to be + V3."
      ],
      "err": "E3",
      "lesson": 4,
      "type": "cloze",
-     "stem": "The damaged roads are expected ____ by December.",
+     "stem": "The damaged roads need ____ before the school buses can use them again.",
      "options": [
       "to repair",
       "to repaired",
@@ -1151,17 +1151,17 @@ window.EXTRAS = {
      "id": "U6-TW-002",
      "tag": "tone-words",
      "level": "B1",
-     "why": "'Wonderful' and 'five stars' describe a bad experience, so the writer means the opposite: sarcastic.",
-     "hint": "Does the writer really think a forty-minute wait is wonderful?",
+     "why": "'Wonderful' and 'can't wait' describe something unwelcome, so the writer means the opposite: sarcastic.",
+     "hint": "Is the writer really happy about a test on the first day back?",
      "fb": [
-      "Correct: the writer says the opposite of what she means to mock the café.",
+      "Correct: the writer says the opposite of what she means.",
       "There are no memories of the past.",
       "There are no mixed feelings: the writer is clearly unhappy.",
-      "Read literally it sounds appreciative, but a cold coffee after forty minutes is not a reason to thank anyone."
+      "Read literally it sounds appreciative, but nobody looks forward to a test on the first day back."
      ],
      "lesson": 11,
      "type": "choose",
-     "stem": "\"Oh, wonderful. Another forty-minute wait for a cold coffee. Five stars for teaching me patience.\" The tone of this review is best described as ____.",
+     "stem": "\"Oh, wonderful. A maths test on the first day back after the holidays. I just can't wait.\" The tone of this comment is best described as ____.",
      "options": [
       "sarcastic",
       "nostalgic",
@@ -1523,23 +1523,23 @@ window.EXTRAS = {
      "id": "U5-FT-009",
      "tag": "form-tense",
      "level": "B2",
-     "why": "'Since 2011' needs the present perfect, the subject is singular, and the tunnel received the action: has + been + repaired.",
-     "hint": "'Since 2011' tells you the tense. Is the subject singular or plural?",
+     "why": "'Since the rainy season began' needs the present perfect, the subject is singular, and the tunnel received the action: has + been + cleaned.",
+     "hint": "'Since…' tells you the tense. Is the subject singular or plural?",
      "fb": [
-      "Without 'been', the tunnel repaired something. Add been.",
-      "'Since 2011' connects the past to now, so use the present perfect.",
-      "Correct: 'since 2011' + singular subject + passive: has been repaired.",
+      "Without 'been', the tunnel cleaned something. Add been.",
+      "'Since…' connects the past to now, so use the present perfect.",
+      "Correct: 'since…' + singular subject + passive: has been cleaned.",
       "'The drainage tunnel' is singular, so use has."
      ],
      "err": "E7",
      "lesson": 2,
      "type": "cloze",
-     "stem": "The drainage tunnel ____ twice since 2011, but it still overflows.",
+     "stem": "The drainage tunnel ____ three times since the rainy season began, but it still overflows.",
      "options": [
-      "has repaired",
-      "was repaired",
-      "has been repaired",
-      "have been repaired"
+      "has cleaned",
+      "was cleaned",
+      "has been cleaned",
+      "have been cleaned"
      ],
      "answer": 2
     },
@@ -1771,8 +1771,8 @@ window.EXTRAS = {
      "id": "U5-VO-012",
      "tag": "u5-words-c",
      "level": "B2",
-     "why": "Discharge (v) = let water flow out of a dam or pipe; 'release' is closest.",
-     "hint": "Does the dam keep the water, or let it out?",
+     "why": "Discharge (v) = let a liquid or gas flow out; 'releasing' is closest.",
+     "hint": "Did the air conditioner keep the water, or let it out?",
      "fb": [
       "Test = check the quality.",
       "Store = keep; the opposite of discharge.",
@@ -1781,12 +1781,12 @@ window.EXTRAS = {
      ],
      "lesson": 4,
      "type": "choose",
-     "stem": "The dam will [discharge] more water this week. Closest meaning:",
+     "stem": "The broken air conditioner was [discharging] water onto the classroom floor. Closest meaning:",
      "options": [
-      "test",
-      "store",
-      "clean",
-      "release"
+      "testing",
+      "storing",
+      "cleaning",
+      "releasing"
      ],
      "answer": 3,
      "word": "discharge",
@@ -2090,24 +2090,24 @@ window.EXTRAS = {
      "id": "U6-CV-002",
      "tag": "object-pattern",
      "level": "B2",
-     "why": "Mint's reply ('Then I'll take a long skirt') shows Fah warned her about a rule: they don't allow visitors to wear shorts.",
-     "hint": "Read Mint's reply first. Why does she decide to take a long skirt?",
+     "why": "Mint's reply ('Then I'll just take photos … outside') shows Fah warned her about a rule: they don't allow visitors to take photos inside.",
+     "hint": "Read Mint's reply first. Why does she decide to take photos outside?",
      "fb": [
-      "Mint then packs a long skirt, so shorts are not allowed.",
-      "Mint's reply shows shorts are a problem.",
-      "Mint would not need a long skirt.",
-      "Correct: it warns Mint about the dress rule."
+      "Mint then changes her plan, so photos are not allowed inside.",
+      "Mint's reply shows photos inside are a problem.",
+      "Mint would not need to change her plan.",
+      "Correct: it warns Mint about the photo rule."
      ],
      "lesson": 12,
      "type": "cloze",
-     "passage": "Situation: Two friends planning a temple visit\n\nMint: I'm going to wear my new shorts to Wat Phra Kaew tomorrow. It's so hot!\n\nFah: Hmm, ___(1)___\n\nMint: Really? Then I'll take a long skirt in my bag.",
+     "passage": "Situation: Two friends planning a visit to the Emerald Buddha\n\nMint: I'm going to take lots of photos of the Emerald Buddha tomorrow. I've just bought a new camera!\n\nFah: Hmm, ___(1)___\n\nMint: Really? Then I'll just take photos of the buildings outside.",
      "blank": "(1)",
      "stem": "Choose the best answer for (1).",
      "options": [
-      "they make visitors wear shorts inside.",
-      "they encourage visitors to wear shorts inside.",
-      "they don't mind visitors wearing shorts inside.",
-      "they don't allow visitors to wear shorts inside."
+      "they make visitors take photos inside.",
+      "they encourage visitors to take photos inside.",
+      "they don't mind visitors taking photos inside.",
+      "they don't allow visitors to take photos inside."
      ],
      "answer": 3
     }
@@ -2172,22 +2172,22 @@ window.EXTRAS = {
      "id": "U6-SP-006",
      "tag": "passive-infinitive",
      "level": "B2",
-     "why": "Be expected + to-infinitive; the walls receive the action: are expected to be restored.",
-     "hint": "What follows 'are expected'? Can walls restore something?",
+     "why": "The walls receive the action and nothing follows the gap: will + be + V3 = will be restored.",
+     "hint": "Can walls restore something? Nothing follows the gap.",
      "fb": [
-      "The walls do not restore anything.",
-      "Be expected takes a to-infinitive.",
-      "Correct: be expected + to be + V3.",
-      "The walls do not restore anything, and the time is future."
+      "This makes the walls the doer, and nothing follows the verb.",
+      "The walls are not doing anything; use be + V3.",
+      "Correct: will + be + V3: the walls receive the action.",
+      "This makes the walls the doer."
      ],
      "lesson": 13,
      "type": "cloze",
-     "stem": "The old city walls of Chiang Mai are expected ____ by the end of next year.",
+     "stem": "Workers say the old city walls of Chiang Mai will ____ by the end of next year.",
      "options": [
-      "to restore",
-      "being restored",
-      "to be restored",
-      "to have restored"
+      "restore",
+      "be restoring",
+      "be restored",
+      "have restored"
      ],
      "answer": 2
     },

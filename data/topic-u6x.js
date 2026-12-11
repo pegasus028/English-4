@@ -731,17 +731,17 @@ var U6G = {
        "id": "U6-OP-003",
        "tag": "object-pattern",
        "level": "B2",
-       "why": "Only ban takes person + from + -ing here: bans visitors from wearing shorts.",
-       "hint": "Look at what follows the person: 'from wearing'. Which verb takes that pattern?",
+       "why": "Only ban takes person + from + -ing here: bans visitors from taking photos.",
+       "hint": "Look at what follows the person: 'from taking'. Which verb takes that pattern?",
        "fb": [
-        "Ask + person takes to: asks visitors to wear…",
+        "Ask + person takes to: asks visitors to switch off the flash…",
         "Correct: ban + person + from + -ing.",
         "Allow + person takes to, and the meaning is the opposite.",
         "Require + person takes to."
        ],
        "lesson": 12,
        "type": "cloze",
-       "stem": "The temple ____ visitors from wearing shorts or sleeveless tops inside the main hall.",
+       "stem": "The museum ____ visitors from taking photos with a flash inside the main hall.",
        "options": [
         "asks",
         "bans",
@@ -1017,23 +1017,23 @@ var U6G = {
        "id": "U6-OP-030",
        "tag": "object-pattern",
        "level": "C1",
-       "why": "'Object to' ends in a preposition, so a gerund follows; residents receive the request: being asked.",
-       "hint": "In 'object to', is 'to' part of an infinitive or a preposition?",
+       "why": "The gap is the subject of 'upsets', so use a gerund; the residents receive the request: passive gerund, being + V3.",
+       "hint": "The gap is the subject of the sentence. Do the residents ask, or are they asked?",
        "fb": [
-        "After the preposition to (object to), use -ing: being asked.",
+        "A sentence cannot start its subject with a bare 'be asked'.",
         "After being, use V3: being asked.",
-        "Correct: object to + -ing; passive gerund: being + V3.",
-        "'Object to' ends in a preposition, so -ing follows."
+        "Correct: a passive gerund (being + V3) as the subject.",
+        "'Asking' makes the residents the ones who ask; they are asked."
        ],
        "err": "E4",
        "lesson": 13,
        "type": "cloze",
-       "stem": "Many residents of the old town object to ____ to pay an entrance fee to use the canals near their own homes.",
+       "stem": "____ to pay an entrance fee to use the canals near their own homes upsets many residents of the old town.",
        "options": [
-        "be asked",
-        "being ask",
-        "being asked",
-        "to be asked"
+        "Be asked",
+        "Being ask",
+        "Being asked",
+        "Asking"
        ],
        "answer": 2
       }
@@ -1099,17 +1099,17 @@ var U6G = {
        "id": "U6-TW-004",
        "tag": "tone-words",
        "level": "B2",
-       "why": "Praise (stunning, kind) plus a complaint (noise) and 'I can't decide' show mixed feelings: ambivalent.",
+       "why": "Praise (clever, great) plus a complaint (too long) and two opposite wishes show mixed feelings: ambivalent.",
        "hint": "Is the writer only positive, only negative, or both?",
        "fb": [
-        "The writer praises the room and staff; she is not furious.",
+        "The writer praises the plot and acting; she is not furious.",
         "There are no memories of the past.",
-        "The noise spoilt the stay, so the writer is not simply delighted.",
+        "The length spoilt the film for her, so the writer is not simply delighted.",
         "Correct: the writer has mixed feelings and cannot decide."
        ],
        "lesson": 11,
        "type": "choose",
-       "stem": "\"The room was stunning and the staff were kind, but the noise from the bar kept us awake. I honestly can't decide whether I'd stay there again.\" The tone of this review is best described as ____.",
+       "stem": "\"The plot was clever and the acting was great, but the film was far too long. Part of me wants to watch it again; part of me never does.\" The tone of this review is best described as ____.",
        "options": [
         "furious",
         "nostalgic",
@@ -1200,16 +1200,16 @@ var U6G = {
        "tag": "tone-words",
        "level": "C1",
        "why": "Praise words describe obviously bad planning, so the writer means the opposite: sarcastic.",
-       "hint": "Is closing the only lift in the busiest week really a good idea?",
+       "hint": "Is holding sports day in the rainy season really a good idea?",
        "fb": [
         "Correct: 'brilliant' and 'world-class' mean the opposite here.",
-        "Read literally it sounds admiring, but closing the only lift in the busiest week is bad planning.",
+        "Read literally it sounds admiring, but a sports day in the rainy season is bad planning.",
         "There are no memories of the past.",
         "The writer clearly cares and is annoyed."
        ],
        "lesson": 11,
        "type": "choose",
-       "stem": "\"What a brilliant idea to close the only lift during the busiest week of the year. Truly world-class planning.\" The tone of this review is best described as ____.",
+       "stem": "\"What a brilliant idea to hold sports day in the middle of the rainy season. Truly world-class planning.\" The tone of this comment is best described as ____.",
        "options": [
         "sarcastic",
         "admiring",
@@ -1302,17 +1302,17 @@ var U6G = {
       "id": "U6-TW-002",
       "tag": "tone-words",
       "level": "B1",
-      "why": "'Wonderful' and 'five stars' describe a bad experience, so the writer means the opposite: sarcastic.",
-      "hint": "Does the writer really think a forty-minute wait is wonderful?",
+      "why": "'Wonderful' and 'can't wait' describe something unwelcome, so the writer means the opposite: sarcastic.",
+      "hint": "Is the writer really happy about a test on the first day back?",
       "fb": [
-       "Correct: the writer says the opposite of what she means to mock the café.",
+       "Correct: the writer says the opposite of what she means.",
        "There are no memories of the past.",
        "There are no mixed feelings: the writer is clearly unhappy.",
-       "Read literally it sounds appreciative, but a cold coffee after forty minutes is not a reason to thank anyone."
+       "Read literally it sounds appreciative, but nobody looks forward to a test on the first day back."
       ],
       "lesson": 11,
       "type": "choose",
-      "stem": "\"Oh, wonderful. Another forty-minute wait for a cold coffee. Five stars for teaching me patience.\" The tone of this review is best described as ____.",
+      "stem": "\"Oh, wonderful. A maths test on the first day back after the holidays. I just can't wait.\" The tone of this comment is best described as ____.",
       "options": [
        "sarcastic",
        "nostalgic",
@@ -1868,7 +1868,7 @@ var U6X = {
        ],
        "lesson": 13,
        "type": "choose",
-       "stem": "Shorts and flip-flops are not considered appropriate ____ for a visit to the Grand Palace.",
+       "stem": "Pyjamas are not considered appropriate ____ for an online job interview.",
        "options": [
         "attire",
         "attires",

@@ -276,23 +276,23 @@ var U5G = {
        "id": "U5-FT-009",
        "tag": "form-tense",
        "level": "B2",
-       "why": "'Since 2011' needs the present perfect, the subject is singular, and the tunnel received the action: has + been + repaired.",
-       "hint": "'Since 2011' tells you the tense. Is the subject singular or plural?",
+       "why": "'Since the rainy season began' needs the present perfect, the subject is singular, and the tunnel received the action: has + been + cleaned.",
+       "hint": "'Since…' tells you the tense. Is the subject singular or plural?",
        "fb": [
-        "Without 'been', the tunnel repaired something. Add been.",
-        "'Since 2011' connects the past to now, so use the present perfect.",
-        "Correct: 'since 2011' + singular subject + passive: has been repaired.",
+        "Without 'been', the tunnel cleaned something. Add been.",
+        "'Since…' connects the past to now, so use the present perfect.",
+        "Correct: 'since…' + singular subject + passive: has been cleaned.",
         "'The drainage tunnel' is singular, so use has."
        ],
        "err": "E7",
        "lesson": 2,
        "type": "cloze",
-       "stem": "The drainage tunnel ____ twice since 2011, but it still overflows.",
+       "stem": "The drainage tunnel ____ three times since the rainy season began, but it still overflows.",
        "options": [
-        "has repaired",
-        "was repaired",
-        "has been repaired",
-        "have been repaired"
+        "has cleaned",
+        "was cleaned",
+        "has been cleaned",
+        "have been cleaned"
        ],
        "answer": 2
       },
@@ -558,23 +558,23 @@ var U5G = {
       "id": "U5-FT-010",
       "tag": "form-tense",
       "level": "C1",
-      "why": "The warning was sent before another past event, and it received the action, so the past perfect passive fits: had + been + sent.",
+      "why": "The warning was issued before another past event, and it received the action, so the past perfect passive fits: had + been + issued.",
       "hint": "The canal burst in the past. Which happened first?",
       "fb": [
-       "Without 'been', the warning sent something. A warning is sent: had been sent.",
+       "Without 'been', the warning issued something. A warning is issued: had been issued.",
        "The canal burst in the past, so the present perfect cannot describe a time 'hours before' it.",
-       "Correct: sent before another past event (the canal burst) = past perfect passive.",
-       "This is active: the warning was sending something. Use had been sent."
+       "Correct: issued before another past event (the canal burst) = past perfect passive.",
+       "This is active: the warning was issuing something. Use had been issued."
       ],
       "err": "E10",
       "lesson": 2,
       "type": "cloze",
       "stem": "Reports suggest that the warning ____ hours before the canal burst, but few residents saw it.",
       "options": [
-       "had sent",
-       "has been sent",
-       "had been sent",
-       "had been sending"
+       "had issued",
+       "has been issued",
+       "had been issued",
+       "had been issuing"
       ],
       "answer": 2
      },
@@ -791,18 +791,18 @@ var U5G = {
        "id": "U5-TC-B3",
        "tag": "modal-passive",
        "level": "B2",
-       "why": "Nothing follows the verb, and the land receives the action: modal passive could + be + damaged.",
-       "hint": "Nothing follows the gap. Who or what does the action?",
+       "why": "Nothing follows the verb, and the shophouses receive the action: modal passive could + be + damaged.",
+       "hint": "Nothing follows the gap. Do the shophouses do the damage, or receive it?",
        "fb": [
-        "The land does not damage anything here; nothing follows.",
-        "Correct: could + be + V3: the land receives the damage.",
-        "This makes the land the doer.",
-        "This means the land damaged something."
+        "The shophouses do not damage anything here; nothing follows.",
+        "Correct: could + be + V3: the shophouses receive the damage.",
+        "This makes the shophouses the doer.",
+        "This means the shophouses damaged something."
        ],
        "err": "E10",
        "lesson": 6,
        "type": "cloze",
-       "passage": "Every rainy season, millions of cubic metres of water ___(1)___ from the Chao Phraya Dam. Engineers ___(2)___ how much water to let out, and they must balance two risks. If too little water is let out, the land behind the dam could ___(3)___. If too much is let out, villages downstream go under water, a practice ___(4)___ in one news report as 'deluge by design'. Some villages are reported ___(5)___ every year since 2021, and their residents say they are paying the price for keeping the capital dry.",
+       "passage": "Every rainy season, the drains in Hat Yai's old town ___(1)___ by city workers. They ___(2)___ which streets need help first, and they must also check the old pumps. If the pumps are not serviced in time, the old wooden shophouses could ___(3)___. If the drains are blocked, the lower streets fill with water, a problem ___(4)___ in one local paper as 'the yearly mess'. At the moment, some shop owners are reported ___(5)___ a move to higher streets, and the city is asking for their ideas.",
        "blank": "(3)",
        "stem": "Choose the best option for gap (3).",
        "options": [
@@ -817,24 +817,24 @@ var U5G = {
        "id": "U5-CM-003",
        "tag": "modal-passive",
        "level": "B2",
-       "why": "may have + V3 (active) → may have been + V3 (passive). The modal and the time stay the same.",
+       "why": "might + base (active) → might + be + V3 (passive). The modal and the time (tomorrow) stay the same.",
        "hint": "Keep the same modal and the same time.",
        "fb": [
-        "This is about now or the future, not the past.",
+        "'Might have been' is about the past, but the sentence is about tomorrow.",
         "Correct: same modal, same time, passive.",
         "This reverses who did what.",
-        "'Must' is much more certain than 'may'."
+        "This changes the meaning: the rain does the damage; it does not come after it."
        ],
        "err": "E14",
        "lesson": 4,
        "type": "equiv",
-       "given": "The rain may have damaged the crops.",
+       "given": "Heavy rain might damage the crops tomorrow.",
        "stem": "Which sentence is closest in meaning?",
        "options": [
-        "The crops may be damaged by the rain.",
-        "The crops may have been damaged by the rain.",
-        "The rain may have been damaged by the crops.",
-        "The crops must have been damaged by the rain."
+        "The crops might have been damaged by heavy rain tomorrow.",
+        "The crops might be damaged by heavy rain tomorrow.",
+        "Heavy rain might be damaged by the crops tomorrow.",
+        "The crops might be damaged before the heavy rain tomorrow."
        ],
        "answer": 1
       },
@@ -866,17 +866,17 @@ var U5G = {
        "id": "U5-BKA-24",
        "tag": "modal-passive",
        "level": "B2",
-       "why": "The cracks receive the action, and it is a past duty that was not done: should have been + V3.",
-       "hint": "Did the cracks do something, or did something happen to them? Then check which form follows 'should have'.",
+       "why": "The cracks receive the action, and it is a past duty that was not done: ought to have been + V3.",
+       "hint": "Did the cracks do something, or did something happen to them? Then check which form follows 'ought to have'.",
        "fb": [
-        "After 'should have' you need a past participle; be is not one.",
-        "'Being' cannot follow 'should have'.",
-        "Should have reported is active, but the cracks did not report anything; someone should have reported them.",
-        "Correct: should have been + V3 is the passive for something that was the right thing to do but did not happen."
+        "After 'ought to have' you need a past participle; be is not one.",
+        "'Being' cannot follow 'ought to have'.",
+        "Ought to have reported is active, but the cracks did not report anything; someone ought to have reported them.",
+        "Correct: ought to have been + V3 is the passive for something that was the right thing to do but did not happen."
        ],
        "lesson": 4,
        "type": "cloze",
-       "stem": "The cracks in the old embankment should have ____ to the council months ago.",
+       "stem": "The cracks in the old embankment ought to have ____ to the council last year.",
        "options": [
         "be reported",
         "being reported",
@@ -1266,18 +1266,18 @@ var U5G = {
       "id": "U5-PI-001",
       "tag": "passive-infinitive",
       "level": "B1",
-      "why": "'Be expected' is followed by a to-infinitive. The roads receive the action, so passive infinitive: to be repaired.",
+      "why": "'Need' is followed by a to-infinitive here. The roads receive the action, so passive infinitive: to be repaired.",
       "hint": "Can roads do this action themselves?",
       "fb": [
        "The roads do not repair anything; they are repaired.",
        "After 'to', use be + V3: to be repaired.",
-       "'Be expected' takes a to-infinitive.",
-       "Correct: be expected + to be + V3."
+       "After 'need' use a to-infinitive (or need repairing), not 'being repaired'.",
+       "Correct: need + to be + V3."
       ],
       "err": "E3",
       "lesson": 4,
       "type": "cloze",
-      "stem": "The damaged roads are expected ____ by December.",
+      "stem": "The damaged roads need ____ before the school buses can use them again.",
       "options": [
        "to repair",
        "to repaired",
@@ -1626,23 +1626,23 @@ var U5G = {
        "id": "U5-RP-004",
        "tag": "impersonal-passive",
        "level": "C1",
-       "why": "'On purpose' shows an outside doer, so passive. 'Be said' + earlier event = to have been + V3.",
-       "hint": "'On purpose' tells you something about who did it.",
+       "why": "'Be said' + an earlier event (1998) = perfect infinitive. The captain did the rescuing and 'more than fifty passengers' is the object, so active: to have rescued.",
+       "hint": "When did the rescue happen? Did the captain rescue people, or was he rescued?",
        "fb": [
-        "'Be said' takes a to-infinitive.",
-        "This makes the village the doer.",
-        "'On purpose' means someone did it, so passive: to have been flooded.",
-        "Correct: earlier event + passive: to have been + V3."
+        "The rescue happened in 1998, earlier than the saying: use to have + V3.",
+        "This makes the captain the one who was rescued, and the time is wrong.",
+        "This makes the captain the one who was rescued; 'more than fifty passengers' needs an active verb.",
+        "Correct: earlier event + active: to have + V3."
        ],
        "err": "E2",
        "lesson": 6,
        "type": "cloze",
-       "stem": "The village is said ____ on purpose to protect Bangkok.",
+       "stem": "The ferry captain is said ____ more than fifty passengers when his boat caught fire in 1998.",
        "options": [
-        "being flooded",
-        "to be flooding",
-        "to have flooded",
-        "to have been flooded"
+        "to rescue",
+        "to be rescued",
+        "to have been rescued",
+        "to have rescued"
        ],
        "answer": 3
       },
@@ -1722,25 +1722,25 @@ var U5G = {
        "id": "U5-TC-B5",
        "tag": "impersonal-passive",
        "level": "C1",
-       "why": "'Are reported' + to-infinitive; 'since 2021' needs the perfect; the villages receive the action: to have been flooded.",
-       "hint": "'Since 2021' needs a perfect form. What follows 'are reported'?",
+       "why": "'Are reported' + to-infinitive. 'At the moment' = happening now, so the continuous infinitive; the owners do the planning and 'a move' is the object, so active: to be planning.",
+       "hint": "What follows 'are reported'? Who is planning, and when?",
        "fb": [
-        "'Since 2021' needs the perfect infinitive.",
-        "After been, use V3: flooded.",
-        "'Be reported' takes a to-infinitive.",
-        "Correct: 'since 2021' = earlier and continuing; passive: to have been flooded."
+        "The owners plan the move; they are not planned. 'A move' needs an active verb.",
+        "'Be reported' takes a to-infinitive, and the owners are the doers.",
+        "'At the moment' shows the action is happening now: use to be + -ing.",
+        "Correct: be reported + to be + -ing for an action happening now."
        ],
        "err": "E4",
        "lesson": 6,
        "type": "cloze",
-       "passage": "Every rainy season, millions of cubic metres of water ___(1)___ from the Chao Phraya Dam. Engineers ___(2)___ how much water to let out, and they must balance two risks. If too little water is let out, the land behind the dam could ___(3)___. If too much is let out, villages downstream go under water, a practice ___(4)___ in one news report as 'deluge by design'. Some villages are reported ___(5)___ every year since 2021, and their residents say they are paying the price for keeping the capital dry.",
+       "passage": "Every rainy season, the drains in Hat Yai's old town ___(1)___ by city workers. They ___(2)___ which streets need help first, and they must also check the old pumps. If the pumps are not serviced in time, the old wooden shophouses could ___(3)___. If the drains are blocked, the lower streets fill with water, a problem ___(4)___ in one local paper as 'the yearly mess'. At the moment, some shop owners are reported ___(5)___ a move to higher streets, and the city is asking for their ideas.",
        "blank": "(5)",
        "stem": "Choose the best option for gap (5).",
        "options": [
-        "to be flooded",
-        "to have been flood",
-        "having been flooded",
-        "to have been flooded"
+        "to be planned",
+        "being planned",
+        "to plan",
+        "to be planning"
        ],
        "answer": 3
       }
@@ -2333,7 +2333,7 @@ var U5W = {
        ],
        "lesson": 3,
        "type": "choose",
-       "stem": "The storm [devastated] the small fishing village. Closest meaning:",
+       "stem": "A swarm of insects [devastated] the school's vegetable garden overnight. Closest meaning:",
        "options": [
         "visited",
         "affected",
@@ -2374,7 +2374,7 @@ var U5W = {
        "tag": "u5-words-b",
        "level": "B2",
        "why": "Mitigate = make something bad less harmful or serious; 'reduce' is closest.",
-       "hint": "Barriers are built to make the effects…?",
+       "hint": "Trees are planted to make the heat…?",
        "fb": [
         "Correct: mitigate = make less harmful.",
         "Predict = say what will happen.",
@@ -2383,7 +2383,7 @@ var U5W = {
        ],
        "lesson": 3,
        "type": "choose",
-       "stem": "New barriers will help [mitigate] the effects of future floods. Closest meaning:",
+       "stem": "Planting more trees can help [mitigate] the heat in city streets. Closest meaning:",
        "options": [
         "reduce",
         "predict",
@@ -2561,8 +2561,8 @@ var U5W = {
        "id": "U5-VO-012",
        "tag": "u5-words-c",
        "level": "B2",
-       "why": "Discharge (v) = let water flow out of a dam or pipe; 'release' is closest.",
-       "hint": "Does the dam keep the water, or let it out?",
+       "why": "Discharge (v) = let a liquid or gas flow out; 'releasing' is closest.",
+       "hint": "Did the air conditioner keep the water, or let it out?",
        "fb": [
         "Test = check the quality.",
         "Store = keep; the opposite of discharge.",
@@ -2571,12 +2571,12 @@ var U5W = {
        ],
        "lesson": 4,
        "type": "choose",
-       "stem": "The dam will [discharge] more water this week. Closest meaning:",
+       "stem": "The broken air conditioner was [discharging] water onto the classroom floor. Closest meaning:",
        "options": [
-        "test",
-        "store",
-        "clean",
-        "release"
+        "testing",
+        "storing",
+        "cleaning",
+        "releasing"
        ],
        "answer": 3,
        "word": "discharge",
@@ -3115,18 +3115,18 @@ var U5W = {
        "id": "U5-VF-012",
        "tag": "u5-words-c",
        "level": "B2",
-       "why": "Passive = be + past participle: water was discharged (= let out) from the dam.",
+       "why": "Passive = be + past participle: smoke was discharged (= let out) by the factory.",
        "hint": "After 'was', which form makes a passive?",
        "fb": [
         "After 'was' use the past participle, not the base form.",
         "After 'was' we need the past participle.",
         "Correct: passive: was + past participle: was discharged.",
-        "'Was discharging' makes the water the doer; the water was let out by the dam."
+        "'Was discharging' makes the smoke the doer; the factory let the smoke out."
        ],
        "err": "E5",
        "lesson": 8,
        "type": "choose",
-       "stem": "Water was ____ from the dam by the engineers at a rate of 2,000 cubic metres per second.",
+       "stem": "Thick black smoke was ____ into the air by the old factory all night.",
        "options": [
         "discharge",
         "discharges",
@@ -3373,17 +3373,17 @@ var U5W = {
       "id": "U5-VG-012",
       "tag": "u5-words-c",
       "level": "B2",
-      "why": "Discharge (n) = the amount of water let out; dam releases are measured in cubic metres per second.",
-      "hint": "What does a dam let out, measured in cubic metres per second?",
+      "why": "Discharge (n) = the act of letting a liquid flow out, here dirty water from a factory.",
+      "hint": "What did the factory let out into the canal?",
       "fb": [
        "Relief = aid or a good feeling.",
-       "Correct: discharge (n) = the flow of water let out of a dam.",
+       "Correct: discharge (n) = letting dirty water flow out.",
        "Aftermath = the period after a disaster.",
        "Trying times = a difficult period."
       ],
       "lesson": 4,
       "type": "choose",
-      "stem": "The dam's ____ of water was increased to 2,500 cubic metres per second.",
+      "stem": "The factory's ____ of dirty water into the canal was stopped by the court.",
       "options": [
        "relief",
        "discharge",
@@ -3632,22 +3632,22 @@ var U5W = {
        "id": "U5-VG-023",
        "tag": "u5-words-b",
        "level": "C1",
-       "why": "Mitigate = make something bad less serious; floating gardens protect food supplies.",
-       "hint": "Do the researchers want to make the effect bigger or smaller?",
+       "why": "Mitigate = make something bad less serious; trees make the traffic noise less of a problem.",
+       "hint": "Do the trees make the noise bigger or smaller?",
        "fb": [
-        "Correct: mitigate the effect = make it less harmful.",
+        "Correct: mitigate the noise = make it less harmful.",
         "Inundate = flood.",
-        "Discharge = let water out.",
-        "Exacerbate = make worse; researchers want the opposite."
+        "Discharge = let something out.",
+        "Evacuate = move people out of a dangerous place."
        ],
        "lesson": 3,
        "type": "choose",
-       "stem": "Researchers are testing floating gardens to ____ the effect of floods on village food supplies.",
+       "stem": "Planting a row of trees along the road could ____ the noise from the traffic.",
        "options": [
         "mitigate",
         "inundate",
         "discharge",
-        "exacerbate"
+        "evacuate"
        ],
        "answer": 0,
        "word": "mitigate",
@@ -4027,22 +4027,22 @@ var U5W = {
       "id": "U5-BKA-11",
       "tag": "u5-words-c",
       "level": "C1",
-      "why": "Discharge water = let it out.",
+      "why": "Discharge a patient = let her leave hospital.",
       "hint": "Which word could replace the word in brackets without changing the meaning?",
       "fb": [
-       "Not this one. Discharge water = let it out.",
-       "Close, but not quite. Discharge water = let it out.",
-       "Correct: Discharge water = let it out.",
-       "Not this one. Discharge water = let it out."
+       "Not this one. Discharge a patient = let her leave hospital.",
+       "Not this one. Discharge a patient = let her leave hospital.",
+       "Correct: discharge a patient = release her, let her go home.",
+       "Close, but not quite. Doctors examine her before they discharge her."
       ],
       "lesson": 1,
       "type": "choose",
-      "stem": "Same: The dam will [discharge] more water tonight.",
+      "stem": "Same: The hospital will [discharge] Grandma tomorrow.",
       "options": [
        "measure",
        "store",
        "release",
-       "collect"
+       "examine"
       ],
       "answer": 2,
       "word": "discharge",

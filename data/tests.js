@@ -481,18 +481,18 @@ MOCKS.push({
      "id": "U5-FT-016",
      "tag": "form-tense",
      "level": "C1",
-     "why": "The head of the subject is 'the list' (singular), not 'families'. A routine action received by the list = present simple passive: is updated.",
-     "hint": "Find the head noun of the long subject. Is it singular or plural?",
+     "why": "The board receives the action, and it happens every morning: present simple passive, is updated.",
+     "hint": "Does the board update something, or is it updated? How often?",
      "fb": [
-      "Correct: the subject is 'the list' (singular), and it receives the action: is updated.",
-      "This makes the list the doer. Volunteers update the list: is updated.",
-      "The verb agrees with 'the list', not with 'families' or 'water'.",
-      "Without 'been' this is active. The list does not update anything."
+      "Correct: the board receives the action every morning: is updated.",
+      "This makes the board the doer, but the volunteers update it.",
+      "'The board' is singular: is, not are.",
+      "Without 'been' this is active. The board does not update anything."
      ],
      "err": "E7",
      "lesson": 2,
      "type": "cloze",
-     "stem": "The list of families who need emergency food and clean water ____ every morning.",
+     "stem": "The lost-and-found board near the canteen ____ every morning by two student volunteers.",
      "options": [
       "is updated",
       "is updating",
@@ -861,7 +861,7 @@ MOCKS.push({
      "id": "U5-EI-005",
      "tag": "form-tense",
      "level": "B1",
-     "why": "After 'was' we need the past participle. 'Build' is irregular: build – built – built, so: was built.",
+     "why": "After 'was' we need the past participle. 'Write' is irregular: write – wrote – written, so: was written.",
      "hint": "Check every past participle.",
      "fb": [
       "Correct: this part is wrong. It should be 'was built'.",
@@ -872,15 +872,15 @@ MOCKS.push({
      "err": "E4",
      "lesson": 3,
      "type": "spot",
-     "stem": "The bridge (1) was build in 1995 and (2) has been repaired (3) twice since the floods of (4) 2011.",
+     "stem": "The class newsletter (1) was wrote by three students last week and (2) has already been read (3) by most parents, (4) according to the teacher.",
      "words": [
-      "was build",
-      "has been repaired",
-      "twice",
-      "2011"
+      "was wrote",
+      "has already been read",
+      "by most parents",
+      "according to the teacher"
      ],
      "answer": 0,
-     "fix": "was built"
+     "fix": "was written"
     },
     {
      "id": "U5-EI-006",
@@ -1182,11 +1182,11 @@ MOCKS.push({
      "id": "U6v2-NV-09",
      "tag": "u6v-ad-context",
      "level": "B2+",
-     "why": "Eligible to + verb = allowed by the rules. Don't mix it up with legible (easy to read).",
+     "why": "Eligible to + verb = allowed by the rules.",
      "hint": "This is a list of rules. Which word means 'allowed by the rules'?",
      "fb": [
       "We say capable of entering, not capable to enter, and the point is a rule, not ability.",
-      "Legible means clear enough to read; it describes writing, not people.",
+      "Reliable means people can trust you; the rules are about who may enter.",
       "Correct: not eligible to enter = not allowed to enter under the rules.",
       "Hospitable means friendly to guests; it has nothing to do with contest rules."
      ],
@@ -1195,7 +1195,7 @@ MOCKS.push({
      "stem": "Songkran Photo Contest rules: entrants must be 15 to 19 years old and live in Thailand. People who work for the organiser are not ____ to enter.",
      "options": [
       "capable",
-      "legible",
+      "reliable",
       "eligible",
       "hospitable"
      ],
@@ -1218,7 +1218,7 @@ MOCKS.push({
      "err": "order",
      "lesson": 10,
      "type": "cloze",
-     "stem": "Sorry, the car park is closed this week. We ____ by a company from Rayong.",
+     "stem": "Sorry, the car park is closed this week. We ____ by a local company.",
      "options": [
       "are widening it",
       "have widened it",
@@ -1451,23 +1451,23 @@ MOCKS.push({
      "id": "U6v2-NEW-N14",
      "tag": "cp-ads",
      "level": "B2",
-     "why": "Something bad happened to Nam, caused by the wind: had her sun hat blown into the river. 'Had blown her sun hat' means Nam did it.",
-     "hint": "Did Nam do it, or did it happen to her?",
+     "why": "Something bad happened to Bua, caused by the wind: had her sun hat blown into the river. 'Had blown her sun hat' means Bua did it.",
+     "hint": "Did Bua do it, or did it happen to her?",
      "fb": [
-      "This says Nam did it.",
+      "This says Bua did it.",
       "Correct: a bad experience: have + object + V3.",
-      "Past perfect: Nam did it herself, and the time is wrong.",
+      "Past perfect: Bua did it herself, and the time is wrong.",
       "The original is a past event, not a prediction."
      ],
      "lesson": 2,
      "type": "equiv",
-     "given": "On the boat tour, the wind blew Nam's sun hat into the river.",
+     "given": "On the boat tour, the wind blew Bua's sun hat into the river.",
      "stem": "Which sentence is closest in meaning?",
      "options": [
-      "On the boat tour, Nam blew her sun hat into the river.",
-      "On the boat tour, Nam had her sun hat blown into the river.",
-      "Nam had blown her sun hat into the river before the boat tour.",
-      "On the next boat tour, Nam's sun hat will be blown into the river."
+      "On the boat tour, Bua blew her sun hat into the river.",
+      "On the boat tour, Bua had her sun hat blown into the river.",
+      "Bua had blown her sun hat into the river before the boat tour.",
+      "On the next boat tour, Bua's sun hat will be blown into the river."
      ],
      "answer": 1
     },
@@ -1475,19 +1475,19 @@ MOCKS.push({
      "id": "U6v2-NV-32",
      "tag": "u6v-review-context",
      "level": "B2+",
-     "why": "'But ... makes up for it' signals a disadvantage: the cold is the drawback.",
-     "hint": "'Makes up for it' means the view balances something bad. What is the bad thing?",
+     "why": "The battery is a bad point of the phone: a drawback.",
+     "hint": "Is a short battery life a good point or a bad point?",
      "fb": [
-      "A fine is money you pay for breaking a rule.",
-      "The view 'makes up for it', so the cold is a bad point, not a useful service.",
-      "Correct: 'but ... makes up for it' shows the cold is a disadvantage.",
-      "The view 'makes up for it', so the cold is not the best part."
+      "A penalty is a punishment for breaking a rule.",
+      "An amenity is a useful service or facility in a place.",
+      "Correct: the battery is a bad point, a drawback.",
+      "A highlight is the best part, but the battery is a problem."
      ],
      "lesson": 10,
      "type": "choose",
-     "stem": "Doi Inthanon Sunrise Tour, 1,200 baht. A note from our guides: the main ____ is the cold at the top (bring a jacket), but the view makes up for it.",
+     "stem": "Phone review: the camera is excellent and the screen is bright. One ____: the battery barely lasts a day.",
      "options": [
-      "fine",
+      "penalty",
       "amenity",
       "drawback",
       "highlight"
@@ -1518,20 +1518,20 @@ MOCKS.push({
      "id": "U6v2-NV-10",
      "tag": "u6v-ad-context",
      "level": "C1",
-     "why": "The rule says no refunds, but sick passengers are the exception, so they are eligible for one.",
-     "hint": "'However' and 'still' tell you these passengers are an exception. Can they get the refund or not?",
+     "why": "The rule says no overnight loans, but students with a note are the exception, so they are eligible to take one.",
+     "hint": "'However' and 'still' tell you these students are an exception. Can they take a laptop home or not?",
      "fb": [
-      "Correct: 'However ... still' shows an exception: these passengers can get the refund.",
-      "Illegible means impossible to read, such as bad handwriting.",
-      "'However ... still' shows that these passengers CAN get the refund, so ineligible is the wrong way round.",
-      "Responsible for a refund would mean they have to pay it."
+      "Correct: 'However ... still' shows an exception: these students may take a laptop home.",
+      "Grateful is a feeling; the sentence is about a rule.",
+      "'However ... still' shows that these students CAN take one, so ineligible is the wrong way round.",
+      "Responsible to take one home is not a correct pattern, and the point is permission."
      ],
      "lesson": 10,
      "type": "choose",
-     "stem": "Tickets cannot be refunded. However, passengers who cancel because of illness are still ____ for a full refund if they show a doctor's note.",
+     "stem": "Students cannot usually borrow the school's laptops overnight. However, students with a note from a teacher are still ____ to take one home.",
      "options": [
       "eligible",
-      "illegible",
+      "grateful",
       "ineligible",
       "responsible"
      ],
@@ -1546,16 +1546,16 @@ MOCKS.push({
      "why": "Eligibility is the noun from eligible: check your eligibility for a price or offer.",
      "hint": "Which noun means 'whether you are allowed'? Watch the spelling.",
      "fb": [
-      "Legibility means how easy writing is to read.",
-      "Hospitality is a host's warm welcome; you cannot check it for a price.",
+      "A possibility is a chance that something may happen; you do not check it for a discount.",
+      "Hospitality is a host's warm welcome; you cannot check it for a discount.",
       "Correct: check your eligibility = check whether you meet the rules.",
-      "A responsibility is a duty; the rule is about who may get the price."
+      "A responsibility is a duty; the rule is about who may get the discount."
      ],
      "lesson": 10,
      "type": "choose",
-     "stem": "Before you book, please check your ____ for the early-bird price: it is only open to members who joined before June.",
+     "stem": "Before you apply, please check your ____ for the student discount: it is only open to members who joined before June.",
      "options": [
-      "legibility",
+      "possibility",
       "hospitality",
       "eligibility",
       "responsibility"
@@ -1618,22 +1618,22 @@ MOCKS.push({
      "id": "U6v2-NV-34",
      "tag": "u6v-review-context",
      "level": "C1",
-     "why": "Ambivalent = pulled both ways at once and unable to decide. Indifferent = not caring at all.",
-     "hint": "Does Praew have one feeling about the train, no feelings, or two opposite feelings?",
+     "why": "Ambivalent = pulled both ways at once: she likes one thing, dislikes another and has not decided.",
+     "hint": "Does Bua have one feeling about the café, or two opposite feelings?",
      "fb": [
-      "She means what she says; there is no mocking opposite meaning.",
-      "Correct: she loved one part, disliked another and cannot decide: mixed feelings.",
-      "Indifferent means not caring; Praew has strong feelings both ways.",
-      "She is not fully positive: she hardly slept and cannot decide."
+      "Nothing here is about the past.",
+      "Correct: she likes the cats, dislikes the prices and has not decided: mixed feelings.",
+      "She is not fully positive: the drinks cost too much.",
+      "She is not angry; she may even go back."
      ],
      "lesson": 10,
      "type": "choose",
-     "stem": "Praew's review of the sleeper train to Lampang is ____: \"Waking up to misty mountains was magical, but I hardly slept. Would I take it again? I honestly can't decide.\"",
+     "stem": "Bua's review of the new cat café is ____: \"The cats are adorable, and the drinks cost far too much. Will I go back? Ask me next month.\"",
      "options": [
-      "sarcastic",
+      "nostalgic",
       "ambivalent",
-      "indifferent",
-      "enthusiastic"
+      "appreciative",
+      "furious"
      ],
      "answer": 1,
      "word": "ambivalent",
@@ -1652,22 +1652,22 @@ MOCKS.push({
      "id": "U6v2-CH-005",
      "tag": "cp-experience",
      "level": "B2",
-     "why": "Have + object + V3 also describes a bad experience that someone else caused: she had her wallet stolen.",
-     "hint": "Did Mrs Clarke do the stealing, or did it happen to her?",
+     "why": "Have + object + V3 also describes a bad experience that someone else caused: she had her suitcase damaged.",
+     "hint": "'By the baggage handlers' names the doer. Did Mrs Clarke damage the suitcase, or did it happen to her?",
      "fb": [
-      "This makes Mrs Clarke a thief.",
-      "Correct: a bad experience: have + object + V3.",
-      "The past perfect means she stole her own wallet.",
-      "This makes Mrs Clarke the thief."
+      "She cannot damage it herself 'by the baggage handlers'.",
+      "Correct: a bad experience: have + object + V3, with the doer after by.",
+      "Past perfect active means she damaged it; it cannot be followed by 'by the baggage handlers'.",
+      "This says Mrs Clarke was damaging it, which does not fit 'by the baggage handlers'."
      ],
      "lesson": 10,
      "type": "cloze",
-     "stem": "Mrs Clarke ____ on the night train to Chiang Mai, so she had to call her bank at 3 a.m.",
+     "stem": "Mrs Clarke ____ by the baggage handlers on her trip to Chiang Mai, so she had to buy a new case at the airport.",
      "options": [
-      "stole a wallet herself",
-      "had her wallet stolen",
-      "had stolen her wallet",
-      "was stealing her wallet"
+      "damaged a suitcase herself",
+      "had her suitcase damaged",
+      "had damaged her suitcase",
+      "was damaging her suitcase"
      ],
      "answer": 1
     },
@@ -1685,12 +1685,12 @@ MOCKS.push({
      ],
      "lesson": 10,
      "type": "cloze",
-     "stem": "I couldn't fix my phone myself, so I took it to a shop. Now it works like new because I ____.",
+     "stem": "I couldn't fix my laptop keyboard myself, so I took it to a shop. Now it works like new because I ____.",
      "options": [
-      "had replaced the screen",
-      "have replaced the screen",
-      "have the screen replaced",
-      "have had the screen replaced"
+      "had fixed the keyboard",
+      "have fixed the keyboard",
+      "have the keyboard fixed",
+      "have had the keyboard fixed"
      ],
      "answer": 3
     },
@@ -1721,23 +1721,23 @@ MOCKS.push({
      "id": "U6v2-CH-013",
      "tag": "cp-ads",
      "level": "B2",
-     "why": "The owners arranged the work and an architect did it: had + object + V3. The agent can follow with by.",
+     "why": "The sisters arranged the work and a builder did it: had + object + V3. The agent can follow with by.",
      "hint": "Look at the end of the sentence: who did the work?",
      "fb": [
       "After have + object, use V3: converted.",
-      "Correct: they arranged it; the architect did it.",
-      "Past perfect: the owners did it themselves, which clashes with 'by an architect'.",
+      "Correct: they arranged it; the builder did it.",
+      "Past perfect: the sisters did it themselves, which clashes with 'by a local builder'.",
       "A passive subject cannot be followed by this object."
      ],
      "err": "E13",
      "lesson": 12,
      "type": "cloze",
-     "stem": "The owners of Baan Suan Homestay ____ into a café by a young architect from Chiang Mai.",
+     "stem": "Two sisters in Lampang ____ into a bakery by a local builder.",
      "options": [
-      "had the old rice barn convert",
-      "had the old rice barn converted",
-      "had converted the old rice barn",
-      "were converted the old rice barn"
+      "had their garage convert",
+      "had their garage converted",
+      "had converted their garage",
+      "were converted their garage"
      ],
      "answer": 1
     },
@@ -1908,23 +1908,23 @@ MOCKS.push({
      "id": "U6v2-CM-002",
      "tag": "cp-experience",
      "level": "B2",
-     "why": "The theft happened to Hana: she had her bag stolen while she was on the train.",
-     "hint": "Who stole what, and when?",
+     "why": "The damage happened to Hana: she had her umbrella broken by the wind on her way to school.",
+     "hint": "Who or what broke the umbrella, and when?",
      "fb": [
       "This changes when it happened.",
-      "Past perfect: Hana stole a bag.",
+      "Mended = repaired; the sentence says nothing about a repair.",
       "Correct: a bad experience: have + object + V3.",
-      "This makes Hana the thief."
+      "Nothing in the sentence says she lent it to anyone."
      ],
      "lesson": 10,
      "type": "equiv",
-     "given": "Someone stole Hana's bag while she was on the train.",
+     "given": "A strong wind broke Hana's umbrella on her way to school.",
      "stem": "Which sentence is closest in meaning?",
      "options": [
-      "Hana's bag was stolen after she got off the train.",
-      "Hana had stolen a bag before she got on the train.",
-      "Hana had her bag stolen while she was on the train.",
-      "Hana stole someone's bag while she was on the train."
+      "Hana's umbrella was broken by a strong wind after she got to school.",
+      "Hana had her umbrella mended after a strong wind on her way to school.",
+      "Hana had her umbrella broken by a strong wind on her way to school.",
+      "Hana lent her umbrella to a friend in a strong wind on her way to school."
      ],
      "answer": 2
     },
@@ -1980,22 +1980,22 @@ MOCKS.push({
      "id": "U6v2-NEW-N40",
      "tag": "cp-tense",
      "level": "B2",
-     "why": "A team of builders did the job for the stadium, and the tense is present perfect: has already had its running track resurfaced. The tense goes on have; the V3 stays.",
-     "hint": "Keep the tense (has already). Who did the work on the track?",
+     "why": "A team of builders did the job for the stadium, and the tense is past simple: had its running track resurfaced. The tense goes on have; the V3 stays.",
+     "hint": "Keep the tense (last year). Who did the work on the track?",
      "fb": [
-      "Correct: present perfect on have + object + V3.",
+      "Correct: past simple on have + object + V3.",
       "This says the stadium's own staff did it.",
-      "The original is finished (has already), not a plan.",
+      "The original is finished (last year), not a plan.",
       "Past perfect: the stadium did it, before the builders."
      ],
      "lesson": 2,
      "type": "equiv",
-     "given": "A team of builders has already resurfaced the running track at the city stadium.",
+     "given": "Last year, a team of builders resurfaced the running track at the city stadium.",
      "stem": "Which sentence is closest in meaning?",
      "options": [
-      "The city stadium has already had its running track resurfaced.",
-      "The city stadium has already resurfaced its running track itself.",
-      "The stadium's builders will have the running track resurfaced soon.",
+      "Last year, the city stadium had its running track resurfaced.",
+      "Last year, the city stadium resurfaced its running track itself.",
+      "The stadium's builders will have the running track resurfaced next year.",
       "The city stadium had resurfaced its running track before the builders came."
      ],
      "answer": 0

@@ -115,22 +115,22 @@ var U6C = {
       "id": "U6v2-NEW-N31",
       "tag": "cp-who",
       "level": "B1",
-      "why": "'Nobody else!' and 'it took me two weeks' show the owner did it herself: repainted it myself. 'Had it repainted' would mean she paid someone.",
-      "hint": "Read 'Nobody else!' and 'it took me two weeks'. Who did the painting?",
+      "why": "'I did!' and 'it took me two weeks' show the owner did the work herself: made them. 'Had them made' would mean she paid someone.",
+      "hint": "Read 'I did!' and 'it took me two weeks'. Who did the sewing?",
       "fb": [
-       "This means someone else did it, but she says 'Nobody else!'",
-       "'Was repainted' cannot take 'it' as an object.",
+       "This means someone else made them, but she says 'I did!'",
+       "'Was made' cannot take 'them' as an object.",
        "This is not a possible form.",
        "Correct: the owner did the work: past simple active."
       ],
       "lesson": 2,
       "type": "cloze",
-      "stem": "Guest: Who repainted this lovely room?\nOwner: Nobody else! I ____ last month, and it took me two weeks.",
+      "stem": "Guest: Who made these lovely curtains?\nOwner: I did! I ____ last month, and it took me two weeks.",
       "options": [
-       "had it repainted",
-       "was repainted it",
-       "had it repainting",
-       "repainted it myself"
+       "had them made",
+       "was made them",
+       "had them making",
+       "made them"
       ],
       "answer": 3
      },
@@ -365,23 +365,23 @@ var U6C = {
        "id": "U6v2-CH-002",
        "tag": "cp-form",
        "level": "B1",
-       "why": "The owners arranged it and painters did it: had + it + V3. 'Last month' needs the past simple of have.",
-       "hint": "'Last month' is past. Who held the brushes?",
+       "why": "The head teacher arranged it and a welder did it: had + it + V3. 'Last month' needs the past simple of have.",
+       "hint": "'Last month' is past. Who did the welding?",
        "fb": [
-        "After have + object, use V3: repainted.",
+        "After have + object, use V3: repaired.",
         "Correct: past causative: had + it + V3.",
-        "The past perfect needs an earlier past time, and it says the owners painted it themselves.",
+        "Past perfect active says the head teacher repaired it herself, which clashes with 'by a local welder'.",
         "'Last month' is past, so use had."
        ],
        "err": "E13",
        "lesson": 10,
        "type": "cloze",
-       "stem": "The hotel lobby looks much brighter now because the owners ____ last month.",
+       "stem": "The school gate works perfectly now because the head teacher ____ by a local welder last month.",
        "options": [
-        "had it repaint",
-        "had it repainted",
-        "had repainted it",
-        "have it repainted"
+        "had it repair",
+        "had it repaired",
+        "had repaired it",
+        "have it repaired"
        ],
        "answer": 1
       },
@@ -564,22 +564,22 @@ var U6C = {
        "id": "U6v2-NEW-N13",
        "tag": "cp-experience",
        "level": "B1",
-       "why": "Something bad happened to the sister: have + object + V3 (bad-experience sense): had her phone stolen. 'Had stolen her phone' means she was the thief.",
-       "hint": "Was the sister the thief, or did something bad happen to her?",
+       "why": "Something bad happened to the cousin: have + object + V3 (bad-experience sense): had her sandwich taken. 'Had taken her sandwich' means she took it.",
+       "hint": "Did the cousin take the sandwich, or did something bad happen to her?",
        "fb": [
-        "This says your sister was the thief.",
-        "Past perfect: your sister stole it herself.",
-        "Correct: a bad experience: have + object + V3 (someone else stole it).",
-        "'Was stolen' cannot take 'her phone' as an object."
+        "This says your cousin took it.",
+        "Past perfect: your cousin took it herself.",
+        "Correct: a bad experience: have + object + V3 (a seagull took it).",
+        "'Was taken' cannot take 'her sandwich' as an object."
        ],
        "lesson": 2,
        "type": "cloze",
-       "stem": "Review: The beach and the amenities were great, but watch your things: my sister ____ while she was swimming.",
+       "stem": "Review: The beach and the amenities were great, but watch out for the seagulls: on our last day, my cousin ____ by one of them.",
        "options": [
-        "stole her phone",
-        "had stolen her phone",
-        "had her phone stolen",
-        "was stolen her phone"
+        "took her sandwich",
+        "had taken her sandwich",
+        "had her sandwich taken",
+        "was taken her sandwich"
        ],
        "answer": 2
       },
@@ -937,22 +937,22 @@ var U6C = {
        "id": "U6v2-CH-015",
        "tag": "cp-tense",
        "level": "B2",
-       "why": "Something bad happened to the guests: have + object + V3. 'Since the start of the month' needs the present perfect: have had.",
-       "hint": "Did the guests steal, or did it happen to them? Look at 'since'.",
+       "why": "Something bad happened to the families: have + object + V3. 'Since the start of the month' needs the present perfect: have had.",
+       "hint": "Did the families break the windows, or did it happen to them? Look at 'since'.",
        "fb": [
         "'Since the start of the month' needs the present perfect.",
-        "This makes the guests the thieves.",
+        "This says the families broke the windows.",
         "Correct: bad experience, present perfect: have had + object + V3.",
-        "People cannot be 'stolen money'."
+        "People cannot 'be broken their windows'."
        ],
        "lesson": 12,
        "type": "cloze",
-       "stem": "Three guests ____ from their rooms since the start of the month, so the manager has put new safes in every room.",
+       "stem": "Three families on our street ____ by falling branches since the start of the month, so the council has cut back the old trees.",
        "options": [
-        "had money stolen",
-        "have stolen money",
-        "have had money stolen",
-        "have been stolen money"
+        "had their windows broken",
+        "have broken their windows",
+        "have had their windows broken",
+        "have been broken their windows"
        ],
        "answer": 2
       }
@@ -1963,22 +1963,22 @@ var U6V = {
       "id": "U6v2-NV-04",
       "tag": "u6v-ad-meaning",
       "level": "B1+",
-      "why": "Eligible = allowed to apply or take part because you meet the conditions (here, living there for a year).",
+      "why": "Eligible = allowed to take part because you meet the conditions (here, living there for a year).",
       "hint": "What does living there for a year give her?",
       "fb": [
-       "Correct: she meets the rule (a year in the district), so she is able to apply: eligible.",
+       "Correct: she meets the rule (a year in the district), so she is allowed to join: eligible.",
        "Eager means she wants to; eligible means the rules let her.",
-       "Nobody is making her apply; she has the right to.",
+       "Nobody is making her join; she has the right to.",
        "The sentence says nothing about her plans; it says she meets the rule."
       ],
       "lesson": 10,
       "type": "choose",
       "stem": "Mai has lived in the district for over a year, so she is [eligible] for the council's free swimming lessons. Closest meaning:",
       "options": [
-       "able to apply",
-       "eager to apply",
-       "forced to apply",
-       "unlikely to apply"
+       "allowed to join",
+       "eager to join",
+       "forced to join",
+       "unlikely to join"
       ],
       "answer": 0,
       "word": "eligible",
@@ -2334,7 +2334,7 @@ var U6V = {
        "why": "Basic amenities = the useful facilities a place provides.",
        "hint": "Hot water, Wi-Fi and a fridge are examples of what?",
        "fb": [
-        "Attire is clothing.",
+        "Hospitality is a friendly welcome, not facilities.",
         "Hot water and Wi-Fi are not traditions from the past.",
         "Etiquette is polite rules, not facilities.",
         "Correct: basic amenities = useful facilities."
@@ -2343,7 +2343,7 @@ var U6V = {
        "type": "choose",
        "stem": "Although the guesthouse is cheap, it has all the basic ____: hot water, Wi-Fi and a fridge in every room.",
        "options": [
-        "attire",
+        "hospitality",
         "heritage",
         "etiquette",
         "amenities"
@@ -2361,7 +2361,7 @@ var U6V = {
        "fb": [
         "Sarcastic describes a mocking way of speaking.",
         "Bespoke means made for one customer, not free.",
-        "Courteous describes polite people.",
+        "Eligible means allowed by the rules; the gap describes the breakfast.",
         "Correct: here complimentary means free, with no extra charge."
        ],
        "lesson": 12,
@@ -2370,7 +2370,7 @@ var U6V = {
        "options": [
         "sarcastic",
         "bespoke",
-        "courteous",
+        "eligible",
         "complimentary"
        ],
        "answer": 3,
@@ -2381,22 +2381,22 @@ var U6V = {
        "id": "U6v2-NV-08",
        "tag": "u6v-ad-context",
        "level": "B2+",
-       "why": "People who meet the conditions are eligible for an offer; the offer itself can be complimentary.",
-       "hint": "The gap describes the shoppers, not the parking. What does spending 2,000 baht give them?",
+       "why": "If the rules allow you to do something, you are eligible to do it.",
+       "hint": "Who may join the programme, and who must wait?",
        "fb": [
-        "Correct: shoppers who meet the rule (2,000 baht in one visit) are eligible for the free parking.",
+        "Correct: the rules allow M4 to M6 students to join: eligible to join.",
         "Ambivalent is about mixed feelings; the line states a rule.",
-        "Hospitable describes a friendly host, not shoppers who meet a rule.",
-        "Complimentary describes the free thing itself (the parking), not the people who get it."
+        "Being wealthy does not decide who may join.",
+        "Being famous does not decide who may join."
        ],
        "lesson": 10,
        "type": "choose",
-       "stem": "Fine print: Shoppers who spend 2,000 baht or more in one visit are ____ for two hours of free parking. Please show your receipt at the exit.",
+       "stem": "Students in M4 to M6 are ____ to join the school's exchange programme; younger students must wait.",
        "options": [
         "eligible",
         "ambivalent",
-        "hospitable",
-        "complimentary"
+        "wealthy",
+        "famous"
        ],
        "answer": 0,
        "word": "eligible",
@@ -2528,12 +2528,12 @@ var U6V = {
       ],
       "lesson": 13,
       "type": "choose",
-      "stem": "Same: Visitors should learn basic temple [etiquette].",
+      "stem": "Same: New students should learn basic online [etiquette].",
       "options": [
        "manners",
        "history",
        "songs",
-       "prayers"
+       "games"
       ],
       "answer": 0,
       "word": "etiquette",
@@ -2597,16 +2597,16 @@ var U6V = {
       "hint": "Are the three examples plans, laws or polite habits?",
       "fb": [
        "None of these points is a legal rule.",
-       "Heritage is culture from the past, not workplace manners.",
+       "History is about the past, not workplace manners.",
        "A business strategy is a plan to succeed, not polite behaviour.",
        "Correct: business etiquette = polite rules for the workplace."
       ],
       "lesson": 10,
       "type": "choose",
-      "stem": "Before her internship at a Bangkok hotel, Praew learned the basics of business ____: give and receive name cards with both hands, answer emails within a day, and never arrive late for a meeting.",
+      "stem": "Before her internship at a Bangkok bank, Ning took a short course in business ____, which taught her how to exchange name cards politely and how to write a formal email.",
       "options": [
        "law",
-       "heritage",
+       "history",
        "strategy",
        "etiquette"
       ],
@@ -2916,7 +2916,7 @@ var U6V = {
        ],
        "lesson": 12,
        "type": "choose",
-       "stem": "Pointing your feet at a Buddha image is considered a serious ____ of temple etiquette.",
+       "stem": "Answering your phone in the middle of a job interview is a serious ____ of etiquette.",
        "options": [
         "fault",
         "crack",
@@ -2986,22 +2986,22 @@ var U6V = {
        "id": "U6v2-VG-008",
        "tag": "u6v-host-context",
        "level": "B2",
-       "why": "Etiquette = rules of polite behaviour, such as how to sit in a temple.",
-       "hint": "How to sit and where to point your feet are examples of what?",
+       "why": "Etiquette = the accepted way to behave politely in a place or situation.",
+       "hint": "What does Bua need to know so that she isn't rude?",
        "fb": [
-        "Attire is clothing, but the examples are about behaviour.",
-        "How to sit is a rule of behaviour, not a tradition passed down as heritage.",
-        "Correct: rules of polite behaviour.",
-        "Amenities are facilities."
+        "History is about the past, not about how to behave.",
+        "Cooking is about food, not about how to behave.",
+        "Correct: the accepted way to behave politely.",
+        "Grammar is about language, not about being rude."
        ],
        "lesson": 13,
        "type": "choose",
-       "stem": "Our Visitor's Brief has a short section on temple ____, such as how to sit and where to point your feet.",
+       "stem": "Before her exchange trip to Tokyo, Bua read a short guide to Japanese ____ because she didn't want to be rude by mistake.",
        "options": [
-        "attire",
-        "heritage",
+        "history",
+        "cooking",
         "etiquette",
-        "amenities"
+        "grammar"
        ],
        "answer": 2,
        "word": "etiquette",
@@ -3158,7 +3158,7 @@ var U6V = {
       ],
       "lesson": 10,
       "type": "choose",
-      "stem": "For families with young children, the resort's biggest ____ is its pool: it is two metres deep from end to end, and there is no lifeguard.",
+      "stem": "For families with young children, the resort's deep pool with no lifeguard is a real ____.",
       "options": [
        "drawback",
        "emergency",
@@ -3208,7 +3208,7 @@ var U6V = {
       ],
       "lesson": 11,
       "type": "choose",
-      "stem": "Opposite: Praew felt [ambivalent] about moving to Phuket.",
+      "stem": "Opposite: Ice felt [ambivalent] about the class's choice of film.",
       "options": [
        "tired",
        "unsure",
@@ -3307,16 +3307,16 @@ var U6V = {
        "tag": "u6v-review-meaning",
        "level": "B1",
        "why": "Drawback = a disadvantage of something that is otherwise good.",
-       "hint": "Is a shared bathroom a good point or a bad point for most guests?",
+       "hint": "Is not being able to touch the clothes a good point or a bad point?",
        "fb": [
         "A bargain is something cheap and good.",
         "A benefit is a good point, the opposite.",
-        "A shared bathroom is not a decoration.",
-        "Correct: drawback = disadvantage, the one thing that makes it less good."
+        "This is not a decoration.",
+        "Correct: drawback = disadvantage, a thing that makes it less good."
        ],
        "lesson": 10,
        "type": "choose",
-       "stem": "The hostel is cheap and clean. Its only [drawback] is the shared bathroom on each floor. Closest meaning:",
+       "stem": "For Grandma, the [drawback] of online shopping is that she can't touch the clothes before she buys them. Closest meaning:",
        "options": [
         "bargain",
         "benefit",
@@ -3357,16 +3357,16 @@ var U6V = {
        "tag": "u6v-review-meaning",
        "level": "C1",
        "why": "Ambivalent = having two opposite feelings at the same time; 'in two minds' is closest. Indifferent means not caring.",
-       "hint": "How many different feelings does Ploy have?",
+       "hint": "Does Kaew keep the same feeling from day to day?",
        "fb": [
-        "Correct: ambivalent = having mixed feelings.",
-        "That is indifferent; she has strong feelings.",
-        "She is excited as well as sad, not just afraid.",
+        "Correct: ambivalent = having mixed feelings, so she keeps changing her mind.",
+        "That is indifferent; she clearly cares.",
+        "She is not afraid; she just can't decide.",
         "She is not sure at all."
        ],
        "lesson": 10,
        "type": "choose",
-       "stem": "Ploy feels [ambivalent] about studying abroad: she is excited to travel but sad to leave her family. Closest meaning:",
+       "stem": "Kaew feels [ambivalent] about cutting her long hair: one day she wants it short, the next day she doesn't. Closest meaning:",
        "options": [
         "in two minds",
         "not interested",
@@ -3677,7 +3677,7 @@ var U6V = {
        "why": "Live up to = be as good as expected; the market was worse than the photos.",
        "hint": "Was the market as good as the photos?",
        "fb": [
-        "Cater to needs a group of people as its object.",
+        "Give up on = stop hoping for something; the market did not do that.",
         "Correct: it was not as good as the photos promised.",
         "A market cannot 'put up with' photos.",
         "Look forward to = wait happily for something."
@@ -3686,7 +3686,7 @@ var U6V = {
        "type": "choose",
        "stem": "The floating market was crowded and expensive; it didn't ____ the photos in the travel guide.",
        "options": [
-        "cater to",
+        "give up on",
         "live up to",
         "put up with",
         "look forward to"
@@ -3699,22 +3699,22 @@ var U6V = {
        "id": "U6v2-NV-31",
        "tag": "u6v-review-context",
        "level": "B2+",
-       "why": "A review lists the strengths, then the drawback: the one feature that makes the stay less good.",
-       "hint": "Is the reviewer praising the building work or complaining about it?",
+       "why": "A review lists the strengths, then the drawbacks: the features that make the visit less good.",
+       "hint": "Is the reviewer praising the chairs, the Wi-Fi and the queue, or complaining about them?",
        "fb": [
-        "A threat is a danger; building noise is annoying, not dangerous.",
-        "Correct: the noise from next door is the one bad point of the stay.",
-        "A highlight is the best part, but the noise is a problem.",
-        "A compliment is praise; the reviewer is complaining."
+        "Threats are dangers; these things are annoying, not dangerous.",
+        "Correct: the chairs, the Wi-Fi and the queue are the bad points.",
+        "Highlights are the best parts, but these are problems.",
+        "Compliments are praise; the reviewer is complaining."
        ],
        "lesson": 10,
        "type": "choose",
-       "stem": "Guest review, 3 stars: \"The beach is lovely and the staff are friendly. The only ____ is the building work next door: the drilling starts at 7 a.m., so forget about a lie-in.\"",
+       "stem": "Café review, 3 stars: \"The cakes are lovely and the staff are friendly, but there are a few ____: hard chairs, no Wi-Fi and a long queue at lunchtime.\"",
        "options": [
-        "threat",
-        "drawback",
-        "highlight",
-        "compliment"
+        "threats",
+        "drawbacks",
+        "highlights",
+        "compliments"
        ],
        "answer": 1,
        "word": "drawback",
@@ -3724,22 +3724,22 @@ var U6V = {
        "id": "U6v2-VG-005",
        "tag": "u6v-review-context",
        "level": "C1",
-       "why": "A bus breaking down three times is not perfect, so Nam means the opposite: a sarcastic comment.",
-       "hint": "Is the trip really going perfectly?",
+       "why": "A printer jamming three times is not perfect, so Fern means the opposite: a sarcastic comment.",
+       "hint": "Is the evening really going perfectly?",
        "fb": [
         "Correct: she says the opposite of what she means.",
-        "Nothing here is about the past.",
-        "Courteous means polite; this is mocking.",
-        "Read literally it sounds like praise, but she does not mean it."
+        "Ambivalent means having mixed feelings; Fern clearly means one thing.",
+        "Punctual means on time; this is about the comment.",
+        "Eligible means allowed by the rules; this is about the comment."
        ],
        "lesson": 13,
        "type": "choose",
-       "stem": "When the tour bus broke down for the third time, Nam made a ____ comment: \"Well, this is going perfectly.\"",
+       "stem": "When the printer jammed for the third time the night before the deadline, Fern made a ____ comment: \"Well, this is going perfectly.\"",
        "options": [
         "sarcastic",
-        "nostalgic",
-        "courteous",
-        "complimentary"
+        "ambivalent",
+        "punctual",
+        "eligible"
        ],
        "answer": 0,
        "word": "sarcastic",
@@ -3749,21 +3749,21 @@ var U6V = {
        "id": "U6v2-VG-012",
        "tag": "u6v-review-context",
        "level": "C1",
-       "why": "Two opposite feelings at once = ambivalent.",
-       "hint": "Are Mint's feelings all positive, all negative, or something else?",
+       "why": "Wanting something and not wanting it at the same time = mixed feelings = ambivalent.",
+       "hint": "Does Ice feel only one way about the club?",
        "fb": [
-        "Skeptical means doubting a claim; here Mint has two opposite feelings.",
-        "Nothing here is about the past.",
-        "Courteous describes behaviour, not feelings.",
+        "Punctual means on time; this is about feelings.",
+        "Eligible means allowed by the rules; this is about feelings.",
+        "Generous means happy to give; this is about feelings.",
         "Correct: she has mixed feelings."
        ],
        "lesson": 13,
        "type": "choose",
-       "stem": "Mint is ____ about her new part-time job at the café: she loves the tips but hates the early starts.",
+       "stem": "Ice's feelings about the debate club are ____: she would enjoy the debates, but she hates speaking in front of people.",
        "options": [
-        "skeptical",
-        "nostalgic",
-        "courteous",
+        "punctual",
+        "eligible",
+        "generous",
         "ambivalent"
        ],
        "answer": 3,

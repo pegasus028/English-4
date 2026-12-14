@@ -253,15 +253,23 @@
   }
 
   /* --------------------------------------------------------------- views */
-  var VIEWS = ['plan', 'map', 'extra', 'play', 'review', 'write', 'revise', 'vids', 'pods', 'faults', 'record', 'settings'];
+  var VIEWS = ['plan', 'map', 'u6tests', 'extra', 'play', 'review', 'write', 'revise', 'vids', 'pods', 'faults', 'record', 'settings'];
   /* Unit 6 extra tab switch (Chris, 11 Dec 2026: hidden for now, may come back
      next year). Set window.SHOW_UNIT6_EXTRA = true in index.html to bring the
      tab back; its stages, podcasts and videos (extra: true in data/topic-u6x.js
      and data/extras.js) were left in place. */
   var EXTRA_ON = window.SHOW_UNIT6_EXTRA === true;
   (function () { var b = document.getElementById('nav-extra'); if (b && !EXTRA_ON) b.style.display = 'none'; })();
+  /* Unit 6 Tests tab (14 Dec 2026): the Unit 6 Test and ReTest as practice
+     papers. window.SHOW_UNIT6_TESTS = false in index.html hides it. */
+  var U6T_ON = window.SHOW_UNIT6_TESTS !== false;
+  (function () { var b = document.getElementById('nav-u6tests'); if (b && !U6T_ON) b.style.display = 'none'; })();
   function show(v) {
     if (v === 'extra' && !EXTRA_ON) v = 'map';
+    if (v === 'u6tests' && !U6T_ON) v = 'plan';
+    /* Which page a checklist module or a finished paper goes back to: Your
+       route, or the Unit 6 Tests tab when that is where it was opened. */
+    if (v !== 'play' && v !== 'review') S.homeView = v === 'u6tests' ? 'u6tests' : 'plan';
     /* An award card left open would sit on top of whatever comes next and
        swallow every click, so changing view clears it — and cancels any award
        still queued behind it. */
@@ -280,6 +288,7 @@
     if (v !== 'map' && v !== 'extra' && v !== 'play' && v !== 'review') S.stageView = 'map';
     if (v === 'map') paintMap();
     if (v === 'extra') paintExtra();
+    if (v === 'u6tests') paintU6Tests();
     if (v === 'plan') paintPlan();
     if (v === 'write' && window.WriteRoom) window.WriteRoom.paint();
     if (v === 'revise') paintRevise();
@@ -734,15 +743,15 @@
     });
 
     html += '<div style="display:flex;justify-content:center;margin:18px 0 6px">' +
-      '<button class="btn primary" id="rev-back2">Back to your route</button></div>';
+      '<button class="btn primary" id="rev-back2">' + (homeOf(m) === 'u6tests' ? 'Back to Unit 6 Tests' : 'Back to your route') + '</button></div>';
     html += '</div>';
 
     $('#view-review').innerHTML = html;
     show('review');
     window.scrollTo(0, 0);
     var b1 = $('#rev-back'), b2 = $('#rev-back2');
-    if (b1) b1.addEventListener('click', function () { show('plan'); });
-    if (b2) b2.addEventListener('click', function () { show('plan'); });
+    if (b1) b1.addEventListener('click', function () { show(homeOf(m)); });
+    if (b2) b2.addEventListener('click', function () { show(homeOf(m)); });
     var ba = $('#rev-all'), be = $('#rev-errs');
     if (ba) ba.addEventListener('click', function () { openReview(mockId, false); });
     if (be) be.addEventListener('click', function () { openReview(mockId, true); });
@@ -819,6 +828,11 @@
      recommend, and the route still says so — but for self-study a locked
      paper is an obstacle rather than a guide. */
   function mockOpen() { return true; }
+
+  /* The papers on Your route. Papers with a tab of their own (the Unit 6 Test
+     and ReTest, tab: 'u6tests') are left off it. */
+  function routePapers() { return (C.MOCKS || []).filter(function (m) { return !m.tab; }); }
+  function homeOf(m) { return m && m.tab && U6T_ON ? m.tab : 'plan'; }
 
   /* =====================================================================
      THE LAST TWO DAYS
@@ -1006,8 +1020,109 @@
     modal(html);
   }
 
+  /* One paper as a step: name, score, its buttons and the checklist its
+     mistakes made. Used by Your route and by the Unit 6 Tests tab. */
+  function paperStepHtml(p, m, idx) {
+    var html = '';
+    var rec = (p.mocks || {})[m.id];
+    var open = mockOpen(p, idx);
+    var plan = planFor(p, m.id);
+
+    /* ---------------------------------------------- the paper itself */
+    html += '<div class="step' + (rec ? ' sat' : open ? ' open' : ' shut') + '">';
+    html += '<div class="step-h"><span class="step-n">' + (idx + 1) + '</span>' +
+      '<span class="step-t"><span class="step-name">' + esc(m.name) + '</span>' +
+      '<span class="step-s">' +
+        (rec ? 'Sat ' + esc(new Date(rec.at).toLocaleDateString()) + ' · ' + rec.marks + ' of ' + rec.total + ' marks'
+             : open ? (m.total || 20) + ' questions · ' + m.minutes + ' minutes'
+             : 'Clear the checklist above to open this paper') +
+      '</span></span>' +
+      (rec ? '<span class="step-pct' + (rec.best >= 0.7 ? ' good' : '') + '">' + pct(rec.best) + '%</span>'
+           : open ? '<button class="btn primary sm" data-sim="' + m.id + '">Start</button>'
+           : '<span class="step-lock">●</span>') +
+      '</div>';
+    if (rec) {
+      html += '<div class="step-acts">' +
+        (rec.review ? '<button class="btn sm" data-review="' + m.id + '">Read your answers</button>' +
+                      '<button class="btn sm" data-errs="' + m.id + '">Examine errors</button>' : '') +
+        (rec.pace ? '<button class="btn sm" data-pace="' + m.id + '">Where the time went</button>' : '') +
+        '<button class="btn sm" data-sim="' + m.id + '">Sit it again</button></div>';
+    }
+
+    /* ---------------------------------------------------- the checklist */
+    if (rec && plan) {
+      if (!plan.subs.length) {
+        html += '<div class="step-b"><p class="allclear">Nothing missed. There is no checklist for this ' +
+          'paper — go straight on.</p></div>';
+      } else {
+        var left = planLeft(p, m.id);
+        html += '<div class="step-b">';
+        html += '<p class="ck-h">' + (left
+          ? left + ' of ' + plan.subs.length + ' still to do. ' + (m.tab ? 'Each module teaches a point you missed on this paper.' : 'Work through these and the next paper opens.')
+          : 'All ' + plan.subs.length + ' cleared.') + '</p>';
+        /* One system usually costs a student two or three modules, and its
+           introduction is one recording. So group the rows by system: a
+           single Podcast button spanning the group, and the player once
+           above it rather than after every row. Systems keep the order the
+           paper put them in \u2014 the costliest first. */
+        var groups = [], byTopic = {};
+        plan.subs.forEach(function (subId) {
+          var sb0 = E.Bank.sub(subId);
+          if (!sb0) return;
+          if (!byTopic[sb0.topicId]) {
+            byTopic[sb0.topicId] = { topicId: sb0.topicId, subs: [] };
+            groups.push(byTopic[sb0.topicId]);
+          }
+          byTopic[sb0.topicId].subs.push(subId);
+        });
+
+        groups.forEach(function (grp) {
+          var t = E.Bank.topic(grp.topicId);
+          var md = (p.media || {})[grp.topicId] || {};
+          var dropKey = m.id + '-' + grp.topicId;
+          html += '<div class="ckgroup">';
+          /* The player, once, at the top of the system it belongs to. */
+          html += '<div class="res-drop" id="ckdrop-' + dropKey + '"></div>';
+          html += '<div class="ckgrid">';
+          if (t && (t.podcast || t.video)) {
+            html += '<div class="ckmedia">';
+            if (t.podcast) {
+              html += '<button class="ckpod' + (md.done ? ' done' : '') +
+                '" data-ck-pod="' + t.id + '" data-ck-drop="' + dropKey + '" ' +
+                'title="' + esc(t.name) + ' \u2014 the podcast">' +
+                '<span class="res-i">' + (md.done ? '\u2713' : '\u266A') + '</span>' +
+                '<span class="ckpod-l">Podcast</span></button>';
+            }
+            if (t.video) {
+              html += '<button class="ckpod' + (md.videoOpens ? ' done' : '') +
+                '" data-ck-vid="' + t.id + '" ' +
+                'title="' + esc(t.name) + ' \u2014 the video">' +
+                '<span class="res-i">\u25B6</span>' +
+                '<span class="ckpod-l">Video</span></button>';
+            }
+            html += '</div>';
+          }
+          html += '<div class="ckstack">';
+          grp.subs.forEach(function (subId) {
+            var sb = E.Bank.sub(subId), done = subCleared(p, subId), r = p.subs[subId];
+            html += '<button class="ckrow' + (done ? ' done' : '') + '" data-plan-sub="' + subId + '">' +
+              '<span class="ck-box">' + (done ? '\u2713' : '') + '</span>' +
+              '<span class="ck-txt"><span class="ck-name">' + esc(sb.name) + '</span>' +
+              '<span class="ck-sub">' + esc(t ? t.code + ' \u00b7 ' + t.name : '') + ' \u00b7 ' +
+                plan.missed[subId] + (plan.missed[subId] === 1 ? ' question' : ' questions') + ' missed</span></span>' +
+              '<span class="ck-go">' + (done ? pct(r.best) + '%' : 'Open \u2192') + '</span></button>';
+          });
+          html += '</div></div></div>';
+        });
+        html += '</div>';
+      }
+    }
+    html += '</div>';
+    return html;
+  }
+
   function paintPlan() {
-    var p = S.p, papers = C.MOCKS || [];
+    var p = S.p, papers = routePapers();
     var html = '';
 
     /* ---- nothing sat yet: one question, one button */
@@ -1040,102 +1155,7 @@
       'not because it was next in the book.</p></div>' +
       '<button class="btn sm" data-go-pods>Podcasts</button></div>';
 
-    papers.forEach(function (m, idx) {
-      var rec = (p.mocks || {})[m.id];
-      var open = mockOpen(p, idx);
-      var plan = planFor(p, m.id);
-
-      /* ---------------------------------------------- the paper itself */
-      html += '<div class="step' + (rec ? ' sat' : open ? ' open' : ' shut') + '">';
-      html += '<div class="step-h"><span class="step-n">' + (idx + 1) + '</span>' +
-        '<span class="step-t"><span class="step-name">' + esc(m.name) + '</span>' +
-        '<span class="step-s">' +
-          (rec ? 'Sat ' + esc(new Date(rec.at).toLocaleDateString()) + ' · ' + rec.marks + ' of ' + rec.total + ' marks'
-               : open ? (m.total || 20) + ' questions · ' + m.minutes + ' minutes'
-               : 'Clear the checklist above to open this paper') +
-        '</span></span>' +
-        (rec ? '<span class="step-pct' + (rec.best >= 0.7 ? ' good' : '') + '">' + pct(rec.best) + '%</span>'
-             : open ? '<button class="btn primary sm" data-sim="' + m.id + '">Start</button>'
-             : '<span class="step-lock">●</span>') +
-        '</div>';
-      if (rec) {
-        html += '<div class="step-acts">' +
-          (rec.review ? '<button class="btn sm" data-review="' + m.id + '">Read your answers</button>' +
-                        '<button class="btn sm" data-errs="' + m.id + '">Examine errors</button>' : '') +
-          (rec.pace ? '<button class="btn sm" data-pace="' + m.id + '">Where the time went</button>' : '') +
-          '<button class="btn sm" data-sim="' + m.id + '">Sit it again</button></div>';
-      }
-
-      /* ---------------------------------------------------- the checklist */
-      if (rec && plan) {
-        if (!plan.subs.length) {
-          html += '<div class="step-b"><p class="allclear">Nothing missed. There is no checklist for this ' +
-            'paper — go straight on.</p></div>';
-        } else {
-          var left = planLeft(p, m.id);
-          html += '<div class="step-b">';
-          html += '<p class="ck-h">' + (left
-            ? left + ' of ' + plan.subs.length + ' still to do. Work through these and the next paper opens.'
-            : 'All ' + plan.subs.length + ' cleared.') + '</p>';
-          /* One system usually costs a student two or three modules, and its
-             introduction is one recording. So group the rows by system: a
-             single Podcast button spanning the group, and the player once
-             above it rather than after every row. Systems keep the order the
-             paper put them in \u2014 the costliest first. */
-          var groups = [], byTopic = {};
-          plan.subs.forEach(function (subId) {
-            var sb0 = E.Bank.sub(subId);
-            if (!sb0) return;
-            if (!byTopic[sb0.topicId]) {
-              byTopic[sb0.topicId] = { topicId: sb0.topicId, subs: [] };
-              groups.push(byTopic[sb0.topicId]);
-            }
-            byTopic[sb0.topicId].subs.push(subId);
-          });
-
-          groups.forEach(function (grp) {
-            var t = E.Bank.topic(grp.topicId);
-            var md = (p.media || {})[grp.topicId] || {};
-            var dropKey = m.id + '-' + grp.topicId;
-            html += '<div class="ckgroup">';
-            /* The player, once, at the top of the system it belongs to. */
-            html += '<div class="res-drop" id="ckdrop-' + dropKey + '"></div>';
-            html += '<div class="ckgrid">';
-            if (t && (t.podcast || t.video)) {
-              html += '<div class="ckmedia">';
-              if (t.podcast) {
-                html += '<button class="ckpod' + (md.done ? ' done' : '') +
-                  '" data-ck-pod="' + t.id + '" data-ck-drop="' + dropKey + '" ' +
-                  'title="' + esc(t.name) + ' \u2014 the podcast">' +
-                  '<span class="res-i">' + (md.done ? '\u2713' : '\u266A') + '</span>' +
-                  '<span class="ckpod-l">Podcast</span></button>';
-              }
-              if (t.video) {
-                html += '<button class="ckpod' + (md.videoOpens ? ' done' : '') +
-                  '" data-ck-vid="' + t.id + '" ' +
-                  'title="' + esc(t.name) + ' \u2014 the video">' +
-                  '<span class="res-i">\u25B6</span>' +
-                  '<span class="ckpod-l">Video</span></button>';
-              }
-              html += '</div>';
-            }
-            html += '<div class="ckstack">';
-            grp.subs.forEach(function (subId) {
-              var sb = E.Bank.sub(subId), done = subCleared(p, subId), r = p.subs[subId];
-              html += '<button class="ckrow' + (done ? ' done' : '') + '" data-plan-sub="' + subId + '">' +
-                '<span class="ck-box">' + (done ? '\u2713' : '') + '</span>' +
-                '<span class="ck-txt"><span class="ck-name">' + esc(sb.name) + '</span>' +
-                '<span class="ck-sub">' + esc(t ? t.code + ' \u00b7 ' + t.name : '') + ' \u00b7 ' +
-                  plan.missed[subId] + (plan.missed[subId] === 1 ? ' question' : ' questions') + ' missed</span></span>' +
-                '<span class="ck-go">' + (done ? pct(r.best) + '%' : 'Open \u2192') + '</span></button>';
-            });
-            html += '</div></div></div>';
-          });
-          html += '</div>';
-        }
-      }
-      html += '</div>';
-    });
+    papers.forEach(function (m, idx) { html += paperStepHtml(p, m, idx); });
 
     html += '<p class="tiny" style="margin-top:14px">A module counts as cleared at 60%. Everything on the ' +
       'unit map stays open the whole time — the checklist is the shortest route, not the only one.</p>';
@@ -1163,36 +1183,64 @@
     $('#view-plan').querySelectorAll('[data-go-pods]').forEach(function (b) {
       b.addEventListener('click', function () { show('pods'); });
     });
-    $('#view-plan').querySelectorAll('[data-sim]').forEach(function (b) {
+    wirePapers($('#view-plan'));
+  }
+
+  /* The buttons on a paper step and its checklist, wherever the step is drawn. */
+  function wirePapers(root) {
+    root.querySelectorAll('[data-sim]').forEach(function (b) {
       b.addEventListener('click', function () { confirmSim(b.dataset.sim); });
     });
-    $('#view-plan').querySelectorAll('[data-review]').forEach(function (b) {
+    root.querySelectorAll('[data-review]').forEach(function (b) {
       b.addEventListener('click', function () { openReview(b.dataset.review, false); });
     });
-    $('#view-plan').querySelectorAll('[data-pace]').forEach(function (b) {
+    root.querySelectorAll('[data-pace]').forEach(function (b) {
       b.addEventListener('click', function () { showPace(b.dataset.pace); });
     });
-    $('#view-plan').querySelectorAll('[data-errs]').forEach(function (b) {
+    root.querySelectorAll('[data-errs]').forEach(function (b) {
       b.addEventListener('click', function () { openReview(b.dataset.errs, true); });
     });
-    $('#view-plan').querySelectorAll('[data-ck-vid]').forEach(function (b) {
+    root.querySelectorAll('[data-ck-vid]').forEach(function (b) {
       b.addEventListener('click', function (ev) {
         ev.stopPropagation();
         playVideo(E.Bank.topic(b.dataset.ckVid));
       });
     });
-    $('#view-plan').querySelectorAll('[data-ck-pod]').forEach(function (b) {
+    root.querySelectorAll('[data-ck-pod]').forEach(function (b) {
       b.addEventListener('click', function (ev) {
         ev.stopPropagation();
         togglePodcast($('#ckdrop-' + b.dataset.ckDrop), E.Bank.topic(b.dataset.ckPod));
       });
     });
-    $('#view-plan').querySelectorAll('[data-plan-sub]').forEach(function (b) {
+    root.querySelectorAll('[data-plan-sub]').forEach(function (b) {
       b.addEventListener('click', function () {
         S.planReturn = true;
         openSub(b.dataset.planSub);
       });
     });
+  }
+
+  /* =====================================================================
+     UNIT 6 TESTS
+     The Unit 6 Test (v6) and ReTest (v3) word for word from the paper, as
+     practice papers (Chris, 14 Dec 2026: not sat in class). They run in the
+     ordinary paper player with its clock, marking, read-back and checklist,
+     but stay off Your route (tab: 'u6tests' in data/unit6-tests.js).
+     ===================================================================== */
+  function paintU6Tests() {
+    var p = S.p, host = $('#view-u6tests');
+    var papers = (C.MOCKS || []).filter(function (m) { return m.tab === 'u6tests'; });
+    var html = '<div class="sect-h"><div><h2>Unit 6 Tests</h2>' +
+      '<p style="color:var(--ink-2);font-size:.92rem;margin-top:4px">The Unit 6 Test and ReTest, exactly as the paper sets them: ' +
+      '5 vocabulary, 5 fill in the blank, 5 error identification and 5 closest meaning, 20 minutes and 5 points each. ' +
+      'Sit one under the clock, then read every question back with the reasons. What you miss becomes a checklist ' +
+      'of the modules that teach it. Both papers practise the causative passive for the midterm.</p></div></div>';
+    if (!papers.length) html += '<p class="tiny">No papers here yet.</p>';
+    papers.forEach(function (m, idx) { html += paperStepHtml(p, m, idx); });
+    html += '<p class="tiny" style="margin-top:14px">You can sit each paper as often as you like; your best score is kept. ' +
+      'A module on a checklist counts as cleared at 60%.</p>';
+    host.innerHTML = html;
+    wirePapers(host);
   }
 
   /* =====================================================================
@@ -1205,7 +1253,7 @@
     }
     /* Until the first paper has been sat, it is the whole recommendation.
        Eight stages is a lot to face without knowing which one is weakest. */
-    var papers = C.MOCKS || [];
+    var papers = routePapers();
     for (var q = 0; q < papers.length; q++) {
       var mk = papers[q];
       if (!(p.mocks || {})[mk.id]) {
@@ -1243,7 +1291,7 @@
     var due = P.dueReview(p).length;
     if (due) return { kind: 'faults', label: 'Clear your fault list',
                       sub: due + (due === 1 ? ' question is' : ' questions are') + ' due' };
-    var un = (C.MOCKS || []).filter(function (m) { return !(p.mocks || {})[m.id]; })[0];
+    var un = routePapers().filter(function (m) { return !(p.mocks || {})[m.id]; })[0];
     if (un) return { kind: 'sim', id: un.id, label: un.name, sub: (un.total || 20) + ' questions · ' + un.minutes + ' minutes' };
     return null;
   }
@@ -1764,7 +1812,7 @@
     $('#view-play').innerHTML = html;
     show('play');
     var card = $('#view-play .theory');
-    $('#p-back').addEventListener('click', function () { if (window.Reader) Reader.stop(); show(S.planReturn ? 'plan' : (S.stageView === 'extra' ? 'extra' : 'map')); });
+    $('#p-back').addEventListener('click', function () { if (window.Reader) Reader.stop(); show(S.planReturn ? (S.homeView || 'plan') : (S.stageView === 'extra' ? 'extra' : 'map')); });
     Array.prototype.forEach.call(document.querySelectorAll('#view-play [data-xlvl]'), function (b) {
       b.addEventListener('click', function () {
         var y = window.scrollY; setExplainLevel(b.getAttribute('data-xlvl')); openSub(subId);
@@ -1907,7 +1955,7 @@
       if (r.results.length && !confirm('Leave now? This attempt will not be saved.')) return;
       stopTimer(); S.run = null;
       if (S.sprintClock) { clearInterval(S.sprintClock); S.sprintClock = null; }
-      if (S.planReturn) { S.planReturn = false; show('plan'); } else show(S.stageView === 'extra' ? 'extra' : 'map');
+      if (S.planReturn) { S.planReturn = false; show(S.homeView || 'plan'); } else show(S.stageView === 'extra' ? 'extra' : 'map');
     });
 
     var hintBtn = $('#p-hint');
@@ -2077,7 +2125,7 @@
       S.run = null;
       if (extraSet(r)) { S.planReturn = false; show('extra'); return; }
       if (r.kind === 'sprint' || r.kind === 'exit' || wasSpeed) { S.planReturn = false; show('plan'); return; }
-      if (S.planReturn) { S.planReturn = false; show('plan'); } else show(S.stageView === 'extra' ? 'extra' : 'map');
+      if (S.planReturn) { S.planReturn = false; show(S.homeView || 'plan'); } else show(S.stageView === 'extra' ? 'extra' : 'map');
     });
     var again = $('#r-again');
     if (again) again.addEventListener('click', function () {
@@ -2428,7 +2476,7 @@
       '<button class="btn" id="x-sims">The stage map</button></div>' +
       '</div></div>';
     $('#view-play').innerHTML = html;
-    $('#x-done').addEventListener('click', function () { show('plan'); });
+    $('#x-done').addEventListener('click', function () { show(homeOf(mock)); });
     $('#x-review').addEventListener('click', function () { openReview(mock.id, false); });
     var xe = $('#x-errs');
     if (xe) xe.addEventListener('click', function () { openReview(mock.id, true); });

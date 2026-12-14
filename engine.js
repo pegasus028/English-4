@@ -1047,7 +1047,12 @@
       var m = p.mocks || {};
       return Object.keys(m).some(function (k) { return m[k].best >= 0.7; });
     },
-    simall: function (p) { return Object.keys(p.mocks || {}).length >= (C.MOCKS || []).length; },
+    /* Papers that live in their own tab (tab: 'u6tests') are practice papers,
+       not part of the route, so they do not count towards this award. */
+    simall: function (p) {
+      var route = (C.MOCKS || []).filter(function (m) { return !m.tab; });
+      return route.every(function (m) { return (p.mocks || {})[m.id]; });
+    },
     director: function (p) { return checksCleared(p) >= ALL_LEVELS.length; }
   };
   function checkBadges(p) {

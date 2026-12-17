@@ -81,10 +81,24 @@
   /* ---------------------------------------------------------------- load */
   function load() {
     api.roster().then(function (r) {
-      T.roster = (r && r.students) || [];
+      /* One incomplete progress record (a row with no subs or checks, say a
+         test account written by hand) used to throw inside readiness() and
+         leave the whole Staff Room empty. Fill any missing part from a blank
+         record so one bad row can never hide the class again (17 Dec 2026). */
+      T.roster = ((r && r.students) || []).map(function (s) { s.progress = fullProgress(s.progress, s.id, s.name); return s; });
       paintStats(); paintRoster(); paintHeat(); paintSystems();
       if (T.sel) openStudent(T.sel);
     });
+  }
+
+  function fullProgress(pr, id, name) {
+    var b = P.blank(id, name);
+    if (!pr || typeof pr !== 'object') return b;
+    Object.keys(b).forEach(function (k) { if (pr[k] == null) pr[k] = b[k]; });
+    if (!pr.stats.byTag) pr.stats.byTag = {};
+    if (pr.stats.seen == null) pr.stats.seen = 0;
+    if (pr.stats.correct == null) pr.stats.correct = 0;
+    return pr;
   }
 
   function bestMock(p) {
@@ -242,7 +256,7 @@
     api.detail(id).then(function (d) {
       if (!d || !d.ok) { $('#detail').innerHTML = '<div class="empty">Could not load that student.</div>'; return; }
       T.detail = d;
-      var p = d.progress || P.blank(id);
+      var p = d.progress = fullProgress(d.progress, id, (d.student || {}).name);
       var weak = P.weakTags(p, 4), strong = P.strongTags(p, 4);
       var attempts = (d.attempts || []).filter(function (a) { return a && a.itemId; }).slice().reverse();
       var wrong = attempts.filter(function (a) { return a && a.itemId && !a.correct; });

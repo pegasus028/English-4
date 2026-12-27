@@ -253,7 +253,7 @@
   }
 
   /* --------------------------------------------------------------- views */
-  var VIEWS = ['plan', 'map', 'u6tests', 'extra', 'play', 'review', 'write', 'revise', 'vids', 'pods', 'faults', 'record', 'settings'];
+  var VIEWS = ['plan', 'map', 'u6tests', 'book', 'extra', 'play', 'review', 'write', 'revise', 'vids', 'pods', 'faults', 'record', 'settings'];
   /* Unit 6 extra tab switch (Chris, 11 Dec 2026: hidden for now, may come back
      next year). Set window.SHOW_UNIT6_EXTRA = true in index.html to bring the
      tab back; its stages, podcasts and videos (extra: true in data/topic-u6x.js
@@ -264,8 +264,13 @@
      papers. window.SHOW_UNIT6_TESTS = false in index.html hides it. */
   var U6T_ON = window.SHOW_UNIT6_TESTS !== false;
   (function () { var b = document.getElementById('nav-u6tests'); if (b && !U6T_ON) b.style.display = 'none'; })();
+  /* Unit 7 Book tab (28 Dec 2026): the interactive textbooks in books.js.
+     window.SHOW_BOOKS = false in index.html hides it. */
+  var BOOK = window.SHOW_BOOKS !== false && window.BOOKS && window.BOOKS[0];
+  (function () { var b = document.getElementById('nav-book'); if (b && !BOOK) b.style.display = 'none'; })();
   function show(v) {
     if (v === 'extra' && !EXTRA_ON) v = 'map';
+    if (v === 'book' && !BOOK) v = 'plan';
     if (v === 'u6tests' && !U6T_ON) v = 'plan';
     /* Which page a checklist module or a finished paper goes back to: Your
        route, or the Unit 6 Tests tab when that is where it was opened. */
@@ -289,6 +294,7 @@
     if (v === 'map') paintMap();
     if (v === 'extra') paintExtra();
     if (v === 'u6tests') paintU6Tests();
+    paintBook(v === 'book');
     if (v === 'plan') paintPlan();
     if (v === 'write' && window.WriteRoom) window.WriteRoom.paint();
     if (v === 'revise') paintRevise();
@@ -299,6 +305,53 @@
     if (v === 'settings') paintSettings();
     window.scrollTo({ top: 0 });
   }
+  /* =====================================================================
+     THE BOOK TAB
+     The book runs in a frame and stays loaded while the student visits other
+     tabs. It reads window.BOOKHOST once, when it opens, and calls save() after
+     every step. bookState: 'ok' in the class sheet, 'busy' on its way, 'off'
+     no connection (it is still on the device and in the next save).
+     ===================================================================== */
+  var bookState = 'ok', bookTimer, bookTurn = 0;
+  function bookWin() { var f = document.querySelector('#view-book iframe'); return f && f.contentWindow && f.contentWindow.BOOK; }
+  function pushBook() {
+    var turn = bookTurn;
+    clearTimeout(bookTimer);
+    sync().then(function (r) {
+      if (turn !== bookTurn) return;
+      bookState = r && r.ok && (api.mode === 'cloud' || !api.url) ? 'ok' : 'off';
+      if (bookWin()) bookWin().paintSaved();
+      if (bookState === 'off') bookTimer = setTimeout(function () { api.retryCloud(); pushBook(); }, 20000);
+    });
+  }
+  function paintBook(on) {
+    var host = $('#view-book');
+    document.body.classList.toggle('book-on', on);
+    if (!on) { if (bookWin()) bookWin().pause(); return; }
+    if (!host.firstChild) {
+      if (!S.p.books) S.p.books = {};
+      window.BOOKHOST = {
+        id: S.p.studentId, name: S.p.displayName, data: S.p.books[BOOK.id] || null,
+        state: function () { return bookState; },
+        save: function (d) {
+          S.p.books[BOOK.id] = JSON.parse(JSON.stringify(d));
+          bookTurn++; bookState = 'busy';
+          clearTimeout(bookTimer); bookTimer = setTimeout(pushBook, 5000);
+        }
+      };
+      var f = document.createElement('iframe');
+      f.title = BOOK.unit + ': ' + BOOK.title;
+      f.allow = 'autoplay; clipboard-write; fullscreen';
+      f.src = BOOK.src + '?v=' + BOOK.v;
+      host.appendChild(f);
+    } else if (bookWin()) bookWin().resume();
+    placeBook();
+  }
+  function placeBook() {
+    if (document.body.classList.contains('book-on')) $('#view-book').style.top = Math.round(document.querySelector('.bar').getBoundingClientRect().bottom) + 'px';
+  }
+  window.addEventListener('resize', placeBook);
+
   document.querySelectorAll('.nav button[data-view]').forEach(function (b) {
     b.addEventListener('click', function () {
       if (S.exam && !confirm('Leave the test? Your answers so far will be lost.')) return;

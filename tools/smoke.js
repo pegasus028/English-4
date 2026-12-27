@@ -28,7 +28,7 @@ function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
   await page.waitForSelector('#screen-app:not(.hidden)');
   await wait(400);
   await page.screenshot({ path: OUT + '/02-plan.png', fullPage: true });
-  for (var v of ['map', 'write', 'revise', 'vids', 'pods', 'faults', 'record', 'settings']) {
+  for (var v of ['map', 'book', 'write', 'revise', 'vids', 'pods', 'faults', 'record', 'settings']) {
     await page.click('.nav button[data-view="' + v + '"]'); await wait(300);
     await page.screenshot({ path: OUT + '/view-' + v + '.png', fullPage: true });
   }

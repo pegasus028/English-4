@@ -357,6 +357,25 @@
       }
       h += '</div></details>';
 
+      /* ---- interactive textbooks (books.js) ---- */
+      (window.BOOKS || []).forEach(function (bk) {
+        var d2 = (p.books || {})[bk.id] || {}, q = d2.q || {}, keys = Object.keys(q);
+        h += '<details class="disc"><summary>' + esc(bk.unit + ' Book: ' + bk.title) + '<span class="count">' +
+          (keys.length || d2.at ? keys.length + ' of ' + bk.questions + ' questions' : 'not opened') + '</span></summary><div class="disc-body">';
+        if (!keys.length && !d2.at) h += '<p class="tiny" style="padding-top:10px">This student has not opened the book yet.</p>';
+        else {
+          h += '<div class="logscroll"><table class="logtable"><thead><tr><th>Chapter</th><th>Questions right</th><th>First try</th></tr></thead><tbody>';
+          bk.chapters.forEach(function (c, i) {
+            var mine = keys.filter(function (k) { return k.replace(/\d$/, '') === c; });
+            h += '<tr><td>' + (i + 1) + ' · ' + esc(bk.chapterNames[i]) + '</td><td>' + mine.length + ' of 6</td><td>' + mine.filter(function (k) { return q[k] === 10; }).length + '</td></tr>';
+          });
+          h += '</tbody></table></div><p class="tiny" style="margin-top:8px">Challenges done: ' + Object.keys(d2.found || {}).length + ' of ' + bk.challenges +
+            '. Proposal: ' + (d2.done ? 'complete' : d2.words ? Number(d2.words) + ' words so far' : 'not started') +
+            '.' + (d2.t ? ' Last used ' + esc(new Date(Number(d2.t)).toLocaleString('en-GB')) + '.' : '') + '</p>';
+        }
+        h += '</div></details>';
+      });
+
       /* ---- stage introductions ---- */
       var md = p.media || {};
       var withMedia = C.TOPICS.filter(function (x) { return x.podcast || x.slides || x.video; });

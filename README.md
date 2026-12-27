@@ -29,6 +29,17 @@ The **Unit 6 Tests** tab holds the Unit 6 Test (v6) and Unit 6 ReTest (v3) word 
 - Switch: `index.html` sets `window.SHOW_UNIT6_TESTS = true`. Set it to `false` (and bump `?v=` on `student.js`) to hide the tab.
 - `tools/build-u6v2.js` does not touch this file, so rebuilding Unit 6 leaves the tab as it is.
 
+## Unit 7 Book tab (28 Dec 2026)
+
+The **Unit 7 Book** tab opens *Schools of tomorrow*, an interactive textbook for the Unit 7 words and grammar: eight animated chapters, 48 gap questions, Sonia read-aloud, stars, badges and an avatar shop. Teaching material only; it holds no held-out test items.
+
+- `unit7/index.html` is the whole book (pictures and word audio in `unit7/a/`, sentence audio in `unit7/v/`). It also works on its own at `/unit7/`, where it saves on the device only.
+- `books.js` lists the books and explains what is saved. `student.js` ("THE BOOK TAB") shows the book in a frame and saves its progress in the student's own record (`progress.books.u7`) with the ordinary `save` action, so `Code.gs` did not change. The Staff Room shows it on each student's page.
+- The text of a student's proposal stays on her device. Only its word count is sent, because the `roster` and `detail` calls are open.
+- Book progress does not count towards readiness, checks, ranks or XP.
+- Switch: `window.SHOW_BOOKS = false` in `index.html` hides the tab. After any change to the book, bump `v` in `books.js` and `?v=` on `books.js`.
+- Every sentence the book shows has a clip named after a hash of its text, so a changed sentence needs a new clip.
+
 ## Putting it online
 
 Static site. Push the folder to the `English-4` repo, Settings → Pages → Deploy from a branch → `main` / (root), and it is live at `https://pegasus028.github.io/English-4/`. No build step.

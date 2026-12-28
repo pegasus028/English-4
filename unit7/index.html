@@ -785,8 +785,8 @@ quiz:[['A shop asked ten customers, and six liked the new flavour. What can it h
 
 /* ---------- the other chapters in 3D. play() still builds the chapter; the 3D world is laid over its flat picture ---------- */
 let simple=false;const gl3=(()=>{let v;return()=>{if(v===undefined)try{const c=document.createElement('canvas'),g=c.getContext('webgl2');g?.getExtension('WEBGL_lose_context')?.loseContext();v=!!g}catch{v=false}return v}})();
-let loadW;const loadWorld=()=>window.WORLD?Promise.resolve():loadW||(loadW=new Promise((y,n)=>{const s=document.createElement('script');s.src='world.js?v=55061ccc';s.onload=y;s.onerror=()=>{loadW=0;n()};document.head.append(s)}));
-const SC3={'A classroom of eighteen girls who react to the rules you choose':'phones','Twenty girls on a sports field, with and without hats':'rules'/*more*/};
+let loadW;const loadWorld=()=>window.WORLD?Promise.resolve():loadW||(loadW=new Promise((y,n)=>{const s=document.createElement('script');s.src='world.js?v=0b3b4fa1';s.onload=y;s.onerror=()=>{loadW=0;n()};document.head.append(s)}));
+const SC3={'A classroom of eighteen girls who react to the rules you choose':'phones','Twenty girls on a sports field, with and without hats':'rules','A phone message that becomes readable as literacy rises':'literacy','A website paragraph and a student report':'copy','A plant that stands for creativity':'foster','A teacher who gains new skills':'upskill','Ploy gives her talk on Friday morning':'regrets'/*more*/};
 /* full screen game: shared by every 3D chapter */
 const full3=(lab,on,b,cv)=>{lab.classList.toggle('full',on);document.documentElement.style.overflow=on?'hidden':'';if(b)b.textContent=on?'Leave the game':'Full screen game';if(on)document.documentElement.requestFullscreen?.().catch(()=>{});else if(document.fullscreenElement)document.exitFullscreen();cv?.focus({preventScroll:true})};
 addEventListener('hashchange',()=>document.documentElement.style.overflow='');let wasF=false;document.addEventListener('fullscreenchange',()=>{const f=!!document.fullscreenElement,l=document.querySelector('.lab2.full');if(wasF&&!f&&l)full3(l,false,l.querySelector('[data-full]'));wasF=f});

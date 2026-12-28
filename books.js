@@ -15,7 +15,7 @@
    To add Unit 8: put the book in unit8/ and add a line here.
    =========================================================================== */
 window.BOOKS = [
-  { id: 'u7', unit: 'Unit 7', title: 'Schools of tomorrow', src: 'unit7/index.html', v: '2026-12-28f', questions: 48, challenges: 35, endings: 62,
+  { id: 'u7', unit: 'Unit 7', title: 'Schools of tomorrow', src: 'unit7/index.html', v: '2026-12-28g', questions: 48, challenges: 35, endings: 62,
     chapters: ['phones', 'rules', 'honest', 'regrets', 'clues', 'openday', 'wall', 'sure'],
     chapterNames: ['The phone problem', 'One hat, seven rules', 'Honest work', 'The morning after', 'Who’s in the art room?', 'Open day', 'Paint the wall', 'How sure are you?'] }
 ];

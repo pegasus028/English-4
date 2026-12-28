@@ -370,6 +370,7 @@
             h += '<tr><td>' + (i + 1) + ' · ' + esc(bk.chapterNames[i]) + '</td><td>' + mine.length + ' of 6</td><td>' + mine.filter(function (k) { return q[k] === 10; }).length + '</td></tr>';
           });
           h += '</tbody></table></div><p class="tiny" style="margin-top:8px">Challenges done: ' + Object.keys(d2.found || {}).length + ' of ' + bk.challenges +
+            (bk.endings ? '. Endings found: ' + Object.keys(d2.st || {}).length + ' of ' + bk.endings : '') +
             '. Proposal: ' + (d2.done ? 'complete' : d2.words ? Number(d2.words) + ' words so far' : 'not started') +
             '.' + (d2.t ? ' Last used ' + esc(new Date(Number(d2.t)).toLocaleString('en-GB')) + '.' : '') + '</p>';
         }
